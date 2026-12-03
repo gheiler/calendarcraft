@@ -1,0 +1,248 @@
+# CalendarCraft, mt: English<TAB>translation. Keep {placeholders}. month.*, day.* rows are the month and weekday names (day 1 = Monday).
+No matches	L-ebda riżultat
+Past	Għadda
+Tomorrow	Għada
+more – type more to narrow the search	aktar – ittajpja aktar biex tnaqqas it-tfittxija
+All	Kollha
+Sets	Settijiet
+Edit sets	Immodifika s-settijiet
+New set	Sett ġdid
+No calendars	L-ebda kalendarju
+This set has no calendars left, so nothing is shown. Edit it in Settings › Sets.	Dan is-sett m’għadu fih l-ebda kalendarju, għalhekk ma jintwera xejn. Immodifikah f’Issettjar › Settijiet.
+A set shows only the calendars you pick, such as Work or Family. Its pill appears in the sidebar next to All.	Sett juri biss il-kalendarji li tagħżel, bħal Xogħol jew Familja. Il-buttuna tiegħu tidher fil-bar tal-ġenb ħdejn Kollha.
+Delete this set? Its calendars and events stay.	Tħassar dan is-sett? Il-kalendarji u l-avvenimenti tiegħu jibqgħu.
+Add a calendar account first.	Żid kont tal-kalendarju l-ewwel.
+Give the set a name.	Agħti isem lis-sett.
+Pick at least one calendar.	Agħżel kalendarju wieħed mill-inqas.
+Day	Jum
+Week	Ġimgħa
+Month	Xahar
+Quarter	Kwart
+Year	Sena
+Today	Illum
+Next	Li jmiss
+Previous	Preċedenti
+New	Ġdid
+New event	Avveniment ġdid
+New event (⌘N)	Avveniment ġdid (⌘N)
+Search	Fittex
+Settings	Issettjar
+Show or hide the sidebar	Uri jew aħbi l-bar tal-ġenb
+Lunch with Maya tomorrow at 12:30	Ikla ma’ Maya għada fis-12:30
+Calendars	Kalendarji
+Calendar	Kalendarju
+Add a calendar account	Żid kont tal-kalendarju
+Edit	Immodifika
+Enter password	Daħħal il-password
+Unchanged	Mhux mibdul
+Enter the password	Daħħal il-password
+Leave the password empty to keep the saved one.	Ħalli l-password vojta biex iżżomm dik salvata.
+No password is saved for this account.	Ma hemm l-ebda password salvata għal dan il-kont.
+No saved password for this account. Enter it again in Settings › Accounts.	Ma hemm l-ebda password salvata għal dan il-kont. Erġa’ daħħalha f’Issettjar › Kontijiet.
+Refresh	Aġġorna
+No events	L-ebda avveniment
+all-day	il-jum kollu
+All-day	Il-jum kollu
+continues	ikompli
+more	aktar
+events	avvenimenti
+event	avveniment
+Added	Miżjud
+Saved	Salvat
+Deleted	Imħassar
+Title	Titolu
+Close	Agħlaq
+Choose…	Agħżel…
+Date	Data
+Until	Sa
+same day	l-istess jum
+Time zone	Żona tal-ħin
+Location	Post
+Add location	Żid post
+Link	Link
+Alert	Twissija
+None	Xejn
+At time of event	Fil-ħin tal-avveniment
+5 minutes before	5 minuti qabel
+10 minutes before	10 minuti qabel
+15 minutes before	15-il minuta qabel
+30 minutes before	30 minuta qabel
+1 hour before	siegħa qabel
+1 day before	jum qabel
+Repeat	Irrepeti
+Never	Qatt
+Every day	Kuljum
+Every week	Kull ġimgħa
+Every month	Kull xahar
+Every year	Kull sena
+Custom	Personalizzat
+repeats	jirrepeti
+Notes	Noti
+Add notes	Żid noti
+Delete	Ħassar
+Delete event	Ħassar l-avveniment
+Keep	Żomm
+Delete event?	Tħassar l-avveniment?
+This can’t be undone.	Dan ma jistax jiġi mreġġa’ lura.
+Untitled	Bla titolu
+Details	Dettalji
+Hide details	Aħbi d-dettalji
+Save	Salva
+Cancel	Ikkanċella
+Add	Żid
+Part of a repeating series with changes; edit it in the app that made it.	Parti minn serje li tirrepeti b’bidliet; immodifikaha fl-app li ħolqitha.
+This calendar is read only.	Dan il-kalendarju jinqara biss.
+Type it: Dinner with Ada friday 7pm at Osteria	Ittajpja: Pranzu ma’ Ada nhar il-Ġimgħa fis-7pm f’Osteria
+There is no calendar to add to. Add an account or a calendar in Settings.	M’hemm l-ebda kalendarju biex iżżid miegħu. Żid kont jew kalendarju f’Issettjar.
+Choose a calendar first	Agħżel kalendarju l-ewwel
+The date should look like 2026-11-24	Id-data għandha tidher hekk: 2026-11-24
+The start time should look like 09:30	Il-ħin tal-bidu għandu jidher hekk: 09:30
+The end time should look like 10:30	Il-ħin tat-tmiem għandu jidher hekk: 10:30
+The event ends before it starts	L-avveniment jintemm qabel ma jibda
+General	Ġenerali
+Accounts	Kontijiet
+Appearance	Dehra
+System	Sistema
+Light	Dawl
+Dark	Skur
+Language	Lingwa
+Automatic	Awtomatiku
+Animations	Animazzjonijiet
+On	Mixgħul
+Off	Mitfi
+Default view	Veduta awtomatika
+Day starts at	Il-jum jibda fi
+New events go to	Avvenimenti ġodda jmorru fi
+CalDAV · provided by artcraftCloud	CalDAV · ipprovdut minn artcraftCloud
+Subscription (read only)	Abbonament (jinqara biss)
+Opened file	Fajl miftuħ
+File	Fajl
+On this device	Fuq dan l-apparat
+Remove	Neħħi
+Add an account	Żid kont
+CalDAV account	Kont CalDAV
+Subscription (.ics)	Abbonament (.ics)
+Name	Isem
+Work	Xogħol
+Address	Indirizz
+User name	Isem tal-utent
+Password	Password
+App password	Password tal-app
+Connect	Qabbad
+Enter the server address, starting with https://	Daħħal l-indirizz tas-server, li jibda b’https://
+iCloud: https://caldav.icloud.com with an app-specific password. Fastmail: https://caldav.fastmail.com. Nextcloud: https://<server>/remote.php/dav. Google needs a sign-in CalendarCraft cannot do yet: add its secret iCal address as a subscription instead.	iCloud: https://caldav.icloud.com b’password speċifika għall-app. Fastmail: https://caldav.fastmail.com. Nextcloud: https://<server>/remote.php/dav. Google jeħtieġ tidħol b’mod li CalendarCraft għadu ma jistax jagħmel: minflok żid l-indirizz sigriet iCal tiegħu bħala abbonament.
+In a plain browser page most servers refuse to answer (CORS). Inside artcraftCloud the requests go through its proxy.	Fi paġna tal-web sempliċi l-biċċa l-kbira tas-servers jirrifjutaw li jwieġbu (CORS). Ġewwa artcraftCloud it-talbiet jgħaddu mill-proxy tiegħu.
+Calendar on this device	Kalendarju fuq dan l-apparat
+Personal	Personali
+Create	Oħloq
+Calendar in my files	Kalendarju fil-fajls tiegħi
+In my files	Fil-fajls tiegħi
+This file changed on another device or tab.	Dan il-fajl inbidel fuq apparat jew tab ieħor.
+Reload theirs	Agħmel reload tagħhom
+Keep mine	Żomm tiegħi
+Save a copy	Salva kopja
+Someone else changed this calendar. Choose how to continue.	Xi ħadd ieħor biddel dan il-kalendarju. Agħżel kif tkompli.
+Your calendars were saved as files in Calendars.	Il-kalendarji tiegħek ġew salvati bħala fajls f’Calendars.
+Saving your calendars as files…	Il-kalendarji tiegħek qed jiġu salvati bħala fajls…
+Could not save the calendar as a file.	Makienx possibbli li l-kalendarju jiġi salvat bħala fajl.
+Reloaded from your files	Reload mill-fajls tiegħek
+A copy was saved	Inħolqot kopja
+Check files every	Iċċekkja l-fajls kull
+minutes	minuti
+This event changed on the server and was reloaded.	Dan l-avveniment inbidel fis-server u sar reload tiegħu.
+OK	OK
+Connect an MCP client over stdio:	Qabbad klijent MCP permezz ta’ stdio:
+Try a request against this calendar:	Pprova talba fuq dan il-kalendarju:
+Run	Mexxi
+Custom…	Personalizzat…
+Every	Kull
+Days	Jiem
+Ends	Jintemm
+After	Wara
+On date	Fid-data
+times	darbiet
+day	jum
+days	jiem
+week	ġimgħa
+weeks	ġimgħat
+month	xahar
+months	xhur
+year	sena
+years	snin
+Day {n}	Jum {n}
+first	l-ewwel
+second	it-tieni
+third	it-tielet
+fourth	ir-raba’
+fifth	il-ħames
+last	l-aħħar
+second to last	ta’ qabel l-aħħar
+Pick at least one day.	Agħżel jum wieħed mill-inqas.
+Every {n} days	Kull {n} jiem
+Every {n} weeks	Kull {n} ġimgħat
+Every {n} months	Kull {n} xhur
+Every {n} years	Kull {n} snin
+Every hour	Kull siegħa
+Every {n} hours	Kull {n} sigħat
+Every minute	Kull minuta
+Every {n} minutes	Kull {n} minuti
+Every second	Kull sekonda
+Every {n} seconds	Kull {n} sekondi
+on {days}	nhar {days}
+weekdays	jiem tal-ġimgħa
+weekends	tmiem il-ġimgħa
+on the {nth} {day}	{nth} {day}
+on day {n}	fil-jum {n}
+the last day	l-aħħar jum
+on {date}	fi {date}
+in {months}	f’{months}
+, once	, darba
+, {n} times	, {n} darbiet
+until {date}	sa {date}
+ (and more rules)	 (u aktar regoli)
+This repeat was made in another app and has parts CalendarCraft can’t edit, so it is kept as it is. Pick another repeat to replace it.	Din ir-repetizzjoni saret f’app oħra u għandha partijiet li CalendarCraft ma jistax jimmodifika, għalhekk tinżamm kif inhi. Agħżel repetizzjoni oħra biex tibdilha.
+The repeat count should be a number from 1 to 999	In-numru ta’ repetizzjonijiet għandu jkun numru minn 1 sa 999
+The repeat interval should be a number from 1 to 999	L-intervall tar-repetizzjoni għandu jkun numru minn 1 sa 999
+The repeat end date should look like 2026-12-31	Id-data tat-tmiem tar-repetizzjoni għandha tidher hekk: 2026-12-31
+The repeat ends before the event starts	Ir-repetizzjoni tintemm qabel jibda l-avveniment
+Sidebar	Bar tal-ġenb
+Hide the sidebar	Aħbi l-bar tal-ġenb
+Show the sidebar	Uri l-bar tal-ġenb
+month.long.1	Jannar
+month.long.2	Frar
+month.long.3	Marzu
+month.long.4	April
+month.long.5	Mejju
+month.long.6	Ġunju
+month.long.7	Lulju
+month.long.8	Awwissu
+month.long.9	Settembru
+month.long.10	Ottubru
+month.long.11	Novembru
+month.long.12	Diċembru
+month.short.1	Jan
+month.short.2	Fra
+month.short.3	Mar
+month.short.4	Apr
+month.short.5	Mej
+month.short.6	Ġun
+month.short.7	Lul
+month.short.8	Aww
+month.short.9	Set
+month.short.10	Ott
+month.short.11	Nov
+month.short.12	Diċ
+day.long.1	It-Tnejn
+day.long.2	It-Tlieta
+day.long.3	L-Erbgħa
+day.long.4	Il-Ħamis
+day.long.5	Il-Ġimgħa
+day.long.6	Is-Sibt
+day.long.7	Il-Ħadd
+day.short.1	Tn
+day.short.2	Tl
+day.short.3	Er
+day.short.4	Ħam
+day.short.5	Ġi
+day.short.6	Sib
+day.short.7	Ħad

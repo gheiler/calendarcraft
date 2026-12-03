@@ -1,0 +1,248 @@
+# CalendarCraft, el: English<TAB>translation. Keep {placeholders}. month.*, day.* rows are the month and weekday names (day 1 = Monday).
+No matches	Κανένα αποτέλεσμα
+Past	Παρελθόν
+Tomorrow	Αύριο
+more – type more to narrow the search	ακόμη – πληκτρολογήστε περισσότερα για να περιορίσετε την αναζήτηση
+All	Όλα
+Sets	Σύνολα
+Edit sets	Επεξεργασία συνόλων
+New set	Νέο σύνολο
+No calendars	Κανένα ημερολόγιο
+This set has no calendars left, so nothing is shown. Edit it in Settings › Sets.	Αυτό το σύνολο δεν έχει άλλα ημερολόγια, γι’ αυτό δεν εμφανίζεται τίποτα. Επεξεργαστείτε το στις Ρυθμίσεις › Σύνολα.
+A set shows only the calendars you pick, such as Work or Family. Its pill appears in the sidebar next to All.	Ένα σύνολο εμφανίζει μόνο τα ημερολόγια που επιλέγετε, όπως Εργασία ή Οικογένεια. Το κουμπί του εμφανίζεται στην πλευρική στήλη δίπλα στο Όλα.
+Delete this set? Its calendars and events stay.	Διαγραφή αυτού του συνόλου; Τα ημερολόγια και τα συμβάντα του παραμένουν.
+Add a calendar account first.	Προσθέστε πρώτα έναν λογαριασμό ημερολογίου.
+Give the set a name.	Δώστε ένα όνομα στο σύνολο.
+Pick at least one calendar.	Επιλέξτε τουλάχιστον ένα ημερολόγιο.
+Day	Ημέρα
+Week	Εβδομάδα
+Month	Μήνας
+Quarter	Τρίμηνο
+Year	Έτος
+Today	Σήμερα
+Next	Επόμενο
+Previous	Προηγούμενο
+New	Νέο
+New event	Νέο συμβάν
+New event (⌘N)	Νέο συμβάν (⌘N)
+Search	Αναζήτηση
+Settings	Ρυθμίσεις
+Show or hide the sidebar	Εμφάνιση ή απόκρυψη της πλευρικής στήλης
+Lunch with Maya tomorrow at 12:30	Γεύμα με τη Μάγια αύριο στις 12:30
+Calendars	Ημερολόγια
+Calendar	Ημερολόγιο
+Add a calendar account	Προσθήκη λογαριασμού ημερολογίου
+Edit	Επεξεργασία
+Enter password	Εισαγάγετε κωδικό πρόσβασης
+Unchanged	Αμετάβλητο
+Enter the password	Εισαγάγετε τον κωδικό πρόσβασης
+Leave the password empty to keep the saved one.	Αφήστε τον κωδικό κενό για να κρατήσετε τον αποθηκευμένο.
+No password is saved for this account.	Δεν έχει αποθηκευτεί κωδικός πρόσβασης για αυτόν τον λογαριασμό.
+No saved password for this account. Enter it again in Settings › Accounts.	Δεν υπάρχει αποθηκευμένος κωδικός για αυτόν τον λογαριασμό. Εισαγάγετέ τον ξανά στις Ρυθμίσεις › Λογαριασμοί.
+Refresh	Ανανέωση
+No events	Κανένα συμβάν
+all-day	ολοήμερο
+All-day	Ολοήμερο
+continues	συνεχίζεται
+more	ακόμη
+events	συμβάντα
+event	συμβάν
+Added	Προστέθηκε
+Saved	Αποθηκεύτηκε
+Deleted	Διαγράφηκε
+Title	Τίτλος
+Close	Κλείσιμο
+Choose…	Επιλογή…
+Date	Ημερομηνία
+Until	Έως
+same day	ίδια ημέρα
+Time zone	Ζώνη ώρας
+Location	Τοποθεσία
+Add location	Προσθήκη τοποθεσίας
+Link	Σύνδεσμος
+Alert	Ειδοποίηση
+None	Καμία
+At time of event	Τη στιγμή του συμβάντος
+5 minutes before	5 λεπτά πριν
+10 minutes before	10 λεπτά πριν
+15 minutes before	15 λεπτά πριν
+30 minutes before	30 λεπτά πριν
+1 hour before	1 ώρα πριν
+1 day before	1 ημέρα πριν
+Repeat	Επανάληψη
+Never	Ποτέ
+Every day	Κάθε ημέρα
+Every week	Κάθε εβδομάδα
+Every month	Κάθε μήνα
+Every year	Κάθε έτος
+Custom	Προσαρμοσμένη
+repeats	επαναλαμβάνεται
+Notes	Σημειώσεις
+Add notes	Προσθήκη σημειώσεων
+Delete	Διαγραφή
+Delete event	Διαγραφή συμβάντος
+Keep	Διατήρηση
+Delete event?	Διαγραφή συμβάντος;
+This can’t be undone.	Αυτή η ενέργεια δεν μπορεί να αναιρεθεί.
+Untitled	Χωρίς τίτλο
+Details	Λεπτομέρειες
+Hide details	Απόκρυψη λεπτομερειών
+Save	Αποθήκευση
+Cancel	Ακύρωση
+Add	Προσθήκη
+Part of a repeating series with changes; edit it in the app that made it.	Μέρος μιας επαναλαμβανόμενης σειράς με αλλαγές· επεξεργαστείτε το στην εφαρμογή που το δημιούργησε.
+This calendar is read only.	Αυτό το ημερολόγιο είναι μόνο για ανάγνωση.
+Type it: Dinner with Ada friday 7pm at Osteria	Πληκτρολογήστε: Δείπνο με την Ada Παρασκευή 7μμ στην Osteria
+There is no calendar to add to. Add an account or a calendar in Settings.	Δεν υπάρχει ημερολόγιο για προσθήκη. Προσθέστε έναν λογαριασμό ή ένα ημερολόγιο στις Ρυθμίσεις.
+Choose a calendar first	Επιλέξτε πρώτα ένα ημερολόγιο
+The date should look like 2026-11-24	Η ημερομηνία πρέπει να μοιάζει έτσι: 2026-11-24
+The start time should look like 09:30	Η ώρα έναρξης πρέπει να μοιάζει έτσι: 09:30
+The end time should look like 10:30	Η ώρα λήξης πρέπει να μοιάζει έτσι: 10:30
+The event ends before it starts	Το συμβάν λήγει πριν ξεκινήσει
+General	Γενικά
+Accounts	Λογαριασμοί
+Appearance	Εμφάνιση
+System	Σύστημα
+Light	Φωτεινό
+Dark	Σκοτεινό
+Language	Γλώσσα
+Automatic	Αυτόματα
+Animations	Κινούμενα σχέδια
+On	Ενεργό
+Off	Ανενεργό
+Default view	Προεπιλεγμένη προβολή
+Day starts at	Η ημέρα ξεκινά στις
+New events go to	Τα νέα συμβάντα πηγαίνουν στο
+CalDAV · provided by artcraftCloud	CalDAV · από το artcraftCloud
+Subscription (read only)	Συνδρομή (μόνο για ανάγνωση)
+Opened file	Ανοιγμένο αρχείο
+File	Αρχείο
+On this device	Σε αυτήν τη συσκευή
+Remove	Αφαίρεση
+Add an account	Προσθήκη λογαριασμού
+CalDAV account	Λογαριασμός CalDAV
+Subscription (.ics)	Συνδρομή (.ics)
+Name	Όνομα
+Work	Εργασία
+Address	Διεύθυνση
+User name	Όνομα χρήστη
+Password	Κωδικός πρόσβασης
+App password	Κωδικός εφαρμογής
+Connect	Σύνδεση
+Enter the server address, starting with https://	Εισαγάγετε τη διεύθυνση του διακομιστή, ξεκινώντας με https://
+iCloud: https://caldav.icloud.com with an app-specific password. Fastmail: https://caldav.fastmail.com. Nextcloud: https://<server>/remote.php/dav. Google needs a sign-in CalendarCraft cannot do yet: add its secret iCal address as a subscription instead.	iCloud: https://caldav.icloud.com με κωδικό για συγκεκριμένη εφαρμογή. Fastmail: https://caldav.fastmail.com. Nextcloud: https://<διακομιστής>/remote.php/dav. Το Google απαιτεί σύνδεση που το CalendarCraft δεν μπορεί ακόμη να κάνει: προσθέστε αντί αυτού τη μυστική διεύθυνση iCal ως συνδρομή.
+In a plain browser page most servers refuse to answer (CORS). Inside artcraftCloud the requests go through its proxy.	Σε μια απλή ιστοσελίδα οι περισσότεροι διακομιστές αρνούνται να απαντήσουν (CORS). Μέσα στο artcraftCloud τα αιτήματα περνούν από τον διακομιστή μεσολάβησής του.
+Calendar on this device	Ημερολόγιο σε αυτήν τη συσκευή
+Personal	Προσωπικό
+Create	Δημιουργία
+Calendar in my files	Ημερολόγιο στα αρχεία μου
+In my files	Στα αρχεία μου
+This file changed on another device or tab.	Αυτό το αρχείο άλλαξε σε άλλη συσκευή ή καρτέλα.
+Reload theirs	Φόρτωση της δικής τους
+Keep mine	Διατήρηση της δικής μου
+Save a copy	Αποθήκευση αντιγράφου
+Someone else changed this calendar. Choose how to continue.	Κάποιος άλλος άλλαξε αυτό το ημερολόγιο. Επιλέξτε πώς θα συνεχίσετε.
+Your calendars were saved as files in Calendars.	Τα ημερολόγιά σας αποθηκεύτηκαν ως αρχεία στο Calendars.
+Saving your calendars as files…	Αποθήκευση των ημερολογίων σας ως αρχεία…
+Could not save the calendar as a file.	Δεν ήταν δυνατή η αποθήκευση του ημερολογίου ως αρχείου.
+Reloaded from your files	Επαναφορτώθηκε από τα αρχεία σας
+A copy was saved	Αποθηκεύτηκε ένα αντίγραφο
+Check files every	Έλεγχος αρχείων κάθε
+minutes	λεπτά
+This event changed on the server and was reloaded.	Αυτό το συμβάν άλλαξε στον διακομιστή και επαναφορτώθηκε.
+OK	OK
+Connect an MCP client over stdio:	Συνδέστε έναν πελάτη MCP μέσω stdio:
+Try a request against this calendar:	Δοκιμάστε ένα αίτημα σε αυτό το ημερολόγιο:
+Run	Εκτέλεση
+Custom…	Προσαρμοσμένη…
+Every	Κάθε
+Days	Ημέρες
+Ends	Λήγει
+After	Μετά από
+On date	Την ημερομηνία
+times	φορές
+day	ημέρα
+days	ημέρες
+week	εβδομάδα
+weeks	εβδομάδες
+month	μήνας
+months	μήνες
+year	έτος
+years	έτη
+Day {n}	Ημέρα {n}
+first	πρώτη
+second	δεύτερη
+third	τρίτη
+fourth	τέταρτη
+fifth	πέμπτη
+last	τελευταία
+second to last	προτελευταία
+Pick at least one day.	Επιλέξτε τουλάχιστον μία ημέρα.
+Every {n} days	Κάθε {n} ημέρες
+Every {n} weeks	Κάθε {n} εβδομάδες
+Every {n} months	Κάθε {n} μήνες
+Every {n} years	Κάθε {n} έτη
+Every hour	Κάθε ώρα
+Every {n} hours	Κάθε {n} ώρες
+Every minute	Κάθε λεπτό
+Every {n} minutes	Κάθε {n} λεπτά
+Every second	Κάθε δευτερόλεπτο
+Every {n} seconds	Κάθε {n} δευτερόλεπτα
+on {days}	{days}
+weekdays	τις καθημερινές
+weekends	τα Σαββατοκύριακα
+on the {nth} {day}	{nth} {day} του μήνα
+on day {n}	την ημέρα {n}
+the last day	την τελευταία ημέρα
+on {date}	στις {date}
+in {months}	τους μήνες {months}
+, once	, μία φορά
+, {n} times	, {n} φορές
+until {date}	έως {date}
+ (and more rules)	 (και περισσότεροι κανόνες)
+This repeat was made in another app and has parts CalendarCraft can’t edit, so it is kept as it is. Pick another repeat to replace it.	Αυτή η επανάληψη δημιουργήθηκε σε άλλη εφαρμογή και έχει τμήματα που το CalendarCraft δεν μπορεί να επεξεργαστεί, γι’ αυτό διατηρείται ως έχει. Επιλέξτε άλλη επανάληψη για να την αντικαταστήσετε.
+The repeat count should be a number from 1 to 999	Ο αριθμός επαναλήψεων πρέπει να είναι αριθμός από 1 έως 999
+The repeat interval should be a number from 1 to 999	Το διάστημα επανάληψης πρέπει να είναι αριθμός από 1 έως 999
+The repeat end date should look like 2026-12-31	Η ημερομηνία λήξης της επανάληψης πρέπει να μοιάζει έτσι: 2026-12-31
+The repeat ends before the event starts	Η επανάληψη λήγει πριν ξεκινήσει το συμβάν
+Sidebar	Πλευρική στήλη
+Hide the sidebar	Απόκρυψη της πλευρικής στήλης
+Show the sidebar	Εμφάνιση της πλευρικής στήλης
+month.long.1	Ιανουάριος
+month.long.2	Φεβρουάριος
+month.long.3	Μάρτιος
+month.long.4	Απρίλιος
+month.long.5	Μάιος
+month.long.6	Ιούνιος
+month.long.7	Ιούλιος
+month.long.8	Αύγουστος
+month.long.9	Σεπτέμβριος
+month.long.10	Οκτώβριος
+month.long.11	Νοέμβριος
+month.long.12	Δεκέμβριος
+month.short.1	Ιαν
+month.short.2	Φεβ
+month.short.3	Μαρ
+month.short.4	Απρ
+month.short.5	Μάι
+month.short.6	Ιουν
+month.short.7	Ιουλ
+month.short.8	Αυγ
+month.short.9	Σεπ
+month.short.10	Οκτ
+month.short.11	Νοε
+month.short.12	Δεκ
+day.long.1	Δευτέρα
+day.long.2	Τρίτη
+day.long.3	Τετάρτη
+day.long.4	Πέμπτη
+day.long.5	Παρασκευή
+day.long.6	Σάββατο
+day.long.7	Κυριακή
+day.short.1	Δευ
+day.short.2	Τρί
+day.short.3	Τετ
+day.short.4	Πέμ
+day.short.5	Παρ
+day.short.6	Σάβ
+day.short.7	Κυρ

@@ -1,4 +1,4 @@
-//! Every character the interface draws as text must be in the bundled Inter font (or in egui's
+//! Every character the interface draws as text (the sources and the language files in src/locales) must be in the bundled Inter font (or in egui's
 //! own fallback fonts for the few symbols noted below); a missing glyph shows as an empty
 //! square, as the Settings close button did with "✕". Icons are drawn as vector paths instead
 //! (src/ui/icons.rs).
@@ -20,7 +20,6 @@ fn every_ui_character_has_a_glyph() {
         ("src/ui/repeat.rs", include_str!("../src/ui/repeat.rs")),
         ("src/rrule.rs", include_str!("../src/rrule.rs")),
         ("src/ui/icons.rs", include_str!("../src/ui/icons.rs")),
-        ("src/i18n.rs", include_str!("../src/i18n.rs")),
     ];
     let mut missing = Vec::new();
     for (file, text) in sources {
@@ -39,6 +38,22 @@ fn every_ui_character_has_a_glyph() {
                     missing.push(format!("{file}:{}: {c:?} (U+{:04X})", n + 1, c as u32));
                 }
                 prev = c;
+            }
+        }
+    }
+    // Every language's texts (src/locales/*.tsv) are all drawn: every character counts.
+    let locales = std::path::Path::new(env!("CARGO_MANIFEST_DIR")).join("src/locales");
+    for entry in std::fs::read_dir(&locales).unwrap().flatten() {
+        let text = std::fs::read_to_string(entry.path()).unwrap();
+        let file = entry.file_name().to_string_lossy().to_string();
+        for (n, line) in text.lines().enumerate() {
+            if line.starts_with('#') {
+                continue;
+            }
+            for c in line.chars().filter(|c| !c.is_ascii() && !FALLBACK_OK.contains(c)) {
+                if inter.glyph_id(c).0 == 0 || bold.glyph_id(c).0 == 0 {
+                    missing.push(format!("src/locales/{file}:{}: {c:?} (U+{:04X})", n + 1, c as u32));
+                }
             }
         }
     }

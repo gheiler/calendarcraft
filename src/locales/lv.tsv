@@ -1,0 +1,248 @@
+# CalendarCraft, lv: English<TAB>translation. Keep {placeholders}. month.*, day.* rows are the month and weekday names (day 1 = Monday).
+No matches	Nav rezultātu
+Past	Pagātnē
+Tomorrow	Rīt
+more – type more to narrow the search	vēl – raksti vairāk, lai sašaurinātu meklēšanu
+All	Visi
+Sets	Kopas
+Edit sets	Rediģēt kopas
+New set	Jauna kopa
+No calendars	Nav kalendāru
+This set has no calendars left, so nothing is shown. Edit it in Settings › Sets.	Šajā kopā vairs nav kalendāru, tāpēc nekas netiek rādīts. Rediģē to sadaļā Iestatījumi › Kopas.
+A set shows only the calendars you pick, such as Work or Family. Its pill appears in the sidebar next to All.	Kopa rāda tikai tos kalendārus, ko izvēlies, piemēram, Darbs vai Ģimene. Tās poga parādās sānjoslā blakus pogai Visi.
+Delete this set? Its calendars and events stay.	Dzēst šo kopu? Tās kalendāri un notikumi paliek.
+Add a calendar account first.	Vispirms pievieno kalendāra kontu.
+Give the set a name.	Dod kopai nosaukumu.
+Pick at least one calendar.	Izvēlies vismaz vienu kalendāru.
+Day	Diena
+Week	Nedēļa
+Month	Mēnesis
+Quarter	Ceturksnis
+Year	Gads
+Today	Šodien
+Next	Nākamais
+Previous	Iepriekšējais
+New	Jauns
+New event	Jauns notikums
+New event (⌘N)	Jauns notikums (⌘N)
+Search	Meklēt
+Settings	Iestatījumi
+Show or hide the sidebar	Rādīt vai slēpt sānjoslu
+Lunch with Maya tomorrow at 12:30	Pusdienas ar Maiju rīt plkst. 12:30
+Calendars	Kalendāri
+Calendar	Kalendārs
+Add a calendar account	Pievienot kalendāra kontu
+Edit	Rediģēt
+Enter password	Ievadi paroli
+Unchanged	Nemainīta
+Enter the password	Ievadi paroli
+Leave the password empty to keep the saved one.	Atstāj paroli tukšu, lai paturētu saglabāto.
+No password is saved for this account.	Šim kontam nav saglabātas paroles.
+No saved password for this account. Enter it again in Settings › Accounts.	Šim kontam nav saglabātas paroles. Ievadi to vēlreiz sadaļā Iestatījumi › Konti.
+Refresh	Atsvaidzināt
+No events	Nav notikumu
+all-day	visu dienu
+All-day	Visu dienu
+continues	turpinās
+more	vēl
+events	notikumi
+event	notikums
+Added	Pievienots
+Saved	Saglabāts
+Deleted	Dzēsts
+Title	Nosaukums
+Close	Aizvērt
+Choose…	Izvēlēties…
+Date	Datums
+Until	Līdz
+same day	tā pati diena
+Time zone	Laika josla
+Location	Vieta
+Add location	Pievienot vietu
+Link	Saite
+Alert	Brīdinājums
+None	Nav
+At time of event	Notikuma laikā
+5 minutes before	5 min. pirms
+10 minutes before	10 min. pirms
+15 minutes before	15 min. pirms
+30 minutes before	30 min. pirms
+1 hour before	1 stundu pirms
+1 day before	1 dienu pirms
+Repeat	Atkārtot
+Never	Nekad
+Every day	Katru dienu
+Every week	Katru nedēļu
+Every month	Katru mēnesi
+Every year	Katru gadu
+Custom	Pielāgots
+repeats	atkārtojas
+Notes	Piezīmes
+Add notes	Pievienot piezīmes
+Delete	Dzēst
+Delete event	Dzēst notikumu
+Keep	Paturēt
+Delete event?	Dzēst notikumu?
+This can’t be undone.	Šo nevar atsaukt.
+Untitled	Bez nosaukuma
+Details	Informācija
+Hide details	Slēpt informāciju
+Save	Saglabāt
+Cancel	Atcelt
+Add	Pievienot
+Part of a repeating series with changes; edit it in the app that made it.	Atkārtotas sērijas daļa ar izmaiņām; rediģē to lietotnē, kas to izveidoja.
+This calendar is read only.	Šis kalendārs ir tikai lasāms.
+Type it: Dinner with Ada friday 7pm at Osteria	Raksti: Vakariņas ar Adu piektdien plkst. 19 Osteria
+There is no calendar to add to. Add an account or a calendar in Settings.	Nav kalendāra, kam pievienot. Pievieno kontu vai kalendāru iestatījumos.
+Choose a calendar first	Vispirms izvēlies kalendāru
+The date should look like 2026-11-24	Datumam jāizskatās šādi: 2026-11-24
+The start time should look like 09:30	Sākuma laikam jāizskatās šādi: 09:30
+The end time should look like 10:30	Beigu laikam jāizskatās šādi: 10:30
+The event ends before it starts	Notikums beidzas, pirms tas sākas
+General	Vispārīgi
+Accounts	Konti
+Appearance	Izskats
+System	Sistēma
+Light	Gaišs
+Dark	Tumšs
+Language	Valoda
+Automatic	Automātiski
+Animations	Animācijas
+On	Ieslēgts
+Off	Izslēgts
+Default view	Noklusējuma skats
+Day starts at	Diena sākas plkst.
+New events go to	Jaunie notikumi tiek saglabāti
+CalDAV · provided by artcraftCloud	CalDAV · nodrošina artcraftCloud
+Subscription (read only)	Abonements (tikai lasāms)
+Opened file	Atvērts fails
+File	Fails
+On this device	Šajā ierīcē
+Remove	Noņemt
+Add an account	Pievienot kontu
+CalDAV account	CalDAV konts
+Subscription (.ics)	Abonements (.ics)
+Name	Nosaukums
+Work	Darbs
+Address	Adrese
+User name	Lietotājvārds
+Password	Parole
+App password	Lietotnes parole
+Connect	Savienot
+Enter the server address, starting with https://	Ievadi servera adresi, kas sākas ar https://
+iCloud: https://caldav.icloud.com with an app-specific password. Fastmail: https://caldav.fastmail.com. Nextcloud: https://<server>/remote.php/dav. Google needs a sign-in CalendarCraft cannot do yet: add its secret iCal address as a subscription instead.	iCloud: https://caldav.icloud.com ar lietotnei specifisku paroli. Fastmail: https://caldav.fastmail.com. Nextcloud: https://<serveris>/remote.php/dav. Google prasa pierakstīšanos, ko CalendarCraft vēl nespēj veikt: tā vietā pievieno tā slepeno iCal adresi kā abonementu.
+In a plain browser page most servers refuse to answer (CORS). Inside artcraftCloud the requests go through its proxy.	Parastā tīmekļa lapā lielākā daļa serveru atsakās atbildēt (CORS). Programmā artcraftCloud pieprasījumi iet caur tās starpniekserveri.
+Calendar on this device	Kalendārs šajā ierīcē
+Personal	Personīgs
+Create	Izveidot
+Calendar in my files	Kalendārs manos failos
+In my files	Manos failos
+This file changed on another device or tab.	Šis fails tika mainīts citā ierīcē vai cilnē.
+Reload theirs	Ielādēt viņu versiju
+Keep mine	Paturēt manējo
+Save a copy	Saglabāt kopiju
+Someone else changed this calendar. Choose how to continue.	Kāds cits ir mainījis šo kalendāru. Izvēlies, kā turpināt.
+Your calendars were saved as files in Calendars.	Tavi kalendāri tika saglabāti kā faili mapē Calendars.
+Saving your calendars as files…	Kalendāri tiek saglabāti kā faili…
+Could not save the calendar as a file.	Kalendāru neizdevās saglabāt kā failu.
+Reloaded from your files	Pārlādēts no taviem failiem
+A copy was saved	Kopija saglabāta
+Check files every	Pārbaudīt failus ik pēc
+minutes	minūtēm
+This event changed on the server and was reloaded.	Šis notikums serverī tika mainīts un pārlādēts.
+OK	Labi
+Connect an MCP client over stdio:	Savieno MCP klientu, izmantojot stdio:
+Try a request against this calendar:	Izmēģini pieprasījumu šim kalendāram:
+Run	Palaist
+Custom…	Pielāgots…
+Every	Katru
+Days	Dienas
+Ends	Beidzas
+After	Pēc
+On date	Datumā
+times	reizēm
+day	diena
+days	dienas
+week	nedēļa
+weeks	nedēļas
+month	mēnesis
+months	mēneši
+year	gads
+years	gadi
+Day {n}	{n}. diena
+first	pirmā
+second	otrā
+third	trešā
+fourth	ceturtā
+fifth	piektā
+last	pēdējā
+second to last	priekšpēdējā
+Pick at least one day.	Izvēlies vismaz vienu dienu.
+Every {n} days	Ik pēc {n} dienām
+Every {n} weeks	Ik pēc {n} nedēļām
+Every {n} months	Ik pēc {n} mēnešiem
+Every {n} years	Ik pēc {n} gadiem
+Every hour	Katru stundu
+Every {n} hours	Ik pēc {n} stundām
+Every minute	Katru minūti
+Every {n} minutes	Ik pēc {n} minūtēm
+Every second	Katru sekundi
+Every {n} seconds	Ik pēc {n} sekundēm
+on {days}	{days}
+weekdays	darbdienās
+weekends	nedēļas nogalēs
+on the {nth} {day}	mēneša {nth} {day}
+on day {n}	mēneša {n}. dienā
+the last day	pēdējā dienā
+on {date}	{date}
+in {months}	{months}
+, once	, vienu reizi
+, {n} times	, {n} reizes
+until {date}	līdz {date}
+ (and more rules)	 (un citi noteikumi)
+This repeat was made in another app and has parts CalendarCraft can’t edit, so it is kept as it is. Pick another repeat to replace it.	Šis atkārtojums tika izveidots citā lietotnē, un tam ir daļas, ko CalendarCraft nevar rediģēt, tāpēc tas tiek paturēts tāds, kāds ir. Izvēlies citu atkārtojumu, lai to aizstātu.
+The repeat count should be a number from 1 to 999	Atkārtojumu skaitam jābūt skaitlim no 1 līdz 999
+The repeat interval should be a number from 1 to 999	Atkārtošanas intervālam jābūt skaitlim no 1 līdz 999
+The repeat end date should look like 2026-12-31	Atkārtojuma beigu datumam jāizskatās šādi: 2026-12-31
+The repeat ends before the event starts	Atkārtojums beidzas, pirms notikums sākas
+Sidebar	Sānjosla
+Hide the sidebar	Slēpt sānjoslu
+Show the sidebar	Rādīt sānjoslu
+month.long.1	janvāris
+month.long.2	februāris
+month.long.3	marts
+month.long.4	aprīlis
+month.long.5	maijs
+month.long.6	jūnijs
+month.long.7	jūlijs
+month.long.8	augusts
+month.long.9	septembris
+month.long.10	oktobris
+month.long.11	novembris
+month.long.12	decembris
+month.short.1	janv.
+month.short.2	febr.
+month.short.3	marts
+month.short.4	apr.
+month.short.5	maijs
+month.short.6	jūn.
+month.short.7	jūl.
+month.short.8	aug.
+month.short.9	sept.
+month.short.10	okt.
+month.short.11	nov.
+month.short.12	dec.
+day.long.1	pirmdiena
+day.long.2	otrdiena
+day.long.3	trešdiena
+day.long.4	ceturtdiena
+day.long.5	piektdiena
+day.long.6	sestdiena
+day.long.7	svētdiena
+day.short.1	P
+day.short.2	O
+day.short.3	T
+day.short.4	C
+day.short.5	Pk
+day.short.6	S
+day.short.7	Sv

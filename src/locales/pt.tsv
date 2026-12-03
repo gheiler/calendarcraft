@@ -1,0 +1,248 @@
+# CalendarCraft, pt: English<TAB>translation. Keep {placeholders}. month.*, day.* rows are the month and weekday names (day 1 = Monday).
+No matches	Sem resultados
+Past	Passados
+Tomorrow	Amanhã
+more – type more to narrow the search	mais – escreva mais para restringir a pesquisa
+All	Todos
+Sets	Conjuntos
+Edit sets	Editar conjuntos
+New set	Novo conjunto
+No calendars	Sem calendários
+This set has no calendars left, so nothing is shown. Edit it in Settings › Sets.	Este conjunto já não tem calendários, por isso não é apresentado nada. Edite-o em Definições › Conjuntos.
+A set shows only the calendars you pick, such as Work or Family. Its pill appears in the sidebar next to All.	Um conjunto mostra apenas os calendários que escolher, como Trabalho ou Família. O respetivo botão aparece na barra lateral junto a Todos.
+Delete this set? Its calendars and events stay.	Eliminar este conjunto? Os respetivos calendários e eventos mantêm-se.
+Add a calendar account first.	Adicione primeiro uma conta de calendário.
+Give the set a name.	Dê um nome ao conjunto.
+Pick at least one calendar.	Escolha pelo menos um calendário.
+Day	Dia
+Week	Semana
+Month	Mês
+Quarter	Trimestre
+Year	Ano
+Today	Hoje
+Next	Seguinte
+Previous	Anterior
+New	Novo
+New event	Novo evento
+New event (⌘N)	Novo evento (⌘N)
+Search	Pesquisar
+Settings	Definições
+Show or hide the sidebar	Mostrar ou ocultar a barra lateral
+Lunch with Maya tomorrow at 12:30	Almoço com a Maya amanhã às 12:30
+Calendars	Calendários
+Calendar	Calendário
+Add a calendar account	Adicionar uma conta de calendário
+Edit	Editar
+Enter password	Introduzir palavra-passe
+Unchanged	Inalterada
+Enter the password	Introduza a palavra-passe
+Leave the password empty to keep the saved one.	Deixe a palavra-passe vazia para manter a guardada.
+No password is saved for this account.	Não há palavra-passe guardada para esta conta.
+No saved password for this account. Enter it again in Settings › Accounts.	Não há palavra-passe guardada para esta conta. Introduza-a novamente em Definições › Contas.
+Refresh	Atualizar
+No events	Sem eventos
+all-day	dia inteiro
+All-day	Dia inteiro
+continues	continua
+more	mais
+events	eventos
+event	evento
+Added	Adicionado
+Saved	Guardado
+Deleted	Eliminado
+Title	Título
+Close	Fechar
+Choose…	Escolher…
+Date	Data
+Until	Até
+same day	mesmo dia
+Time zone	Fuso horário
+Location	Localização
+Add location	Adicionar localização
+Link	Ligação
+Alert	Alerta
+None	Nenhum
+At time of event	À hora do evento
+5 minutes before	5 minutos antes
+10 minutes before	10 minutos antes
+15 minutes before	15 minutos antes
+30 minutes before	30 minutos antes
+1 hour before	1 hora antes
+1 day before	1 dia antes
+Repeat	Repetir
+Never	Nunca
+Every day	Todos os dias
+Every week	Todas as semanas
+Every month	Todos os meses
+Every year	Todos os anos
+Custom	Personalizado
+repeats	repete-se
+Notes	Notas
+Add notes	Adicionar notas
+Delete	Eliminar
+Delete event	Eliminar evento
+Keep	Manter
+Delete event?	Eliminar o evento?
+This can’t be undone.	Esta ação não pode ser anulada.
+Untitled	Sem título
+Details	Detalhes
+Hide details	Ocultar detalhes
+Save	Guardar
+Cancel	Cancelar
+Add	Adicionar
+Part of a repeating series with changes; edit it in the app that made it.	Parte de uma série repetida com alterações; edite-a na aplicação que a criou.
+This calendar is read only.	Este calendário é só de leitura.
+Type it: Dinner with Ada friday 7pm at Osteria	Escreva: Jantar com a Ada sexta às 19h na Osteria
+There is no calendar to add to. Add an account or a calendar in Settings.	Não há nenhum calendário a que adicionar. Adicione uma conta ou um calendário nas Definições.
+Choose a calendar first	Escolha primeiro um calendário
+The date should look like 2026-11-24	A data deve ter este aspeto: 2026-11-24
+The start time should look like 09:30	A hora de início deve ter este aspeto: 09:30
+The end time should look like 10:30	A hora de fim deve ter este aspeto: 10:30
+The event ends before it starts	O evento termina antes de começar
+General	Geral
+Accounts	Contas
+Appearance	Aspeto
+System	Sistema
+Light	Claro
+Dark	Escuro
+Language	Idioma
+Automatic	Automático
+Animations	Animações
+On	Ativado
+Off	Desativado
+Default view	Vista predefinida
+Day starts at	O dia começa às
+New events go to	Os novos eventos vão para
+CalDAV · provided by artcraftCloud	CalDAV · fornecido pelo artcraftCloud
+Subscription (read only)	Subscrição (só de leitura)
+Opened file	Ficheiro aberto
+File	Ficheiro
+On this device	Neste dispositivo
+Remove	Remover
+Add an account	Adicionar uma conta
+CalDAV account	Conta CalDAV
+Subscription (.ics)	Subscrição (.ics)
+Name	Nome
+Work	Trabalho
+Address	Endereço
+User name	Nome de utilizador
+Password	Palavra-passe
+App password	Palavra-passe da aplicação
+Connect	Ligar
+Enter the server address, starting with https://	Introduza o endereço do servidor, começando por https://
+iCloud: https://caldav.icloud.com with an app-specific password. Fastmail: https://caldav.fastmail.com. Nextcloud: https://<server>/remote.php/dav. Google needs a sign-in CalendarCraft cannot do yet: add its secret iCal address as a subscription instead.	iCloud: https://caldav.icloud.com com uma palavra-passe específica da aplicação. Fastmail: https://caldav.fastmail.com. Nextcloud: https://<servidor>/remote.php/dav. O Google exige um início de sessão que o CalendarCraft ainda não consegue fazer: adicione antes o seu endereço iCal secreto como subscrição.
+In a plain browser page most servers refuse to answer (CORS). Inside artcraftCloud the requests go through its proxy.	Numa página web simples, a maioria dos servidores recusa-se a responder (CORS). Dentro do artcraftCloud, os pedidos passam pelo seu proxy.
+Calendar on this device	Calendário neste dispositivo
+Personal	Pessoal
+Create	Criar
+Calendar in my files	Calendário nos meus ficheiros
+In my files	Nos meus ficheiros
+This file changed on another device or tab.	Este ficheiro foi alterado noutro dispositivo ou separador.
+Reload theirs	Carregar o deles
+Keep mine	Manter o meu
+Save a copy	Guardar uma cópia
+Someone else changed this calendar. Choose how to continue.	Outra pessoa alterou este calendário. Escolha como continuar.
+Your calendars were saved as files in Calendars.	Os seus calendários foram guardados como ficheiros em Calendars.
+Saving your calendars as files…	A guardar os seus calendários como ficheiros…
+Could not save the calendar as a file.	Não foi possível guardar o calendário como ficheiro.
+Reloaded from your files	Recarregado a partir dos seus ficheiros
+A copy was saved	Foi guardada uma cópia
+Check files every	Verificar ficheiros a cada
+minutes	minutos
+This event changed on the server and was reloaded.	Este evento foi alterado no servidor e foi recarregado.
+OK	OK
+Connect an MCP client over stdio:	Ligue um cliente MCP através de stdio:
+Try a request against this calendar:	Experimente um pedido a este calendário:
+Run	Executar
+Custom…	Personalizado…
+Every	A cada
+Days	Dias
+Ends	Termina
+After	Após
+On date	Na data
+times	vezes
+day	dia
+days	dias
+week	semana
+weeks	semanas
+month	mês
+months	meses
+year	ano
+years	anos
+Day {n}	Dia {n}
+first	primeiro
+second	segundo
+third	terceiro
+fourth	quarto
+fifth	quinto
+last	último
+second to last	penúltimo
+Pick at least one day.	Escolha pelo menos um dia.
+Every {n} days	A cada {n} dias
+Every {n} weeks	A cada {n} semanas
+Every {n} months	A cada {n} meses
+Every {n} years	A cada {n} anos
+Every hour	Todas as horas
+Every {n} hours	A cada {n} horas
+Every minute	Todos os minutos
+Every {n} minutes	A cada {n} minutos
+Every second	Todos os segundos
+Every {n} seconds	A cada {n} segundos
+on {days}	às {days}
+weekdays	dias úteis
+weekends	fins de semana
+on the {nth} {day}	no {nth} {day}
+on day {n}	no dia {n}
+the last day	no último dia
+on {date}	em {date}
+in {months}	em {months}
+, once	, uma vez
+, {n} times	, {n} vezes
+until {date}	até {date}
+ (and more rules)	 (e mais regras)
+This repeat was made in another app and has parts CalendarCraft can’t edit, so it is kept as it is. Pick another repeat to replace it.	Esta repetição foi criada noutra aplicação e tem partes que o CalendarCraft não consegue editar, por isso é mantida como está. Escolha outra repetição para a substituir.
+The repeat count should be a number from 1 to 999	O número de repetições deve ser um número de 1 a 999
+The repeat interval should be a number from 1 to 999	O intervalo de repetição deve ser um número de 1 a 999
+The repeat end date should look like 2026-12-31	A data de fim da repetição deve ter este aspeto: 2026-12-31
+The repeat ends before the event starts	A repetição termina antes de o evento começar
+Sidebar	Barra lateral
+Hide the sidebar	Ocultar a barra lateral
+Show the sidebar	Mostrar a barra lateral
+month.long.1	janeiro
+month.long.2	fevereiro
+month.long.3	março
+month.long.4	abril
+month.long.5	maio
+month.long.6	junho
+month.long.7	julho
+month.long.8	agosto
+month.long.9	setembro
+month.long.10	outubro
+month.long.11	novembro
+month.long.12	dezembro
+month.short.1	jan
+month.short.2	fev
+month.short.3	mar
+month.short.4	abr
+month.short.5	mai
+month.short.6	jun
+month.short.7	jul
+month.short.8	ago
+month.short.9	set
+month.short.10	out
+month.short.11	nov
+month.short.12	dez
+day.long.1	segunda-feira
+day.long.2	terça-feira
+day.long.3	quarta-feira
+day.long.4	quinta-feira
+day.long.5	sexta-feira
+day.long.6	sábado
+day.long.7	domingo
+day.short.1	seg
+day.short.2	ter
+day.short.3	qua
+day.short.4	qui
+day.short.5	sex
+day.short.6	sáb
+day.short.7	dom

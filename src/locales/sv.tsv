@@ -1,0 +1,248 @@
+# CalendarCraft, sv: English<TAB>translation. Keep {placeholders}. month.*, day.* rows are the month and weekday names (day 1 = Monday).
+No matches	Inga träffar
+Past	Tidigare
+Tomorrow	I morgon
+more – type more to narrow the search	fler – skriv mer för att begränsa sökningen
+All	Alla
+Sets	Grupper
+Edit sets	Redigera grupper
+New set	Ny grupp
+No calendars	Inga kalendrar
+This set has no calendars left, so nothing is shown. Edit it in Settings › Sets.	Den här gruppen har inga kalendrar kvar, så ingenting visas. Redigera den under Inställningar › Grupper.
+A set shows only the calendars you pick, such as Work or Family. Its pill appears in the sidebar next to All.	En grupp visar bara de kalendrar du väljer, till exempel Jobb eller Familj. Dess knapp visas i sidofältet bredvid Alla.
+Delete this set? Its calendars and events stay.	Ta bort den här gruppen? Dess kalendrar och händelser finns kvar.
+Add a calendar account first.	Lägg först till ett kalenderkonto.
+Give the set a name.	Ge gruppen ett namn.
+Pick at least one calendar.	Välj minst en kalender.
+Day	Dag
+Week	Vecka
+Month	Månad
+Quarter	Kvartal
+Year	År
+Today	Idag
+Next	Nästa
+Previous	Föregående
+New	Ny
+New event	Ny händelse
+New event (⌘N)	Ny händelse (⌘N)
+Search	Sök
+Settings	Inställningar
+Show or hide the sidebar	Visa eller dölj sidofältet
+Lunch with Maya tomorrow at 12:30	Lunch med Maya i morgon kl. 12.30
+Calendars	Kalendrar
+Calendar	Kalender
+Add a calendar account	Lägg till ett kalenderkonto
+Edit	Redigera
+Enter password	Ange lösenord
+Unchanged	Oförändrat
+Enter the password	Ange lösenordet
+Leave the password empty to keep the saved one.	Lämna lösenordet tomt för att behålla det sparade.
+No password is saved for this account.	Inget lösenord är sparat för det här kontot.
+No saved password for this account. Enter it again in Settings › Accounts.	Inget lösenord är sparat för det här kontot. Ange det igen under Inställningar › Konton.
+Refresh	Uppdatera
+No events	Inga händelser
+all-day	heldag
+All-day	Heldag
+continues	fortsätter
+more	fler
+events	händelser
+event	händelse
+Added	Tillagd
+Saved	Sparad
+Deleted	Borttagen
+Title	Titel
+Close	Stäng
+Choose…	Välj…
+Date	Datum
+Until	Till
+same day	samma dag
+Time zone	Tidszon
+Location	Plats
+Add location	Lägg till plats
+Link	Länk
+Alert	Påminnelse
+None	Ingen
+At time of event	När händelsen börjar
+5 minutes before	5 minuter före
+10 minutes before	10 minuter före
+15 minutes before	15 minuter före
+30 minutes before	30 minuter före
+1 hour before	1 timme före
+1 day before	1 dag före
+Repeat	Upprepa
+Never	Aldrig
+Every day	Varje dag
+Every week	Varje vecka
+Every month	Varje månad
+Every year	Varje år
+Custom	Anpassad
+repeats	upprepas
+Notes	Anteckningar
+Add notes	Lägg till anteckningar
+Delete	Ta bort
+Delete event	Ta bort händelse
+Keep	Behåll
+Delete event?	Ta bort händelsen?
+This can’t be undone.	Det går inte att ångra.
+Untitled	Utan titel
+Details	Detaljer
+Hide details	Dölj detaljer
+Save	Spara
+Cancel	Avbryt
+Add	Lägg till
+Part of a repeating series with changes; edit it in the app that made it.	Del av en upprepad serie med ändringar; redigera den i appen som skapade den.
+This calendar is read only.	Den här kalendern är skrivskyddad.
+Type it: Dinner with Ada friday 7pm at Osteria	Skriv: Middag med Ada fredag kl. 19 på Osteria
+There is no calendar to add to. Add an account or a calendar in Settings.	Det finns ingen kalender att lägga till i. Lägg till ett konto eller en kalender i Inställningar.
+Choose a calendar first	Välj först en kalender
+The date should look like 2026-11-24	Datumet ska se ut så här: 2026-11-24
+The start time should look like 09:30	Starttiden ska se ut så här: 09:30
+The end time should look like 10:30	Sluttiden ska se ut så här: 10:30
+The event ends before it starts	Händelsen slutar innan den börjar
+General	Allmänt
+Accounts	Konton
+Appearance	Utseende
+System	System
+Light	Ljust
+Dark	Mörkt
+Language	Språk
+Automatic	Automatiskt
+Animations	Animationer
+On	På
+Off	Av
+Default view	Standardvy
+Day starts at	Dagen börjar kl.
+New events go to	Nya händelser läggs i
+CalDAV · provided by artcraftCloud	CalDAV · tillhandahålls av artcraftCloud
+Subscription (read only)	Prenumeration (skrivskyddad)
+Opened file	Öppnad fil
+File	Fil
+On this device	På den här enheten
+Remove	Ta bort
+Add an account	Lägg till ett konto
+CalDAV account	CalDAV-konto
+Subscription (.ics)	Prenumeration (.ics)
+Name	Namn
+Work	Jobb
+Address	Adress
+User name	Användarnamn
+Password	Lösenord
+App password	Applösenord
+Connect	Anslut
+Enter the server address, starting with https://	Ange serveradressen, som börjar med https://
+iCloud: https://caldav.icloud.com with an app-specific password. Fastmail: https://caldav.fastmail.com. Nextcloud: https://<server>/remote.php/dav. Google needs a sign-in CalendarCraft cannot do yet: add its secret iCal address as a subscription instead.	iCloud: https://caldav.icloud.com med ett appspecifikt lösenord. Fastmail: https://caldav.fastmail.com. Nextcloud: https://<server>/remote.php/dav. Google kräver en inloggning som CalendarCraft ännu inte kan göra: lägg i stället till dess hemliga iCal-adress som en prenumeration.
+In a plain browser page most servers refuse to answer (CORS). Inside artcraftCloud the requests go through its proxy.	På en vanlig webbsida vägrar de flesta servrar svara (CORS). Inuti artcraftCloud går förfrågningarna via dess proxy.
+Calendar on this device	Kalender på den här enheten
+Personal	Personlig
+Create	Skapa
+Calendar in my files	Kalender i mina filer
+In my files	I mina filer
+This file changed on another device or tab.	Den här filen ändrades på en annan enhet eller flik.
+Reload theirs	Läs in deras
+Keep mine	Behåll min
+Save a copy	Spara en kopia
+Someone else changed this calendar. Choose how to continue.	Någon annan har ändrat den här kalendern. Välj hur du vill fortsätta.
+Your calendars were saved as files in Calendars.	Dina kalendrar sparades som filer i Calendars.
+Saving your calendars as files…	Sparar dina kalendrar som filer…
+Could not save the calendar as a file.	Kalendern kunde inte sparas som fil.
+Reloaded from your files	Omläst från dina filer
+A copy was saved	En kopia sparades
+Check files every	Kontrollera filer var
+minutes	minuter
+This event changed on the server and was reloaded.	Den här händelsen ändrades på servern och lästes in igen.
+OK	OK
+Connect an MCP client over stdio:	Anslut en MCP-klient via stdio:
+Try a request against this calendar:	Prova en förfrågan mot den här kalendern:
+Run	Kör
+Custom…	Anpassad…
+Every	Var
+Days	Dagar
+Ends	Slutar
+After	Efter
+On date	På datum
+times	gånger
+day	dag
+days	dagar
+week	vecka
+weeks	veckor
+month	månad
+months	månader
+year	år
+years	år
+Day {n}	Dag {n}
+first	första
+second	andra
+third	tredje
+fourth	fjärde
+fifth	femte
+last	sista
+second to last	näst sista
+Pick at least one day.	Välj minst en dag.
+Every {n} days	Var {n}:e dag
+Every {n} weeks	Var {n}:e vecka
+Every {n} months	Var {n}:e månad
+Every {n} years	Vart {n}:e år
+Every hour	Varje timme
+Every {n} hours	Var {n}:e timme
+Every minute	Varje minut
+Every {n} minutes	Var {n}:e minut
+Every second	Varje sekund
+Every {n} seconds	Var {n}:e sekund
+on {days}	på {days}
+weekdays	vardagar
+weekends	helger
+on the {nth} {day}	på {nth} {day}
+on day {n}	på dag {n}
+the last day	sista dagen
+on {date}	den {date}
+in {months}	i {months}
+, once	, en gång
+, {n} times	, {n} gånger
+until {date}	till {date}
+ (and more rules)	 (och fler regler)
+This repeat was made in another app and has parts CalendarCraft can’t edit, so it is kept as it is. Pick another repeat to replace it.	Den här upprepningen skapades i en annan app och har delar som CalendarCraft inte kan redigera, så den behålls som den är. Välj en annan upprepning för att ersätta den.
+The repeat count should be a number from 1 to 999	Antalet upprepningar ska vara ett tal från 1 till 999
+The repeat interval should be a number from 1 to 999	Upprepningsintervallet ska vara ett tal från 1 till 999
+The repeat end date should look like 2026-12-31	Slutdatumet för upprepningen ska se ut så här: 2026-12-31
+The repeat ends before the event starts	Upprepningen slutar innan händelsen börjar
+Sidebar	Sidofält
+Hide the sidebar	Dölj sidofältet
+Show the sidebar	Visa sidofältet
+month.long.1	januari
+month.long.2	februari
+month.long.3	mars
+month.long.4	april
+month.long.5	maj
+month.long.6	juni
+month.long.7	juli
+month.long.8	augusti
+month.long.9	september
+month.long.10	oktober
+month.long.11	november
+month.long.12	december
+month.short.1	jan.
+month.short.2	feb.
+month.short.3	mars
+month.short.4	apr.
+month.short.5	maj
+month.short.6	juni
+month.short.7	juli
+month.short.8	aug.
+month.short.9	sep.
+month.short.10	okt.
+month.short.11	nov.
+month.short.12	dec.
+day.long.1	måndag
+day.long.2	tisdag
+day.long.3	onsdag
+day.long.4	torsdag
+day.long.5	fredag
+day.long.6	lördag
+day.long.7	söndag
+day.short.1	mån
+day.short.2	tis
+day.short.3	ons
+day.short.4	tors
+day.short.5	fre
+day.short.6	lör
+day.short.7	sön

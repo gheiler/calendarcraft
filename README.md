@@ -53,7 +53,7 @@ understands sentences ("Dinner with Ada friday 7pm at Osteria"), and runs inside
   32 px high), follows the system theme unless set. Saturday and Sunday have a faint blue tint
   (and blue weekday names) in Month, Week and Quarter; days outside the month are clearly greyer,
   with their numbers and events faded.
-- **Languages:** English, Deutsch, Español, Français, Italiano, Português (Brasil).
+- **Languages:** all 24 official EU languages (български, hrvatski, čeština, dansk, Nederlands, English, eesti, suomi, français, Deutsch, Ελληνικά, magyar, Gaeilge, italiano, latviešu, lietuvių, Malti, polski, português, română, slovenčina, slovenščina, español, svenska) and Português (Brasil). The texts live in `src/locales/<code>.tsv`; a text a language lacks shows in English.
 - **Accounts:** CalDAV (iCloud, Fastmail, Nextcloud, Stalwart, any RFC 4791 server), `.ics` feeds
   (read only), local calendars (standalone) or `.ics` files in the host's drive (artcraftCloud), and opened `.ics` files. See [docs/accounts.md](docs/accounts.md).
 - **MCP server** (`calendarcraft --mcp` or `calendarcraft-mcp`): list, create and parse events

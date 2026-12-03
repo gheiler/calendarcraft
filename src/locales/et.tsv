@@ -1,0 +1,248 @@
+# CalendarCraft, et: English<TAB>translation. Keep {placeholders}. month.*, day.* rows are the month and weekday names (day 1 = Monday).
+No matches	Vasteid pole
+Past	Möödunud
+Tomorrow	Homme
+more – type more to narrow the search	veel – kirjuta rohkem, et otsingut kitsendada
+All	Kõik
+Sets	Komplektid
+Edit sets	Muuda komplekte
+New set	Uus komplekt
+No calendars	Kalendreid pole
+This set has no calendars left, so nothing is shown. Edit it in Settings › Sets.	Selles komplektis pole enam kalendreid, seega ei kuvata midagi. Muuda seda jaotises Seaded › Komplektid.
+A set shows only the calendars you pick, such as Work or Family. Its pill appears in the sidebar next to All.	Komplekt näitab ainult sinu valitud kalendreid, näiteks Töö või Pere. Selle nupp ilmub külgribale Kõik kõrvale.
+Delete this set? Its calendars and events stay.	Kas kustutada see komplekt? Selle kalendrid ja sündmused jäävad alles.
+Add a calendar account first.	Lisa esmalt kalendrikonto.
+Give the set a name.	Anna komplektile nimi.
+Pick at least one calendar.	Vali vähemalt üks kalender.
+Day	Päev
+Week	Nädal
+Month	Kuu
+Quarter	Kvartal
+Year	Aasta
+Today	Täna
+Next	Järgmine
+Previous	Eelmine
+New	Uus
+New event	Uus sündmus
+New event (⌘N)	Uus sündmus (⌘N)
+Search	Otsi
+Settings	Seaded
+Show or hide the sidebar	Näita või peida külgriba
+Lunch with Maya tomorrow at 12:30	Lõuna Maiaga homme kell 12.30
+Calendars	Kalendrid
+Calendar	Kalender
+Add a calendar account	Lisa kalendrikonto
+Edit	Muuda
+Enter password	Sisesta parool
+Unchanged	Muutmata
+Enter the password	Sisesta parool
+Leave the password empty to keep the saved one.	Salvestatud parooli säilitamiseks jäta väli tühjaks.
+No password is saved for this account.	Selle konto jaoks pole parooli salvestatud.
+No saved password for this account. Enter it again in Settings › Accounts.	Selle konto jaoks pole parooli salvestatud. Sisesta see uuesti jaotises Seaded › Kontod.
+Refresh	Värskenda
+No events	Sündmusi pole
+all-day	terve päev
+All-day	Terve päev
+continues	jätkub
+more	veel
+events	sündmust
+event	sündmus
+Added	Lisatud
+Saved	Salvestatud
+Deleted	Kustutatud
+Title	Pealkiri
+Close	Sulge
+Choose…	Vali…
+Date	Kuupäev
+Until	Kuni
+same day	sama päev
+Time zone	Ajavöönd
+Location	Asukoht
+Add location	Lisa asukoht
+Link	Link
+Alert	Meeldetuletus
+None	Puudub
+At time of event	Sündmuse ajal
+5 minutes before	5 minutit enne
+10 minutes before	10 minutit enne
+15 minutes before	15 minutit enne
+30 minutes before	30 minutit enne
+1 hour before	1 tund enne
+1 day before	1 päev enne
+Repeat	Kordus
+Never	Mitte kunagi
+Every day	Iga päev
+Every week	Iga nädal
+Every month	Iga kuu
+Every year	Iga aasta
+Custom	Kohandatud
+repeats	kordub
+Notes	Märkmed
+Add notes	Lisa märkmed
+Delete	Kustuta
+Delete event	Kustuta sündmus
+Keep	Jäta alles
+Delete event?	Kas kustutada sündmus?
+This can’t be undone.	Seda ei saa tagasi võtta.
+Untitled	Pealkirjata
+Details	Üksikasjad
+Hide details	Peida üksikasjad
+Save	Salvesta
+Cancel	Tühista
+Add	Lisa
+Part of a repeating series with changes; edit it in the app that made it.	Osa muudatustega korduvast seeriast; muuda seda rakenduses, mis selle lõi.
+This calendar is read only.	See kalender on kirjutuskaitstud.
+Type it: Dinner with Ada friday 7pm at Osteria	Kirjuta: Õhtusöök Adaga reedel kell 19 Osterias
+There is no calendar to add to. Add an account or a calendar in Settings.	Pole kalendrit, kuhu lisada. Lisa konto või kalender seadetes.
+Choose a calendar first	Vali esmalt kalender
+The date should look like 2026-11-24	Kuupäev peaks välja nägema nii: 2026-11-24
+The start time should look like 09:30	Algusaeg peaks välja nägema nii: 09:30
+The end time should look like 10:30	Lõpuaeg peaks välja nägema nii: 10:30
+The event ends before it starts	Sündmus lõpeb enne algust
+General	Üldine
+Accounts	Kontod
+Appearance	Välimus
+System	Süsteem
+Light	Hele
+Dark	Tume
+Language	Keel
+Automatic	Automaatne
+Animations	Animatsioonid
+On	Sees
+Off	Väljas
+Default view	Vaikevaade
+Day starts at	Päev algab kell
+New events go to	Uued sündmused lähevad kalendrisse
+CalDAV · provided by artcraftCloud	CalDAV · pakub artcraftCloud
+Subscription (read only)	Tellimus (kirjutuskaitstud)
+Opened file	Avatud fail
+File	Fail
+On this device	Selles seadmes
+Remove	Eemalda
+Add an account	Lisa konto
+CalDAV account	CalDAV-konto
+Subscription (.ics)	Tellimus (.ics)
+Name	Nimi
+Work	Töö
+Address	Aadress
+User name	Kasutajanimi
+Password	Parool
+App password	Rakenduse parool
+Connect	Ühenda
+Enter the server address, starting with https://	Sisesta serveri aadress, mis algab https://
+iCloud: https://caldav.icloud.com with an app-specific password. Fastmail: https://caldav.fastmail.com. Nextcloud: https://<server>/remote.php/dav. Google needs a sign-in CalendarCraft cannot do yet: add its secret iCal address as a subscription instead.	iCloud: https://caldav.icloud.com rakendusespetsiifilise parooliga. Fastmail: https://caldav.fastmail.com. Nextcloud: https://<server>/remote.php/dav. Google nõuab sisselogimist, mida CalendarCraft veel ei oska: lisa selle asemel selle salajane iCal-aadress tellimusena.
+In a plain browser page most servers refuse to answer (CORS). Inside artcraftCloud the requests go through its proxy.	Tavalisel veebilehel keelduvad enamik servereid vastamast (CORS). artcraftCloudis lähevad päringud selle puhverserveri kaudu.
+Calendar on this device	Kalender selles seadmes
+Personal	Isiklik
+Create	Loo
+Calendar in my files	Kalender minu failides
+In my files	Minu failides
+This file changed on another device or tab.	Seda faili muudeti teises seadmes või vahelehel.
+Reload theirs	Laadi nende oma
+Keep mine	Jäta minu oma
+Save a copy	Salvesta koopia
+Someone else changed this calendar. Choose how to continue.	Keegi teine muutis seda kalendrit. Vali, kuidas jätkata.
+Your calendars were saved as files in Calendars.	Sinu kalendrid salvestati failidena kausta Calendars.
+Saving your calendars as files…	Kalendreid salvestatakse failidena…
+Could not save the calendar as a file.	Kalendrit ei õnnestunud failina salvestada.
+Reloaded from your files	Laaditud uuesti sinu failidest
+A copy was saved	Koopia salvestati
+Check files every	Kontrolli faile iga
+minutes	minuti järel
+This event changed on the server and was reloaded.	Seda sündmust muudeti serveris ja see laaditi uuesti.
+OK	OK
+Connect an MCP client over stdio:	Ühenda MCP-klient stdio kaudu:
+Try a request against this calendar:	Proovi selle kalendri vastu päringut:
+Run	Käivita
+Custom…	Kohandatud…
+Every	Iga
+Days	Päeva
+Ends	Lõpeb
+After	Pärast
+On date	Kuupäeval
+times	korda
+day	päev
+days	päeva
+week	nädal
+weeks	nädalat
+month	kuu
+months	kuud
+year	aasta
+years	aastat
+Day {n}	Päev {n}
+first	esimene
+second	teine
+third	kolmas
+fourth	neljas
+fifth	viies
+last	viimane
+second to last	eelviimane
+Pick at least one day.	Vali vähemalt üks päev.
+Every {n} days	Iga {n} päeva järel
+Every {n} weeks	Iga {n} nädala järel
+Every {n} months	Iga {n} kuu järel
+Every {n} years	Iga {n} aasta järel
+Every hour	Iga tund
+Every {n} hours	Iga {n} tunni järel
+Every minute	Iga minut
+Every {n} minutes	Iga {n} minuti järel
+Every second	Iga sekund
+Every {n} seconds	Iga {n} sekundi järel
+on {days}	{days}
+weekdays	tööpäevadel
+weekends	nädalavahetustel
+on the {nth} {day}	{nth} {day}
+on day {n}	{n}. päev
+the last day	viimane päev
+on {date}	{date}
+in {months}	kuudel: {months}
+, once	, üks kord
+, {n} times	, {n} korda
+until {date}	kuni {date}
+ (and more rules)	 (ja veel reegleid)
+This repeat was made in another app and has parts CalendarCraft can’t edit, so it is kept as it is. Pick another repeat to replace it.	See kordus loodi teises rakenduses ja sellel on osi, mida CalendarCraft ei saa muuta, seega jääb see alles nagu on. Asendamiseks vali mõni muu kordus.
+The repeat count should be a number from 1 to 999	Korduste arv peaks olema number vahemikus 1 kuni 999
+The repeat interval should be a number from 1 to 999	Korduse intervall peaks olema number vahemikus 1 kuni 999
+The repeat end date should look like 2026-12-31	Korduse lõppkuupäev peaks välja nägema nii: 2026-12-31
+The repeat ends before the event starts	Kordus lõpeb enne sündmuse algust
+Sidebar	Külgriba
+Hide the sidebar	Peida külgriba
+Show the sidebar	Näita külgriba
+month.long.1	jaanuar
+month.long.2	veebruar
+month.long.3	märts
+month.long.4	aprill
+month.long.5	mai
+month.long.6	juuni
+month.long.7	juuli
+month.long.8	august
+month.long.9	september
+month.long.10	oktoober
+month.long.11	november
+month.long.12	detsember
+month.short.1	jaan
+month.short.2	veebr
+month.short.3	märts
+month.short.4	apr
+month.short.5	mai
+month.short.6	juuni
+month.short.7	juuli
+month.short.8	aug
+month.short.9	sept
+month.short.10	okt
+month.short.11	nov
+month.short.12	dets
+day.long.1	esmaspäev
+day.long.2	teisipäev
+day.long.3	kolmapäev
+day.long.4	neljapäev
+day.long.5	reede
+day.long.6	laupäev
+day.long.7	pühapäev
+day.short.1	E
+day.short.2	T
+day.short.3	K
+day.short.4	N
+day.short.5	R
+day.short.6	L
+day.short.7	P

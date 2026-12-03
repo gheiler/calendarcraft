@@ -1,0 +1,248 @@
+# CalendarCraft, lt: English<TAB>translation. Keep {placeholders}. month.*, day.* rows are the month and weekday names (day 1 = Monday).
+No matches	Rezultatų nėra
+Past	Praėję
+Tomorrow	Rytoj
+more – type more to narrow the search	daugiau – rašykite toliau, kad susiaurintumėte paiešką
+All	Visi
+Sets	Rinkiniai
+Edit sets	Redaguoti rinkinius
+New set	Naujas rinkinys
+No calendars	Kalendorių nėra
+This set has no calendars left, so nothing is shown. Edit it in Settings › Sets.	Šiame rinkinyje nebėra kalendorių, todėl nieko nerodoma. Redaguokite jį skiltyje Nustatymai › Rinkiniai.
+A set shows only the calendars you pick, such as Work or Family. Its pill appears in the sidebar next to All.	Rinkinys rodo tik jūsų pasirinktus kalendorius, pavyzdžiui, Darbas arba Šeima. Jo mygtukas atsiranda šoninėje juostoje šalia Visi.
+Delete this set? Its calendars and events stay.	Ištrinti šį rinkinį? Jo kalendoriai ir įvykiai išlieka.
+Add a calendar account first.	Pirmiausia pridėkite kalendoriaus paskyrą.
+Give the set a name.	Suteikite rinkiniui pavadinimą.
+Pick at least one calendar.	Pasirinkite bent vieną kalendorių.
+Day	Diena
+Week	Savaitė
+Month	Mėnuo
+Quarter	Ketvirtis
+Year	Metai
+Today	Šiandien
+Next	Kitas
+Previous	Ankstesnis
+New	Naujas
+New event	Naujas įvykis
+New event (⌘N)	Naujas įvykis (⌘N)
+Search	Ieškoti
+Settings	Nustatymai
+Show or hide the sidebar	Rodyti arba slėpti šoninę juostą
+Lunch with Maya tomorrow at 12:30	Pietūs su Maja rytoj 12:30
+Calendars	Kalendoriai
+Calendar	Kalendorius
+Add a calendar account	Pridėti kalendoriaus paskyrą
+Edit	Redaguoti
+Enter password	Įveskite slaptažodį
+Unchanged	Nepakeista
+Enter the password	Įveskite slaptažodį
+Leave the password empty to keep the saved one.	Palikite slaptažodį tuščią, kad išsaugotumėte esamą.
+No password is saved for this account.	Šiai paskyrai slaptažodis neišsaugotas.
+No saved password for this account. Enter it again in Settings › Accounts.	Šiai paskyrai slaptažodis neišsaugotas. Įveskite jį dar kartą skiltyje Nustatymai › Paskyros.
+Refresh	Atnaujinti
+No events	Įvykių nėra
+all-day	visą dieną
+All-day	Visą dieną
+continues	tęsiasi
+more	daugiau
+events	įvykiai
+event	įvykis
+Added	Pridėta
+Saved	Išsaugota
+Deleted	Ištrinta
+Title	Pavadinimas
+Close	Uždaryti
+Choose…	Pasirinkti…
+Date	Data
+Until	Iki
+same day	ta pati diena
+Time zone	Laiko juosta
+Location	Vieta
+Add location	Pridėti vietą
+Link	Nuoroda
+Alert	Priminimas
+None	Nėra
+At time of event	Įvykio metu
+5 minutes before	Prieš 5 minutes
+10 minutes before	Prieš 10 minučių
+15 minutes before	Prieš 15 minučių
+30 minutes before	Prieš 30 minučių
+1 hour before	Prieš 1 valandą
+1 day before	Prieš 1 dieną
+Repeat	Kartoti
+Never	Niekada
+Every day	Kiekvieną dieną
+Every week	Kiekvieną savaitę
+Every month	Kiekvieną mėnesį
+Every year	Kiekvienais metais
+Custom	Pasirinktinai
+repeats	kartojasi
+Notes	Užrašai
+Add notes	Pridėti užrašų
+Delete	Ištrinti
+Delete event	Ištrinti įvykį
+Keep	Palikti
+Delete event?	Ištrinti įvykį?
+This can’t be undone.	Šio veiksmo negalima atšaukti.
+Untitled	Be pavadinimo
+Details	Išsami informacija
+Hide details	Slėpti išsamią informaciją
+Save	Išsaugoti
+Cancel	Atšaukti
+Add	Pridėti
+Part of a repeating series with changes; edit it in the app that made it.	Pakeistos kartojamos serijos dalis; redaguokite ją programoje, kuri ją sukūrė.
+This calendar is read only.	Šis kalendorius tik skaitomas.
+Type it: Dinner with Ada friday 7pm at Osteria	Įveskite: Vakarienė su Ada penktadienį 19 val. Osteria
+There is no calendar to add to. Add an account or a calendar in Settings.	Nėra kalendoriaus, kuriam galima pridėti. Nustatymuose pridėkite paskyrą arba kalendorių.
+Choose a calendar first	Pirmiausia pasirinkite kalendorių
+The date should look like 2026-11-24	Data turėtų atrodyti taip: 2026-11-24
+The start time should look like 09:30	Pradžios laikas turėtų atrodyti taip: 09:30
+The end time should look like 10:30	Pabaigos laikas turėtų atrodyti taip: 10:30
+The event ends before it starts	Įvykis baigiasi anksčiau, nei prasideda
+General	Bendra
+Accounts	Paskyros
+Appearance	Išvaizda
+System	Sistema
+Light	Šviesi
+Dark	Tamsi
+Language	Kalba
+Automatic	Automatiškai
+Animations	Animacijos
+On	Įjungta
+Off	Išjungta
+Default view	Numatytasis rodinys
+Day starts at	Diena prasideda
+New events go to	Nauji įvykiai dedami į
+CalDAV · provided by artcraftCloud	CalDAV · teikia artcraftCloud
+Subscription (read only)	Prenumerata (tik skaitoma)
+Opened file	Atidarytas failas
+File	Failas
+On this device	Šiame įrenginyje
+Remove	Pašalinti
+Add an account	Pridėti paskyrą
+CalDAV account	CalDAV paskyra
+Subscription (.ics)	Prenumerata (.ics)
+Name	Pavadinimas
+Work	Darbas
+Address	Adresas
+User name	Naudotojo vardas
+Password	Slaptažodis
+App password	Programos slaptažodis
+Connect	Prisijungti
+Enter the server address, starting with https://	Įveskite serverio adresą, prasidedantį https://
+iCloud: https://caldav.icloud.com with an app-specific password. Fastmail: https://caldav.fastmail.com. Nextcloud: https://<server>/remote.php/dav. Google needs a sign-in CalendarCraft cannot do yet: add its secret iCal address as a subscription instead.	iCloud: https://caldav.icloud.com su programai skirtu slaptažodžiu. Fastmail: https://caldav.fastmail.com. Nextcloud: https://<serveris>/remote.php/dav. „Google“ reikalauja prisijungimo, kurio „CalendarCraft“ dar negali atlikti: vietoj to pridėkite jo slaptą iCal adresą kaip prenumeratą.
+In a plain browser page most servers refuse to answer (CORS). Inside artcraftCloud the requests go through its proxy.	Paprastame tinklalapyje dauguma serverių atsisako atsakyti (CORS). „artcraftCloud“ viduje užklausos eina per jo tarpinį serverį.
+Calendar on this device	Kalendorius šiame įrenginyje
+Personal	Asmeninis
+Create	Sukurti
+Calendar in my files	Kalendorius mano failuose
+In my files	Mano failuose
+This file changed on another device or tab.	Šis failas pasikeitė kitame įrenginyje arba skirtuke.
+Reload theirs	Įkelti jų versiją
+Keep mine	Palikti mano versiją
+Save a copy	Išsaugoti kopiją
+Someone else changed this calendar. Choose how to continue.	Kažkas kitas pakeitė šį kalendorių. Pasirinkite, kaip tęsti.
+Your calendars were saved as files in Calendars.	Jūsų kalendoriai išsaugoti kaip failai aplanke Calendars.
+Saving your calendars as files…	Kalendoriai saugomi kaip failai…
+Could not save the calendar as a file.	Nepavyko išsaugoti kalendoriaus kaip failo.
+Reloaded from your files	Iš naujo įkelta iš jūsų failų
+A copy was saved	Kopija išsaugota
+Check files every	Tikrinti failus kas
+minutes	min.
+This event changed on the server and was reloaded.	Šis įvykis serveryje pasikeitė ir buvo įkeltas iš naujo.
+OK	Gerai
+Connect an MCP client over stdio:	Prijunkite MCP klientą per stdio:
+Try a request against this calendar:	Išbandykite užklausą šiam kalendoriui:
+Run	Vykdyti
+Custom…	Pasirinktinai…
+Every	Kas
+Days	Dienų
+Ends	Baigiasi
+After	Po
+On date	Datą
+times	kartų
+day	diena
+days	dienos
+week	savaitė
+weeks	savaitės
+month	mėnuo
+months	mėnesiai
+year	metai
+years	metai
+Day {n}	{n}-oji diena
+first	pirmas
+second	antras
+third	trečias
+fourth	ketvirtas
+fifth	penktas
+last	paskutinis
+second to last	priešpaskutinis
+Pick at least one day.	Pasirinkite bent vieną dieną.
+Every {n} days	Kas {n} dienas
+Every {n} weeks	Kas {n} savaites
+Every {n} months	Kas {n} mėnesius
+Every {n} years	Kas {n} metus
+Every hour	Kas valandą
+Every {n} hours	Kas {n} valandas
+Every minute	Kas minutę
+Every {n} minutes	Kas {n} minutes
+Every second	Kas sekundę
+Every {n} seconds	Kas {n} sekundes
+on {days}	{days}
+weekdays	darbo dienomis
+weekends	savaitgaliais
+on the {nth} {day}	mėnesio {nth} {day}
+on day {n}	mėnesio {n} dieną
+the last day	paskutinę dieną
+on {date}	{date}
+in {months}	{months}
+, once	, vieną kartą
+, {n} times	, {n} k.
+until {date}	iki {date}
+ (and more rules)	 (ir daugiau taisyklių)
+This repeat was made in another app and has parts CalendarCraft can’t edit, so it is kept as it is. Pick another repeat to replace it.	Šis kartojimas sukurtas kitoje programoje ir turi dalių, kurių „CalendarCraft“ negali redaguoti, todėl jis paliekamas toks, koks yra. Pasirinkite kitą kartojimą, kad jį pakeistumėte.
+The repeat count should be a number from 1 to 999	Kartojimų skaičius turėtų būti skaičius nuo 1 iki 999
+The repeat interval should be a number from 1 to 999	Kartojimo intervalas turėtų būti skaičius nuo 1 iki 999
+The repeat end date should look like 2026-12-31	Kartojimo pabaigos data turėtų atrodyti taip: 2026-12-31
+The repeat ends before the event starts	Kartojimas baigiasi anksčiau, nei prasideda įvykis
+Sidebar	Šoninė juosta
+Hide the sidebar	Slėpti šoninę juostą
+Show the sidebar	Rodyti šoninę juostą
+month.long.1	sausis
+month.long.2	vasaris
+month.long.3	kovas
+month.long.4	balandis
+month.long.5	gegužė
+month.long.6	birželis
+month.long.7	liepa
+month.long.8	rugpjūtis
+month.long.9	rugsėjis
+month.long.10	spalis
+month.long.11	lapkritis
+month.long.12	gruodis
+month.short.1	saus.
+month.short.2	vas.
+month.short.3	kov.
+month.short.4	bal.
+month.short.5	geg.
+month.short.6	birž.
+month.short.7	liep.
+month.short.8	rugp.
+month.short.9	rugs.
+month.short.10	spal.
+month.short.11	lapkr.
+month.short.12	gruod.
+day.long.1	pirmadienis
+day.long.2	antradienis
+day.long.3	trečiadienis
+day.long.4	ketvirtadienis
+day.long.5	penktadienis
+day.long.6	šeštadienis
+day.long.7	sekmadienis
+day.short.1	Pr
+day.short.2	An
+day.short.3	Tr
+day.short.4	Kt
+day.short.5	Pn
+day.short.6	Št
+day.short.7	Sk
