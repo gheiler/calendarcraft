@@ -1,0 +1,248 @@
+# CalendarCraft, sk: English<TAB>translation. Keep {placeholders}. month.*, day.* rows are the month and weekday names (day 1 = Monday).
+No matches	Žiadne výsledky
+Past	Minulé
+Tomorrow	Zajtra
+more – type more to narrow the search	ďalšie – píšte ďalej, aby ste zúžili vyhľadávanie
+All	Všetky
+Sets	Sady
+Edit sets	Upraviť sady
+New set	Nová sada
+No calendars	Žiadne kalendáre
+This set has no calendars left, so nothing is shown. Edit it in Settings › Sets.	V tejto sade už nie sú žiadne kalendáre, takže sa nič nezobrazuje. Upravte ju v Nastavenia › Sady.
+A set shows only the calendars you pick, such as Work or Family. Its pill appears in the sidebar next to All.	Sada zobrazuje iba kalendáre, ktoré vyberiete, napríklad Práca alebo Rodina. Jej tlačidlo sa zobrazí na bočnom paneli vedľa položky Všetky.
+Delete this set? Its calendars and events stay.	Odstrániť túto sadu? Jej kalendáre a udalosti zostanú.
+Add a calendar account first.	Najprv pridajte účet kalendára.
+Give the set a name.	Pomenujte sadu.
+Pick at least one calendar.	Vyberte aspoň jeden kalendár.
+Day	Deň
+Week	Týždeň
+Month	Mesiac
+Quarter	Štvrťrok
+Year	Rok
+Today	Dnes
+Next	Ďalej
+Previous	Späť
+New	Nové
+New event	Nová udalosť
+New event (⌘N)	Nová udalosť (⌘N)
+Search	Hľadať
+Settings	Nastavenia
+Show or hide the sidebar	Zobraziť alebo skryť bočný panel
+Lunch with Maya tomorrow at 12:30	Obed s Majou zajtra o 12:30
+Calendars	Kalendáre
+Calendar	Kalendár
+Add a calendar account	Pridať účet kalendára
+Edit	Upraviť
+Enter password	Zadajte heslo
+Unchanged	Nezmenené
+Enter the password	Zadajte heslo
+Leave the password empty to keep the saved one.	Ak chcete ponechať uložené heslo, nechajte pole prázdne.
+No password is saved for this account.	Pre tento účet nie je uložené žiadne heslo.
+No saved password for this account. Enter it again in Settings › Accounts.	Pre tento účet nie je uložené žiadne heslo. Zadajte ho znova v Nastavenia › Účty.
+Refresh	Obnoviť
+No events	Žiadne udalosti
+all-day	celodenné
+All-day	Celodenné
+continues	pokračuje
+more	ďalšie
+events	udalosti
+event	udalosť
+Added	Pridané
+Saved	Uložené
+Deleted	Odstránené
+Title	Názov
+Close	Zavrieť
+Choose…	Vybrať…
+Date	Dátum
+Until	Do
+same day	ten istý deň
+Time zone	Časové pásmo
+Location	Miesto
+Add location	Pridať miesto
+Link	Odkaz
+Alert	Upozornenie
+None	Žiadne
+At time of event	V čase udalosti
+5 minutes before	5 minút vopred
+10 minutes before	10 minút vopred
+15 minutes before	15 minút vopred
+30 minutes before	30 minút vopred
+1 hour before	1 hodinu vopred
+1 day before	1 deň vopred
+Repeat	Opakovanie
+Never	Nikdy
+Every day	Každý deň
+Every week	Každý týždeň
+Every month	Každý mesiac
+Every year	Každý rok
+Custom	Vlastné
+repeats	opakuje sa
+Notes	Poznámky
+Add notes	Pridať poznámky
+Delete	Odstrániť
+Delete event	Odstrániť udalosť
+Keep	Ponechať
+Delete event?	Odstrániť udalosť?
+This can’t be undone.	Túto akciu nemožno vrátiť späť.
+Untitled	Bez názvu
+Details	Podrobnosti
+Hide details	Skryť podrobnosti
+Save	Uložiť
+Cancel	Zrušiť
+Add	Pridať
+Part of a repeating series with changes; edit it in the app that made it.	Súčasť opakovanej série so zmenami; upravte ju v aplikácii, ktorá ju vytvorila.
+This calendar is read only.	Tento kalendár je len na čítanie.
+Type it: Dinner with Ada friday 7pm at Osteria	Napíšte: Večera s Adou v piatok o 19:00 v Osterii
+There is no calendar to add to. Add an account or a calendar in Settings.	Neexistuje kalendár, do ktorého by sa dalo pridať. Pridajte účet alebo kalendár v Nastaveniach.
+Choose a calendar first	Najprv vyberte kalendár
+The date should look like 2026-11-24	Dátum by mal vyzerať takto: 2026-11-24
+The start time should look like 09:30	Čas začiatku by mal vyzerať takto: 09:30
+The end time should look like 10:30	Čas konca by mal vyzerať takto: 10:30
+The event ends before it starts	Udalosť sa končí skôr, než sa začne
+General	Všeobecné
+Accounts	Účty
+Appearance	Vzhľad
+System	Systém
+Light	Svetlý
+Dark	Tmavý
+Language	Jazyk
+Automatic	Automaticky
+Animations	Animácie
+On	Zap.
+Off	Vyp.
+Default view	Predvolené zobrazenie
+Day starts at	Deň sa začína o
+New events go to	Nové udalosti idú do
+CalDAV · provided by artcraftCloud	CalDAV · poskytuje artcraftCloud
+Subscription (read only)	Odber (len na čítanie)
+Opened file	Otvorený súbor
+File	Súbor
+On this device	Na tomto zariadení
+Remove	Odstrániť
+Add an account	Pridať účet
+CalDAV account	Účet CalDAV
+Subscription (.ics)	Odber (.ics)
+Name	Názov
+Work	Práca
+Address	Adresa
+User name	Používateľské meno
+Password	Heslo
+App password	Heslo aplikácie
+Connect	Pripojiť
+Enter the server address, starting with https://	Zadajte adresu servera začínajúcu https://
+iCloud: https://caldav.icloud.com with an app-specific password. Fastmail: https://caldav.fastmail.com. Nextcloud: https://<server>/remote.php/dav. Google needs a sign-in CalendarCraft cannot do yet: add its secret iCal address as a subscription instead.	iCloud: https://caldav.icloud.com s heslom pre aplikáciu. Fastmail: https://caldav.fastmail.com. Nextcloud: https://<server>/remote.php/dav. Google vyžaduje prihlásenie, ktoré CalendarCraft zatiaľ nevie vykonať: pridajte namiesto toho jeho tajnú adresu iCal ako odber.
+In a plain browser page most servers refuse to answer (CORS). Inside artcraftCloud the requests go through its proxy.	V bežnej webovej stránke väčšina serverov odmietne odpovedať (CORS). V artcraftCloud idú požiadavky cez jeho proxy.
+Calendar on this device	Kalendár na tomto zariadení
+Personal	Osobný
+Create	Vytvoriť
+Calendar in my files	Kalendár v mojich súboroch
+In my files	V mojich súboroch
+This file changed on another device or tab.	Tento súbor sa zmenil na inom zariadení alebo karte.
+Reload theirs	Načítať ich verziu
+Keep mine	Ponechať moju
+Save a copy	Uložiť kópiu
+Someone else changed this calendar. Choose how to continue.	Niekto iný zmenil tento kalendár. Vyberte, ako pokračovať.
+Your calendars were saved as files in Calendars.	Vaše kalendáre boli uložené ako súbory v priečinku Calendars.
+Saving your calendars as files…	Ukladajú sa vaše kalendáre ako súbory…
+Could not save the calendar as a file.	Kalendár sa nepodarilo uložiť ako súbor.
+Reloaded from your files	Znova načítané z vašich súborov
+A copy was saved	Kópia bola uložená
+Check files every	Kontrolovať súbory každých
+minutes	minút
+This event changed on the server and was reloaded.	Táto udalosť sa zmenila na serveri a bola znova načítaná.
+OK	OK
+Connect an MCP client over stdio:	Pripojte klienta MCP cez stdio:
+Try a request against this calendar:	Vyskúšajte požiadavku na tento kalendár:
+Run	Spustiť
+Custom…	Vlastné…
+Every	Každých
+Days	Dní
+Ends	Končí
+After	Po
+On date	Dňa
+times	opakovaniach
+day	deň
+days	dni
+week	týždeň
+weeks	týždne
+month	mesiac
+months	mesiace
+year	rok
+years	roky
+Day {n}	Deň {n}
+first	prvý
+second	druhý
+third	tretí
+fourth	štvrtý
+fifth	piaty
+last	posledný
+second to last	predposledný
+Pick at least one day.	Vyberte aspoň jeden deň.
+Every {n} days	Každých {n} dní
+Every {n} weeks	Každých {n} týždňov
+Every {n} months	Každých {n} mesiacov
+Every {n} years	Každých {n} rokov
+Every hour	Každú hodinu
+Every {n} hours	Každých {n} hodín
+Every minute	Každú minútu
+Every {n} minutes	Každých {n} minút
+Every second	Každú sekundu
+Every {n} seconds	Každých {n} sekúnd
+on {days}	v {days}
+weekdays	vo všedné dni
+weekends	cez víkendy
+on the {nth} {day}	v {nth} {day}
+on day {n}	v deň {n}
+the last day	posledný deň
+on {date}	dňa {date}
+in {months}	v {months}
+, once	, raz
+, {n} times	, {n}×
+until {date}	do {date}
+ (and more rules)	 (a ďalšie pravidlá)
+This repeat was made in another app and has parts CalendarCraft can’t edit, so it is kept as it is. Pick another repeat to replace it.	Toto opakovanie bolo vytvorené v inej aplikácii a má časti, ktoré CalendarCraft nevie upraviť, preto zostáva tak, ako je. Vyberte iné opakovanie, aby ste ho nahradili.
+The repeat count should be a number from 1 to 999	Počet opakovaní by mal byť číslo od 1 do 999
+The repeat interval should be a number from 1 to 999	Interval opakovania by mal byť číslo od 1 do 999
+The repeat end date should look like 2026-12-31	Dátum konca opakovania by mal vyzerať takto: 2026-12-31
+The repeat ends before the event starts	Opakovanie sa končí pred začiatkom udalosti
+Sidebar	Bočný panel
+Hide the sidebar	Skryť bočný panel
+Show the sidebar	Zobraziť bočný panel
+month.long.1	január
+month.long.2	február
+month.long.3	marec
+month.long.4	apríl
+month.long.5	máj
+month.long.6	jún
+month.long.7	júl
+month.long.8	august
+month.long.9	september
+month.long.10	október
+month.long.11	november
+month.long.12	december
+month.short.1	jan
+month.short.2	feb
+month.short.3	mar
+month.short.4	apr
+month.short.5	máj
+month.short.6	jún
+month.short.7	júl
+month.short.8	aug
+month.short.9	sep
+month.short.10	okt
+month.short.11	nov
+month.short.12	dec
+day.long.1	pondelok
+day.long.2	utorok
+day.long.3	streda
+day.long.4	štvrtok
+day.long.5	piatok
+day.long.6	sobota
+day.long.7	nedeľa
+day.short.1	po
+day.short.2	ut
+day.short.3	st
+day.short.4	št
+day.short.5	pi
+day.short.6	so
+day.short.7	ne

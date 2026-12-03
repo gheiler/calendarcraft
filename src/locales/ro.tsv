@@ -1,0 +1,248 @@
+# CalendarCraft, ro: English<TAB>translation. Keep {placeholders}. month.*, day.* rows are the month and weekday names (day 1 = Monday).
+No matches	Niciun rezultat
+Past	Trecute
+Tomorrow	Mâine
+more – type more to narrow the search	mai multe – tastează mai mult pentru a restrânge căutarea
+All	Toate
+Sets	Seturi
+Edit sets	Editează seturile
+New set	Set nou
+No calendars	Niciun calendar
+This set has no calendars left, so nothing is shown. Edit it in Settings › Sets.	Acest set nu mai are calendare, așa că nu se afișează nimic. Editează-l în Setări › Seturi.
+A set shows only the calendars you pick, such as Work or Family. Its pill appears in the sidebar next to All.	Un set afișează doar calendarele pe care le alegi, cum ar fi Serviciu sau Familie. Butonul lui apare în bara laterală lângă Toate.
+Delete this set? Its calendars and events stay.	Ștergi acest set? Calendarele și evenimentele lui rămân.
+Add a calendar account first.	Adaugă mai întâi un cont de calendar.
+Give the set a name.	Dă un nume setului.
+Pick at least one calendar.	Alege cel puțin un calendar.
+Day	Zi
+Week	Săptămână
+Month	Lună
+Quarter	Trimestru
+Year	An
+Today	Azi
+Next	Înainte
+Previous	Înapoi
+New	Nou
+New event	Eveniment nou
+New event (⌘N)	Eveniment nou (⌘N)
+Search	Caută
+Settings	Setări
+Show or hide the sidebar	Afișează sau ascunde bara laterală
+Lunch with Maya tomorrow at 12:30	Prânz cu Maya mâine la 12:30
+Calendars	Calendare
+Calendar	Calendar
+Add a calendar account	Adaugă un cont de calendar
+Edit	Editează
+Enter password	Introdu parola
+Unchanged	Neschimbată
+Enter the password	Introdu parola
+Leave the password empty to keep the saved one.	Lasă parola goală pentru a o păstra pe cea salvată.
+No password is saved for this account.	Nu este salvată nicio parolă pentru acest cont.
+No saved password for this account. Enter it again in Settings › Accounts.	Nu este salvată nicio parolă pentru acest cont. Introdu-o din nou în Setări › Conturi.
+Refresh	Reîmprospătează
+No events	Niciun eveniment
+all-day	toată ziua
+All-day	Toată ziua
+continues	continuă
+more	mai multe
+events	evenimente
+event	eveniment
+Added	Adăugat
+Saved	Salvat
+Deleted	Șters
+Title	Titlu
+Close	Închide
+Choose…	Alege…
+Date	Data
+Until	Până la
+same day	aceeași zi
+Time zone	Fus orar
+Location	Locație
+Add location	Adaugă locație
+Link	Link
+Alert	Alertă
+None	Niciuna
+At time of event	La ora evenimentului
+5 minutes before	Cu 5 minute înainte
+10 minutes before	Cu 10 minute înainte
+15 minutes before	Cu 15 minute înainte
+30 minutes before	Cu 30 de minute înainte
+1 hour before	Cu 1 oră înainte
+1 day before	Cu 1 zi înainte
+Repeat	Repetă
+Never	Niciodată
+Every day	În fiecare zi
+Every week	În fiecare săptămână
+Every month	În fiecare lună
+Every year	În fiecare an
+Custom	Personalizat
+repeats	se repetă
+Notes	Note
+Add notes	Adaugă note
+Delete	Șterge
+Delete event	Șterge evenimentul
+Keep	Păstrează
+Delete event?	Ștergi evenimentul?
+This can’t be undone.	Această acțiune nu poate fi anulată.
+Untitled	Fără titlu
+Details	Detalii
+Hide details	Ascunde detaliile
+Save	Salvează
+Cancel	Anulează
+Add	Adaugă
+Part of a repeating series with changes; edit it in the app that made it.	Face parte dintr-o serie repetitivă cu modificări; editeaz-o în aplicația care a creat-o.
+This calendar is read only.	Acest calendar este numai pentru citire.
+Type it: Dinner with Ada friday 7pm at Osteria	Scrie: Cină cu Ada vineri la 19 la Osteria
+There is no calendar to add to. Add an account or a calendar in Settings.	Nu există niciun calendar în care să adaugi. Adaugă un cont sau un calendar în Setări.
+Choose a calendar first	Alege mai întâi un calendar
+The date should look like 2026-11-24	Data ar trebui să arate așa: 2026-11-24
+The start time should look like 09:30	Ora de început ar trebui să arate așa: 09:30
+The end time should look like 10:30	Ora de sfârșit ar trebui să arate așa: 10:30
+The event ends before it starts	Evenimentul se termină înainte să înceapă
+General	General
+Accounts	Conturi
+Appearance	Aspect
+System	Sistem
+Light	Luminos
+Dark	Întunecat
+Language	Limbă
+Automatic	Automat
+Animations	Animații
+On	Activat
+Off	Dezactivat
+Default view	Vizualizare implicită
+Day starts at	Ziua începe la
+New events go to	Evenimentele noi merg în
+CalDAV · provided by artcraftCloud	CalDAV · oferit de artcraftCloud
+Subscription (read only)	Abonament (numai pentru citire)
+Opened file	Fișier deschis
+File	Fișier
+On this device	Pe acest dispozitiv
+Remove	Elimină
+Add an account	Adaugă un cont
+CalDAV account	Cont CalDAV
+Subscription (.ics)	Abonament (.ics)
+Name	Nume
+Work	Serviciu
+Address	Adresă
+User name	Nume de utilizator
+Password	Parolă
+App password	Parolă de aplicație
+Connect	Conectează
+Enter the server address, starting with https://	Introdu adresa serverului, începând cu https://
+iCloud: https://caldav.icloud.com with an app-specific password. Fastmail: https://caldav.fastmail.com. Nextcloud: https://<server>/remote.php/dav. Google needs a sign-in CalendarCraft cannot do yet: add its secret iCal address as a subscription instead.	iCloud: https://caldav.icloud.com cu o parolă specifică aplicației. Fastmail: https://caldav.fastmail.com. Nextcloud: https://<server>/remote.php/dav. Google cere o autentificare pe care CalendarCraft nu o poate face încă: adaugă în schimb adresa lui iCal secretă ca abonament.
+In a plain browser page most servers refuse to answer (CORS). Inside artcraftCloud the requests go through its proxy.	Într-o pagină web obișnuită, majoritatea serverelor refuză să răspundă (CORS). În artcraftCloud, cererile trec prin proxy-ul acestuia.
+Calendar on this device	Calendar pe acest dispozitiv
+Personal	Personal
+Create	Creează
+Calendar in my files	Calendar în fișierele mele
+In my files	În fișierele mele
+This file changed on another device or tab.	Acest fișier s-a modificat pe alt dispozitiv sau în altă filă.
+Reload theirs	Încarcă versiunea lor
+Keep mine	Păstrează-o pe a mea
+Save a copy	Salvează o copie
+Someone else changed this calendar. Choose how to continue.	Altcineva a modificat acest calendar. Alege cum continui.
+Your calendars were saved as files in Calendars.	Calendarele tale au fost salvate ca fișiere în Calendars.
+Saving your calendars as files…	Se salvează calendarele ca fișiere…
+Could not save the calendar as a file.	Calendarul nu a putut fi salvat ca fișier.
+Reloaded from your files	Reîncărcat din fișierele tale
+A copy was saved	S-a salvat o copie
+Check files every	Verifică fișierele la fiecare
+minutes	minute
+This event changed on the server and was reloaded.	Acest eveniment s-a modificat pe server și a fost reîncărcat.
+OK	OK
+Connect an MCP client over stdio:	Conectează un client MCP prin stdio:
+Try a request against this calendar:	Încearcă o cerere pe acest calendar:
+Run	Rulează
+Custom…	Personalizat…
+Every	La fiecare
+Days	Zile
+Ends	Se termină
+After	După
+On date	La data
+times	ori
+day	zi
+days	zile
+week	săptămână
+weeks	săptămâni
+month	lună
+months	luni
+year	an
+years	ani
+Day {n}	Ziua {n}
+first	prima
+second	a doua
+third	a treia
+fourth	a patra
+fifth	a cincea
+last	ultima
+second to last	penultima
+Pick at least one day.	Alege cel puțin o zi.
+Every {n} days	La fiecare {n} zile
+Every {n} weeks	La fiecare {n} săptămâni
+Every {n} months	La fiecare {n} luni
+Every {n} years	La fiecare {n} ani
+Every hour	În fiecare oră
+Every {n} hours	La fiecare {n} ore
+Every minute	În fiecare minut
+Every {n} minutes	La fiecare {n} minute
+Every second	În fiecare secundă
+Every {n} seconds	La fiecare {n} secunde
+on {days}	{days}
+weekdays	în zilele lucrătoare
+weekends	în weekenduri
+on the {nth} {day}	{nth} {day}
+on day {n}	în ziua {n}
+the last day	în ultima zi
+on {date}	pe {date}
+in {months}	în {months}
+, once	, o dată
+, {n} times	, {n} ori
+until {date}	până la {date}
+ (and more rules)	 (și alte reguli)
+This repeat was made in another app and has parts CalendarCraft can’t edit, so it is kept as it is. Pick another repeat to replace it.	Această repetare a fost creată în altă aplicație și are părți pe care CalendarCraft nu le poate edita, așa că rămâne neschimbată. Alege altă repetare pentru a o înlocui.
+The repeat count should be a number from 1 to 999	Numărul de repetări ar trebui să fie un număr de la 1 la 999
+The repeat interval should be a number from 1 to 999	Intervalul de repetare ar trebui să fie un număr de la 1 la 999
+The repeat end date should look like 2026-12-31	Data de sfârșit a repetării ar trebui să arate așa: 2026-12-31
+The repeat ends before the event starts	Repetarea se termină înainte de începutul evenimentului
+Sidebar	Bara laterală
+Hide the sidebar	Ascunde bara laterală
+Show the sidebar	Afișează bara laterală
+month.long.1	ianuarie
+month.long.2	februarie
+month.long.3	martie
+month.long.4	aprilie
+month.long.5	mai
+month.long.6	iunie
+month.long.7	iulie
+month.long.8	august
+month.long.9	septembrie
+month.long.10	octombrie
+month.long.11	noiembrie
+month.long.12	decembrie
+month.short.1	ian.
+month.short.2	feb.
+month.short.3	mar.
+month.short.4	apr.
+month.short.5	mai
+month.short.6	iun.
+month.short.7	iul.
+month.short.8	aug.
+month.short.9	sept.
+month.short.10	oct.
+month.short.11	nov.
+month.short.12	dec.
+day.long.1	luni
+day.long.2	marți
+day.long.3	miercuri
+day.long.4	joi
+day.long.5	vineri
+day.long.6	sâmbătă
+day.long.7	duminică
+day.short.1	lun
+day.short.2	mar
+day.short.3	mie
+day.short.4	joi
+day.short.5	vin
+day.short.6	sâm
+day.short.7	dum

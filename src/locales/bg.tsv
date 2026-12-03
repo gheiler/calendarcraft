@@ -1,0 +1,248 @@
+# CalendarCraft, bg: English<TAB>translation. Keep {placeholders}. month.*, day.* rows are the month and weekday names (day 1 = Monday).
+No matches	Няма съвпадения
+Past	Минали
+Tomorrow	Утре
+more – type more to narrow the search	още – въведете повече, за да стесните търсенето
+All	Всички
+Sets	Комплекти
+Edit sets	Редактиране на комплекти
+New set	Нов комплект
+No calendars	Няма календари
+This set has no calendars left, so nothing is shown. Edit it in Settings › Sets.	В този комплект не са останали календари, затова нищо не се показва. Редактирайте го в Настройки › Комплекти.
+A set shows only the calendars you pick, such as Work or Family. Its pill appears in the sidebar next to All.	Комплектът показва само календарите, които изберете, например Работа или Семейство. Бутонът му се появява в страничната лента до Всички.
+Delete this set? Its calendars and events stay.	Да се изтрие ли този комплект? Календарите и събитията му остават.
+Add a calendar account first.	Първо добавете акаунт за календар.
+Give the set a name.	Дайте име на комплекта.
+Pick at least one calendar.	Изберете поне един календар.
+Day	Ден
+Week	Седмица
+Month	Месец
+Quarter	Тримесечие
+Year	Година
+Today	Днес
+Next	Напред
+Previous	Назад
+New	Ново
+New event	Ново събитие
+New event (⌘N)	Ново събитие (⌘N)
+Search	Търсене
+Settings	Настройки
+Show or hide the sidebar	Показване или скриване на страничната лента
+Lunch with Maya tomorrow at 12:30	Обяд с Мая утре в 12:30
+Calendars	Календари
+Calendar	Календар
+Add a calendar account	Добавяне на акаунт за календар
+Edit	Редактиране
+Enter password	Въведете парола
+Unchanged	Непроменена
+Enter the password	Въведете паролата
+Leave the password empty to keep the saved one.	Оставете паролата празна, за да запазите съхранената.
+No password is saved for this account.	За този акаунт няма съхранена парола.
+No saved password for this account. Enter it again in Settings › Accounts.	За този акаунт няма съхранена парола. Въведете я отново в Настройки › Акаунти.
+Refresh	Обновяване
+No events	Няма събития
+all-day	цял ден
+All-day	Цял ден
+continues	продължава
+more	още
+events	събития
+event	събитие
+Added	Добавено
+Saved	Запазено
+Deleted	Изтрито
+Title	Заглавие
+Close	Затваряне
+Choose…	Изберете…
+Date	Дата
+Until	До
+same day	същия ден
+Time zone	Часова зона
+Location	Място
+Add location	Добавяне на място
+Link	Връзка
+Alert	Напомняне
+None	Няма
+At time of event	В момента на събитието
+5 minutes before	5 минути преди
+10 minutes before	10 минути преди
+15 minutes before	15 минути преди
+30 minutes before	30 минути преди
+1 hour before	1 час преди
+1 day before	1 ден преди
+Repeat	Повторение
+Never	Никога
+Every day	Всеки ден
+Every week	Всяка седмица
+Every month	Всеки месец
+Every year	Всяка година
+Custom	Персонализирано
+repeats	се повтаря
+Notes	Бележки
+Add notes	Добавяне на бележки
+Delete	Изтриване
+Delete event	Изтриване на събитие
+Keep	Запазване
+Delete event?	Да се изтрие ли събитието?
+This can’t be undone.	Това не може да бъде отменено.
+Untitled	Без заглавие
+Details	Подробности
+Hide details	Скриване на подробностите
+Save	Запазване
+Cancel	Отказ
+Add	Добавяне
+Part of a repeating series with changes; edit it in the app that made it.	Част от повтаряща се серия с промени; редактирайте я в приложението, което я е създало.
+This calendar is read only.	Този календар е само за четене.
+Type it: Dinner with Ada friday 7pm at Osteria	Въведете: Вечеря с Ада петък 19 ч. в Остерия
+There is no calendar to add to. Add an account or a calendar in Settings.	Няма календар, към който да се добави. Добавете акаунт или календар в Настройки.
+Choose a calendar first	Първо изберете календар
+The date should look like 2026-11-24	Датата трябва да изглежда така: 2026-11-24
+The start time should look like 09:30	Началният час трябва да изглежда така: 09:30
+The end time should look like 10:30	Крайният час трябва да изглежда така: 10:30
+The event ends before it starts	Събитието свършва, преди да започне
+General	Общи
+Accounts	Акаунти
+Appearance	Външен вид
+System	Системна
+Light	Светла
+Dark	Тъмна
+Language	Език
+Automatic	Автоматично
+Animations	Анимации
+On	Вкл.
+Off	Изкл.
+Default view	Изглед по подразбиране
+Day starts at	Денят започва в
+New events go to	Новите събития отиват в
+CalDAV · provided by artcraftCloud	CalDAV · предоставен от artcraftCloud
+Subscription (read only)	Абонамент (само за четене)
+Opened file	Отворен файл
+File	Файл
+On this device	На това устройство
+Remove	Премахване
+Add an account	Добавяне на акаунт
+CalDAV account	CalDAV акаунт
+Subscription (.ics)	Абонамент (.ics)
+Name	Име
+Work	Работа
+Address	Адрес
+User name	Потребителско име
+Password	Парола
+App password	Парола за приложение
+Connect	Свързване
+Enter the server address, starting with https://	Въведете адреса на сървъра, започващ с https://
+iCloud: https://caldav.icloud.com with an app-specific password. Fastmail: https://caldav.fastmail.com. Nextcloud: https://<server>/remote.php/dav. Google needs a sign-in CalendarCraft cannot do yet: add its secret iCal address as a subscription instead.	iCloud: https://caldav.icloud.com с парола за приложение. Fastmail: https://caldav.fastmail.com. Nextcloud: https://<сървър>/remote.php/dav. Google изисква вход, който CalendarCraft още не може да направи: добавете тайния му iCal адрес като абонамент.
+In a plain browser page most servers refuse to answer (CORS). Inside artcraftCloud the requests go through its proxy.	В обикновена уеб страница повечето сървъри отказват да отговорят (CORS). Вътре в artcraftCloud заявките минават през неговия прокси.
+Calendar on this device	Календар на това устройство
+Personal	Личен
+Create	Създаване
+Calendar in my files	Календар в моите файлове
+In my files	В моите файлове
+This file changed on another device or tab.	Този файл е променен на друго устройство или в друг раздел.
+Reload theirs	Презареждане на техния
+Keep mine	Запазване на моя
+Save a copy	Запазване на копие
+Someone else changed this calendar. Choose how to continue.	Някой друг е променил този календар. Изберете как да продължите.
+Your calendars were saved as files in Calendars.	Вашите календари са запазени като файлове в Calendars.
+Saving your calendars as files…	Календарите ви се запазват като файлове…
+Could not save the calendar as a file.	Календарът не можа да бъде запазен като файл.
+Reloaded from your files	Презаредено от вашите файлове
+A copy was saved	Запазено е копие
+Check files every	Проверка на файловете на всеки
+minutes	минути
+This event changed on the server and was reloaded.	Това събитие е променено на сървъра и е презаредено.
+OK	Добре
+Connect an MCP client over stdio:	Свържете MCP клиент през stdio:
+Try a request against this calendar:	Опитайте заявка към този календар:
+Run	Изпълнение
+Custom…	Персонализирано…
+Every	На всеки
+Days	Дни
+Ends	Край
+After	След
+On date	На дата
+times	пъти
+day	ден
+days	дни
+week	седмица
+weeks	седмици
+month	месец
+months	месеца
+year	година
+years	години
+Day {n}	Ден {n}
+first	първи
+second	втори
+third	трети
+fourth	четвърти
+fifth	пети
+last	последен
+second to last	предпоследен
+Pick at least one day.	Изберете поне един ден.
+Every {n} days	На всеки {n} дни
+Every {n} weeks	На всеки {n} седмици
+Every {n} months	На всеки {n} месеца
+Every {n} years	На всеки {n} години
+Every hour	Всеки час
+Every {n} hours	На всеки {n} часа
+Every minute	Всяка минута
+Every {n} minutes	На всеки {n} минути
+Every second	Всяка секунда
+Every {n} seconds	На всеки {n} секунди
+on {days}	в {days}
+weekdays	делнични дни
+weekends	почивни дни
+on the {nth} {day}	в {nth} {day}
+on day {n}	на {n}-о число
+the last day	последния ден
+on {date}	на {date}
+in {months}	през {months}
+, once	, веднъж
+, {n} times	, {n} пъти
+until {date}	до {date}
+ (and more rules)	 (и още правила)
+This repeat was made in another app and has parts CalendarCraft can’t edit, so it is kept as it is. Pick another repeat to replace it.	Това повторение е създадено в друго приложение и има части, които CalendarCraft не може да редактира, затова е запазено както е. Изберете друго повторение, за да го замените.
+The repeat count should be a number from 1 to 999	Броят на повторенията трябва да е число от 1 до 999
+The repeat interval should be a number from 1 to 999	Интервалът на повторение трябва да е число от 1 до 999
+The repeat end date should look like 2026-12-31	Крайната дата на повторението трябва да изглежда така: 2026-12-31
+The repeat ends before the event starts	Повторението свършва, преди събитието да започне
+Sidebar	Странична лента
+Hide the sidebar	Скриване на страничната лента
+Show the sidebar	Показване на страничната лента
+month.long.1	януари
+month.long.2	февруари
+month.long.3	март
+month.long.4	април
+month.long.5	май
+month.long.6	юни
+month.long.7	юли
+month.long.8	август
+month.long.9	септември
+month.long.10	октомври
+month.long.11	ноември
+month.long.12	декември
+month.short.1	яну
+month.short.2	фев
+month.short.3	мар
+month.short.4	апр
+month.short.5	май
+month.short.6	юни
+month.short.7	юли
+month.short.8	авг
+month.short.9	сеп
+month.short.10	окт
+month.short.11	ное
+month.short.12	дек
+day.long.1	понеделник
+day.long.2	вторник
+day.long.3	сряда
+day.long.4	четвъртък
+day.long.5	петък
+day.long.6	събота
+day.long.7	неделя
+day.short.1	пн
+day.short.2	вт
+day.short.3	ср
+day.short.4	чт
+day.short.5	пт
+day.short.6	сб
+day.short.7	нд

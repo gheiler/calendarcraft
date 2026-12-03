@@ -1,0 +1,248 @@
+# CalendarCraft, fi: English<TAB>translation. Keep {placeholders}. month.*, day.* rows are the month and weekday names (day 1 = Monday).
+No matches	Ei tuloksia
+Past	Menneet
+Tomorrow	Huomenna
+more – type more to narrow the search	lisää – kirjoita lisää rajataksesi hakua
+All	Kaikki
+Sets	Ryhmät
+Edit sets	Muokkaa ryhmiä
+New set	Uusi ryhmä
+No calendars	Ei kalentereita
+This set has no calendars left, so nothing is shown. Edit it in Settings › Sets.	Tässä ryhmässä ei ole enää kalentereita, joten mitään ei näytetä. Muokkaa sitä kohdassa Asetukset › Ryhmät.
+A set shows only the calendars you pick, such as Work or Family. Its pill appears in the sidebar next to All.	Ryhmä näyttää vain valitsemasi kalenterit, esimerkiksi Työ tai Perhe. Sen painike tulee sivupalkkiin Kaikki-painikkeen viereen.
+Delete this set? Its calendars and events stay.	Poistetaanko tämä ryhmä? Sen kalenterit ja tapahtumat säilyvät.
+Add a calendar account first.	Lisää ensin kalenteritili.
+Give the set a name.	Anna ryhmälle nimi.
+Pick at least one calendar.	Valitse vähintään yksi kalenteri.
+Day	Päivä
+Week	Viikko
+Month	Kuukausi
+Quarter	Neljännes
+Year	Vuosi
+Today	Tänään
+Next	Seuraava
+Previous	Edellinen
+New	Uusi
+New event	Uusi tapahtuma
+New event (⌘N)	Uusi tapahtuma (⌘N)
+Search	Haku
+Settings	Asetukset
+Show or hide the sidebar	Näytä tai piilota sivupalkki
+Lunch with Maya tomorrow at 12:30	Lounas Mayan kanssa huomenna klo 12.30
+Calendars	Kalenterit
+Calendar	Kalenteri
+Add a calendar account	Lisää kalenteritili
+Edit	Muokkaa
+Enter password	Anna salasana
+Unchanged	Muuttumaton
+Enter the password	Anna salasana
+Leave the password empty to keep the saved one.	Jätä salasana tyhjäksi, jos haluat säilyttää tallennetun.
+No password is saved for this account.	Tälle tilille ei ole tallennettu salasanaa.
+No saved password for this account. Enter it again in Settings › Accounts.	Tälle tilille ei ole tallennettu salasanaa. Anna se uudelleen kohdassa Asetukset › Tilit.
+Refresh	Päivitä
+No events	Ei tapahtumia
+all-day	koko päivä
+All-day	Koko päivä
+continues	jatkuu
+more	lisää
+events	tapahtumaa
+event	tapahtuma
+Added	Lisätty
+Saved	Tallennettu
+Deleted	Poistettu
+Title	Otsikko
+Close	Sulje
+Choose…	Valitse…
+Date	Päivämäärä
+Until	Asti
+same day	sama päivä
+Time zone	Aikavyöhyke
+Location	Sijainti
+Add location	Lisää sijainti
+Link	Linkki
+Alert	Muistutus
+None	Ei mitään
+At time of event	Tapahtuman alkaessa
+5 minutes before	5 minuuttia ennen
+10 minutes before	10 minuuttia ennen
+15 minutes before	15 minuuttia ennen
+30 minutes before	30 minuuttia ennen
+1 hour before	1 tunti ennen
+1 day before	1 päivä ennen
+Repeat	Toisto
+Never	Ei koskaan
+Every day	Joka päivä
+Every week	Joka viikko
+Every month	Joka kuukausi
+Every year	Joka vuosi
+Custom	Mukautettu
+repeats	toistuu
+Notes	Muistiinpanot
+Add notes	Lisää muistiinpanoja
+Delete	Poista
+Delete event	Poista tapahtuma
+Keep	Säilytä
+Delete event?	Poistetaanko tapahtuma?
+This can’t be undone.	Tätä ei voi perua.
+Untitled	Nimetön
+Details	Tiedot
+Hide details	Piilota tiedot
+Save	Tallenna
+Cancel	Peruuta
+Add	Lisää
+Part of a repeating series with changes; edit it in the app that made it.	Osa muutettua toistuvaa sarjaa; muokkaa sitä sovelluksessa, joka sen loi.
+This calendar is read only.	Tämä kalenteri on vain luku -tilassa.
+Type it: Dinner with Ada friday 7pm at Osteria	Kirjoita: Illallinen Adan kanssa perjantaina klo 19 Osteriassa
+There is no calendar to add to. Add an account or a calendar in Settings.	Ei ole kalenteria, johon lisätä. Lisää tili tai kalenteri asetuksissa.
+Choose a calendar first	Valitse ensin kalenteri
+The date should look like 2026-11-24	Päivämäärän pitäisi näyttää tältä: 2026-11-24
+The start time should look like 09:30	Alkamisajan pitäisi näyttää tältä: 09:30
+The end time should look like 10:30	Päättymisajan pitäisi näyttää tältä: 10:30
+The event ends before it starts	Tapahtuma päättyy ennen alkamistaan
+General	Yleiset
+Accounts	Tilit
+Appearance	Ulkoasu
+System	Järjestelmä
+Light	Vaalea
+Dark	Tumma
+Language	Kieli
+Automatic	Automaattinen
+Animations	Animaatiot
+On	Päällä
+Off	Pois
+Default view	Oletusnäkymä
+Day starts at	Päivä alkaa klo
+New events go to	Uudet tapahtumat menevät kalenteriin
+CalDAV · provided by artcraftCloud	CalDAV · artcraftCloudin tarjoama
+Subscription (read only)	Tilaus (vain luku)
+Opened file	Avattu tiedosto
+File	Tiedosto
+On this device	Tällä laitteella
+Remove	Poista
+Add an account	Lisää tili
+CalDAV account	CalDAV-tili
+Subscription (.ics)	Tilaus (.ics)
+Name	Nimi
+Work	Työ
+Address	Osoite
+User name	Käyttäjätunnus
+Password	Salasana
+App password	Sovellussalasana
+Connect	Yhdistä
+Enter the server address, starting with https://	Anna palvelimen osoite, joka alkaa https://
+iCloud: https://caldav.icloud.com with an app-specific password. Fastmail: https://caldav.fastmail.com. Nextcloud: https://<server>/remote.php/dav. Google needs a sign-in CalendarCraft cannot do yet: add its secret iCal address as a subscription instead.	iCloud: https://caldav.icloud.com sovelluskohtaisella salasanalla. Fastmail: https://caldav.fastmail.com. Nextcloud: https://<palvelin>/remote.php/dav. Google vaatii kirjautumisen, jota CalendarCraft ei vielä osaa: lisää sen salainen iCal-osoite tilauksena.
+In a plain browser page most servers refuse to answer (CORS). Inside artcraftCloud the requests go through its proxy.	Tavallisella verkkosivulla useimmat palvelimet kieltäytyvät vastaamasta (CORS). artcraftCloudin sisällä pyynnöt kulkevat sen välityspalvelimen kautta.
+Calendar on this device	Kalenteri tällä laitteella
+Personal	Henkilökohtainen
+Create	Luo
+Calendar in my files	Kalenteri tiedostoissani
+In my files	Tiedostoissani
+This file changed on another device or tab.	Tämä tiedosto muuttui toisella laitteella tai välilehdellä.
+Reload theirs	Lataa heidän versionsa
+Keep mine	Säilytä omani
+Save a copy	Tallenna kopio
+Someone else changed this calendar. Choose how to continue.	Joku muu muutti tätä kalenteria. Valitse, miten jatketaan.
+Your calendars were saved as files in Calendars.	Kalenterisi tallennettiin tiedostoina kansioon Calendars.
+Saving your calendars as files…	Tallennetaan kalentereita tiedostoina…
+Could not save the calendar as a file.	Kalenterin tallentaminen tiedostoksi epäonnistui.
+Reloaded from your files	Ladattu uudelleen tiedostoistasi
+A copy was saved	Kopio tallennettiin
+Check files every	Tarkista tiedostot
+minutes	minuutin välein
+This event changed on the server and was reloaded.	Tämä tapahtuma muuttui palvelimella ja ladattiin uudelleen.
+OK	OK
+Connect an MCP client over stdio:	Yhdistä MCP-asiakas stdion kautta:
+Try a request against this calendar:	Kokeile pyyntöä tähän kalenteriin:
+Run	Suorita
+Custom…	Mukautettu…
+Every	Joka
+Days	Päivää
+Ends	Päättyy
+After	Jälkeen
+On date	Päivänä
+times	kertaa
+day	päivä
+days	päivää
+week	viikko
+weeks	viikkoa
+month	kuukausi
+months	kuukautta
+year	vuosi
+years	vuotta
+Day {n}	Päivä {n}
+first	ensimmäinen
+second	toinen
+third	kolmas
+fourth	neljäs
+fifth	viides
+last	viimeinen
+second to last	toiseksi viimeinen
+Pick at least one day.	Valitse vähintään yksi päivä.
+Every {n} days	Joka {n}. päivä
+Every {n} weeks	Joka {n}. viikko
+Every {n} months	Joka {n}. kuukausi
+Every {n} years	Joka {n}. vuosi
+Every hour	Joka tunti
+Every {n} hours	Joka {n}. tunti
+Every minute	Joka minuutti
+Every {n} minutes	Joka {n}. minuutti
+Every second	Joka sekunti
+Every {n} seconds	Joka {n}. sekunti
+on {days}	{days}
+weekdays	arkisin
+weekends	viikonloppuisin
+on the {nth} {day}	kuukauden {nth} {day}
+on day {n}	kuukauden {n}. päivä
+the last day	kuukauden viimeinen päivä
+on {date}	{date}
+in {months}	kuukausina {months}
+, once	, kerran
+, {n} times	, {n} kertaa
+until {date}	{date} asti
+ (and more rules)	 (ja lisää sääntöjä)
+This repeat was made in another app and has parts CalendarCraft can’t edit, so it is kept as it is. Pick another repeat to replace it.	Tämä toisto luotiin toisessa sovelluksessa, ja siinä on osia, joita CalendarCraft ei voi muokata, joten se säilytetään sellaisenaan. Korvaa se valitsemalla jokin toinen toisto.
+The repeat count should be a number from 1 to 999	Toistojen määrän pitäisi olla luku väliltä 1–999
+The repeat interval should be a number from 1 to 999	Toistoväli pitäisi olla luku väliltä 1–999
+The repeat end date should look like 2026-12-31	Toiston päättymispäivän pitäisi näyttää tältä: 2026-12-31
+The repeat ends before the event starts	Toisto päättyy ennen tapahtuman alkua
+Sidebar	Sivupalkki
+Hide the sidebar	Piilota sivupalkki
+Show the sidebar	Näytä sivupalkki
+month.long.1	tammikuu
+month.long.2	helmikuu
+month.long.3	maaliskuu
+month.long.4	huhtikuu
+month.long.5	toukokuu
+month.long.6	kesäkuu
+month.long.7	heinäkuu
+month.long.8	elokuu
+month.long.9	syyskuu
+month.long.10	lokakuu
+month.long.11	marraskuu
+month.long.12	joulukuu
+month.short.1	tammi
+month.short.2	helmi
+month.short.3	maalis
+month.short.4	huhti
+month.short.5	touko
+month.short.6	kesä
+month.short.7	heinä
+month.short.8	elo
+month.short.9	syys
+month.short.10	loka
+month.short.11	marras
+month.short.12	joulu
+day.long.1	maanantai
+day.long.2	tiistai
+day.long.3	keskiviikko
+day.long.4	torstai
+day.long.5	perjantai
+day.long.6	lauantai
+day.long.7	sunnuntai
+day.short.1	ma
+day.short.2	ti
+day.short.3	ke
+day.short.4	to
+day.short.5	pe
+day.short.6	la
+day.short.7	su
