@@ -1,0 +1,248 @@
+# CalendarCraft, ga: English<TAB>translation. Keep {placeholders}. month.*, day.* rows are the month and weekday names (day 1 = Monday).
+No matches	Gan torthaí
+Past	Roimhe seo
+Tomorrow	Amárach
+more – type more to narrow the search	breis – clóscríobh níos mó chun an cuardach a chúngú
+All	Gach
+Sets	Tacair
+Edit sets	Cuir tacair in eagar
+New set	Tacar nua
+No calendars	Gan féilirí
+This set has no calendars left, so nothing is shown. Edit it in Settings › Sets.	Níl aon fhéilire fágtha sa tacar seo, mar sin níl aon rud á thaispeáint. Cuir in eagar é in Socruithe › Tacair.
+A set shows only the calendars you pick, such as Work or Family. Its pill appears in the sidebar next to All.	Ní thaispeánann tacar ach na féilirí a roghnaíonn tú, mar Obair nó Teaghlach. Tá a chnaipe le feiceáil sa bharra taoibh in aice le Gach.
+Delete this set? Its calendars and events stay.	Scrios an tacar seo? Fanann a fhéilirí agus a imeachtaí.
+Add a calendar account first.	Cuir cuntas féilire leis ar dtús.
+Give the set a name.	Tabhair ainm don tacar.
+Pick at least one calendar.	Roghnaigh féilire amháin ar a laghad.
+Day	Lá
+Week	Seachtain
+Month	Mí
+Quarter	Ráithe
+Year	Bliain
+Today	Inniu
+Next	Ar aghaidh
+Previous	Roimhe
+New	Nua
+New event	Imeacht nua
+New event (⌘N)	Imeacht nua (⌘N)
+Search	Cuardaigh
+Settings	Socruithe
+Show or hide the sidebar	Taispeáin nó folaigh an barra taoibh
+Lunch with Maya tomorrow at 12:30	Lón le Maya amárach ag 12:30
+Calendars	Féilirí
+Calendar	Féilire
+Add a calendar account	Cuir cuntas féilire leis
+Edit	Cuir in eagar
+Enter password	Cuir isteach focal faire
+Unchanged	Gan athrú
+Enter the password	Cuir isteach an focal faire
+Leave the password empty to keep the saved one.	Fág an focal faire folamh chun an focal faire sábháilte a choimeád.
+No password is saved for this account.	Níl aon fhocal faire sábháilte don chuntas seo.
+No saved password for this account. Enter it again in Settings › Accounts.	Níl aon fhocal faire sábháilte don chuntas seo. Cuir isteach arís é in Socruithe › Cuntais.
+Refresh	Athnuaigh
+No events	Gan imeachtaí
+all-day	lá iomlán
+All-day	Lá iomlán
+continues	leanann sé ar aghaidh
+more	breis
+events	imeachtaí
+event	imeacht
+Added	Curtha leis
+Saved	Sábháilte
+Deleted	Scriosta
+Title	Teideal
+Close	Dún
+Choose…	Roghnaigh…
+Date	Dáta
+Until	Go dtí
+same day	an lá céanna
+Time zone	Crios ama
+Location	Suíomh
+Add location	Cuir suíomh leis
+Link	Nasc
+Alert	Aláram
+None	Dada
+At time of event	Tráth an imeachta
+5 minutes before	5 nóiméad roimh ré
+10 minutes before	10 nóiméad roimh ré
+15 minutes before	15 nóiméad roimh ré
+30 minutes before	30 nóiméad roimh ré
+1 hour before	1 uair an chloig roimh ré
+1 day before	1 lá roimh ré
+Repeat	Athrá
+Never	Choíche
+Every day	Gach lá
+Every week	Gach seachtain
+Every month	Gach mí
+Every year	Gach bliain
+Custom	Saincheaptha
+repeats	athchuirtear
+Notes	Nótaí
+Add notes	Cuir nótaí leis
+Delete	Scrios
+Delete event	Scrios an t-imeacht
+Keep	Coinnigh
+Delete event?	Scrios an t-imeacht?
+This can’t be undone.	Ní féidir seo a chealú.
+Untitled	Gan teideal
+Details	Sonraí
+Hide details	Folaigh sonraí
+Save	Sábháil
+Cancel	Cealaigh
+Add	Cuir leis
+Part of a repeating series with changes; edit it in the app that made it.	Cuid de shraith athfhillteach a bhfuil athruithe uirthi; cuir in eagar í san aip a chruthaigh í.
+This calendar is read only.	Tá an féilire seo inléite amháin.
+Type it: Dinner with Ada friday 7pm at Osteria	Clóscríobh: Dinnéar le Ada Dé hAoine 7pm in Osteria
+There is no calendar to add to. Add an account or a calendar in Settings.	Níl aon fhéilire ann le cur leis. Cuir cuntas nó féilire leis in Socruithe.
+Choose a calendar first	Roghnaigh féilire ar dtús
+The date should look like 2026-11-24	Ba cheart go mbeadh an dáta cosúil le: 2026-11-24
+The start time should look like 09:30	Ba cheart go mbeadh an t-am tosaithe cosúil le: 09:30
+The end time should look like 10:30	Ba cheart go mbeadh an t-am deiridh cosúil le: 10:30
+The event ends before it starts	Críochnaíonn an t-imeacht sula dtosaíonn sé
+General	Ginearálta
+Accounts	Cuntais
+Appearance	Cuma
+System	Córas
+Light	Éadrom
+Dark	Dorcha
+Language	Teanga
+Automatic	Uathoibríoch
+Animations	Beochan
+On	Air
+Off	As
+Default view	Amharc réamhshocraithe
+Day starts at	Tosaíonn an lá ag
+New events go to	Téann imeachtaí nua chuig
+CalDAV · provided by artcraftCloud	CalDAV · curtha ar fáil ag artcraftCloud
+Subscription (read only)	Síntiús (inléite amháin)
+Opened file	Comhad oscailte
+File	Comhad
+On this device	Ar an ngléas seo
+Remove	Bain
+Add an account	Cuir cuntas leis
+CalDAV account	Cuntas CalDAV
+Subscription (.ics)	Síntiús (.ics)
+Name	Ainm
+Work	Obair
+Address	Seoladh
+User name	Ainm úsáideora
+Password	Focal faire
+App password	Focal faire aipe
+Connect	Ceangail
+Enter the server address, starting with https://	Cuir isteach seoladh an fhreastalaí, ag tosú le https://
+iCloud: https://caldav.icloud.com with an app-specific password. Fastmail: https://caldav.fastmail.com. Nextcloud: https://<server>/remote.php/dav. Google needs a sign-in CalendarCraft cannot do yet: add its secret iCal address as a subscription instead.	iCloud: https://caldav.icloud.com le focal faire aipe-shonrach. Fastmail: https://caldav.fastmail.com. Nextcloud: https://<freastalaí>/remote.php/dav. Teastaíonn síniú isteach ó Google nach féidir le CalendarCraft a dhéanamh fós: cuir a sheoladh rúnda iCal leis mar shíntiús ina ionad.
+In a plain browser page most servers refuse to answer (CORS). Inside artcraftCloud the requests go through its proxy.	I leathanach gréasáin simplí, diúltaíonn formhór na bhfreastalaithe freagra a thabhairt (CORS). Taobh istigh de artcraftCloud téann na hiarratais tríd an seachfhreastalaí.
+Calendar on this device	Féilire ar an ngléas seo
+Personal	Pearsanta
+Create	Cruthaigh
+Calendar in my files	Féilire i mo chomhaid
+In my files	I mo chomhaid
+This file changed on another device or tab.	D’athraigh an comhad seo ar ghléas nó ar chluaisín eile.
+Reload theirs	Athluchtaigh a gcuid
+Keep mine	Coinnigh mo cheann
+Save a copy	Sábháil cóip
+Someone else changed this calendar. Choose how to continue.	D’athraigh duine éigin eile an féilire seo. Roghnaigh conas leanúint ar aghaidh.
+Your calendars were saved as files in Calendars.	Sábháladh do chuid féilirí mar chomhaid in Calendars.
+Saving your calendars as files…	Do chuid féilirí á sábháil mar chomhaid…
+Could not save the calendar as a file.	Níorbh fhéidir an féilire a shábháil mar chomhad.
+Reloaded from your files	Athluchtaithe as do chomhaid
+A copy was saved	Sábháladh cóip
+Check files every	Seiceáil comhaid gach
+minutes	nóiméad
+This event changed on the server and was reloaded.	D’athraigh an t-imeacht seo ar an bhfreastalaí agus athluchtaíodh é.
+OK	OK
+Connect an MCP client over stdio:	Ceangail cliant MCP thar stdio:
+Try a request against this calendar:	Bain triail as iarratas ar an bhféilire seo:
+Run	Rith
+Custom…	Saincheaptha…
+Every	Gach
+Days	Lá
+Ends	Críochnaíonn
+After	Tar éis
+On date	Ar dháta
+times	uair
+day	lá
+days	lá
+week	seachtain
+weeks	seachtain
+month	mí
+months	mí
+year	bliain
+years	bliain
+Day {n}	Lá {n}
+first	an chéad
+second	an dara
+third	an tríú
+fourth	an ceathrú
+fifth	an cúigiú
+last	an ceann deireanach
+second to last	an dara ceann ón deireadh
+Pick at least one day.	Roghnaigh lá amháin ar a laghad.
+Every {n} days	Gach {n} lá
+Every {n} weeks	Gach {n} seachtain
+Every {n} months	Gach {n} mí
+Every {n} years	Gach {n} bliain
+Every hour	Gach uair an chloig
+Every {n} hours	Gach {n} uair an chloig
+Every minute	Gach nóiméad
+Every {n} minutes	Gach {n} nóiméad
+Every second	Gach soicind
+Every {n} seconds	Gach {n} soicind
+on {days}	ar {days}
+weekdays	laethanta seachtaine
+weekends	deirí seachtaine
+on the {nth} {day}	{nth} {day}
+on day {n}	ar lá {n}
+the last day	an lá deireanach
+on {date}	ar {date}
+in {months}	i {months}
+, once	, uair amháin
+, {n} times	, {n} uair
+until {date}	go dtí {date}
+ (and more rules)	 (agus rialacha eile)
+This repeat was made in another app and has parts CalendarCraft can’t edit, so it is kept as it is. Pick another repeat to replace it.	Rinneadh an t-athrá seo in aip eile agus tá codanna ann nach féidir le CalendarCraft a chur in eagar, mar sin fágtar mar atá sé. Roghnaigh athrá eile chun é a athsholáthar.
+The repeat count should be a number from 1 to 999	Ba cheart go mbeadh líon na n-athrá ina uimhir idir 1 agus 999
+The repeat interval should be a number from 1 to 999	Ba cheart go mbeadh eatramh an athrá ina uimhir idir 1 agus 999
+The repeat end date should look like 2026-12-31	Ba cheart go mbeadh dáta deiridh an athrá cosúil le: 2026-12-31
+The repeat ends before the event starts	Críochnaíonn an t-athrá sula dtosaíonn an t-imeacht
+Sidebar	Barra taoibh
+Hide the sidebar	Folaigh an barra taoibh
+Show the sidebar	Taispeáin an barra taoibh
+month.long.1	Eanáir
+month.long.2	Feabhra
+month.long.3	Márta
+month.long.4	Aibreán
+month.long.5	Bealtaine
+month.long.6	Meitheamh
+month.long.7	Iúil
+month.long.8	Lúnasa
+month.long.9	Meán Fómhair
+month.long.10	Deireadh Fómhair
+month.long.11	Samhain
+month.long.12	Nollaig
+month.short.1	Ean
+month.short.2	Fea
+month.short.3	Már
+month.short.4	Aib
+month.short.5	Beal
+month.short.6	Meith
+month.short.7	Iúil
+month.short.8	Lún
+month.short.9	MFómh
+month.short.10	DFómh
+month.short.11	Samh
+month.short.12	Noll
+day.long.1	Dé Luain
+day.long.2	Dé Máirt
+day.long.3	Dé Céadaoin
+day.long.4	Déardaoin
+day.long.5	Dé hAoine
+day.long.6	Dé Sathairn
+day.long.7	Dé Domhnaigh
+day.short.1	Luan
+day.short.2	Máirt
+day.short.3	Céad
+day.short.4	Déar
+day.short.5	Aoine
+day.short.6	Sath
+day.short.7	Domh

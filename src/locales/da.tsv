@@ -1,0 +1,248 @@
+# CalendarCraft, da: English<TAB>translation. Keep {placeholders}. month.*, day.* rows are the month and weekday names (day 1 = Monday).
+No matches	Ingen resultater
+Past	Tidligere
+Tomorrow	I morgen
+more – type more to narrow the search	flere – skriv mere for at indsnævre søgningen
+All	Alle
+Sets	Sæt
+Edit sets	Rediger sæt
+New set	Nyt sæt
+No calendars	Ingen kalendere
+This set has no calendars left, so nothing is shown. Edit it in Settings › Sets.	Dette sæt har ikke flere kalendere, så der vises ingenting. Rediger det i Indstillinger › Sæt.
+A set shows only the calendars you pick, such as Work or Family. Its pill appears in the sidebar next to All.	Et sæt viser kun de kalendere, du vælger, f.eks. Arbejde eller Familie. Dets knap vises i sidepanelet ved siden af Alle.
+Delete this set? Its calendars and events stay.	Slet dette sæt? Dets kalendere og begivenheder bevares.
+Add a calendar account first.	Tilføj først en kalenderkonto.
+Give the set a name.	Giv sættet et navn.
+Pick at least one calendar.	Vælg mindst én kalender.
+Day	Dag
+Week	Uge
+Month	Måned
+Quarter	Kvartal
+Year	År
+Today	I dag
+Next	Næste
+Previous	Forrige
+New	Ny
+New event	Ny begivenhed
+New event (⌘N)	Ny begivenhed (⌘N)
+Search	Søg
+Settings	Indstillinger
+Show or hide the sidebar	Vis eller skjul sidepanelet
+Lunch with Maya tomorrow at 12:30	Frokost med Maja i morgen kl. 12.30
+Calendars	Kalendere
+Calendar	Kalender
+Add a calendar account	Tilføj en kalenderkonto
+Edit	Rediger
+Enter password	Indtast adgangskode
+Unchanged	Uændret
+Enter the password	Indtast adgangskoden
+Leave the password empty to keep the saved one.	Lad adgangskoden stå tom for at beholde den gemte.
+No password is saved for this account.	Der er ingen gemt adgangskode til denne konto.
+No saved password for this account. Enter it again in Settings › Accounts.	Der er ingen gemt adgangskode til denne konto. Indtast den igen i Indstillinger › Konti.
+Refresh	Opdater
+No events	Ingen begivenheder
+all-day	hele dagen
+All-day	Hele dagen
+continues	fortsætter
+more	flere
+events	begivenheder
+event	begivenhed
+Added	Tilføjet
+Saved	Gemt
+Deleted	Slettet
+Title	Titel
+Close	Luk
+Choose…	Vælg…
+Date	Dato
+Until	Til
+same day	samme dag
+Time zone	Tidszone
+Location	Sted
+Add location	Tilføj sted
+Link	Link
+Alert	Påmindelse
+None	Ingen
+At time of event	På tidspunktet for begivenheden
+5 minutes before	5 minutter før
+10 minutes before	10 minutter før
+15 minutes before	15 minutter før
+30 minutes before	30 minutter før
+1 hour before	1 time før
+1 day before	1 dag før
+Repeat	Gentagelse
+Never	Aldrig
+Every day	Hver dag
+Every week	Hver uge
+Every month	Hver måned
+Every year	Hvert år
+Custom	Tilpasset
+repeats	gentages
+Notes	Noter
+Add notes	Tilføj noter
+Delete	Slet
+Delete event	Slet begivenhed
+Keep	Behold
+Delete event?	Slet begivenhed?
+This can’t be undone.	Dette kan ikke fortrydes.
+Untitled	Uden titel
+Details	Detaljer
+Hide details	Skjul detaljer
+Save	Gem
+Cancel	Annuller
+Add	Tilføj
+Part of a repeating series with changes; edit it in the app that made it.	Del af en gentagen serie med ændringer; rediger den i den app, der oprettede den.
+This calendar is read only.	Denne kalender er skrivebeskyttet.
+Type it: Dinner with Ada friday 7pm at Osteria	Skriv: Middag med Ada fredag kl. 19 på Osteria
+There is no calendar to add to. Add an account or a calendar in Settings.	Der er ingen kalender at tilføje til. Tilføj en konto eller en kalender i Indstillinger.
+Choose a calendar first	Vælg først en kalender
+The date should look like 2026-11-24	Datoen skal se sådan ud: 2026-11-24
+The start time should look like 09:30	Starttidspunktet skal se sådan ud: 09:30
+The end time should look like 10:30	Sluttidspunktet skal se sådan ud: 10:30
+The event ends before it starts	Begivenheden slutter, før den starter
+General	Generelt
+Accounts	Konti
+Appearance	Udseende
+System	System
+Light	Lys
+Dark	Mørk
+Language	Sprog
+Automatic	Automatisk
+Animations	Animationer
+On	Til
+Off	Fra
+Default view	Standardvisning
+Day starts at	Dagen starter kl.
+New events go to	Nye begivenheder gemmes i
+CalDAV · provided by artcraftCloud	CalDAV · leveret af artcraftCloud
+Subscription (read only)	Abonnement (skrivebeskyttet)
+Opened file	Åbnet fil
+File	Fil
+On this device	På denne enhed
+Remove	Fjern
+Add an account	Tilføj en konto
+CalDAV account	CalDAV-konto
+Subscription (.ics)	Abonnement (.ics)
+Name	Navn
+Work	Arbejde
+Address	Adresse
+User name	Brugernavn
+Password	Adgangskode
+App password	App-adgangskode
+Connect	Opret forbindelse
+Enter the server address, starting with https://	Indtast serveradressen, som starter med https://
+iCloud: https://caldav.icloud.com with an app-specific password. Fastmail: https://caldav.fastmail.com. Nextcloud: https://<server>/remote.php/dav. Google needs a sign-in CalendarCraft cannot do yet: add its secret iCal address as a subscription instead.	iCloud: https://caldav.icloud.com med en app-specifik adgangskode. Fastmail: https://caldav.fastmail.com. Nextcloud: https://<server>/remote.php/dav. Google kræver en login, som CalendarCraft endnu ikke kan udføre: tilføj i stedet den hemmelige iCal-adresse som et abonnement.
+In a plain browser page most servers refuse to answer (CORS). Inside artcraftCloud the requests go through its proxy.	På en almindelig webside nægter de fleste servere at svare (CORS). Inde i artcraftCloud går forespørgslerne via dens proxy.
+Calendar on this device	Kalender på denne enhed
+Personal	Personlig
+Create	Opret
+Calendar in my files	Kalender i mine filer
+In my files	I mine filer
+This file changed on another device or tab.	Denne fil blev ændret på en anden enhed eller fane.
+Reload theirs	Genindlæs deres
+Keep mine	Behold min
+Save a copy	Gem en kopi
+Someone else changed this calendar. Choose how to continue.	En anden har ændret denne kalender. Vælg, hvordan du vil fortsætte.
+Your calendars were saved as files in Calendars.	Dine kalendere blev gemt som filer i Calendars.
+Saving your calendars as files…	Gemmer dine kalendere som filer…
+Could not save the calendar as a file.	Kalenderen kunne ikke gemmes som fil.
+Reloaded from your files	Genindlæst fra dine filer
+A copy was saved	En kopi blev gemt
+Check files every	Tjek filer hver
+minutes	minutter
+This event changed on the server and was reloaded.	Denne begivenhed blev ændret på serveren og er genindlæst.
+OK	OK
+Connect an MCP client over stdio:	Tilslut en MCP-klient via stdio:
+Try a request against this calendar:	Prøv en forespørgsel mod denne kalender:
+Run	Kør
+Custom…	Tilpasset…
+Every	Hver
+Days	Dage
+Ends	Slutter
+After	Efter
+On date	På dato
+times	gange
+day	dag
+days	dage
+week	uge
+weeks	uger
+month	måned
+months	måneder
+year	år
+years	år
+Day {n}	Dag {n}
+first	første
+second	anden
+third	tredje
+fourth	fjerde
+fifth	femte
+last	sidste
+second to last	næstsidste
+Pick at least one day.	Vælg mindst én dag.
+Every {n} days	Hver {n}. dag
+Every {n} weeks	Hver {n}. uge
+Every {n} months	Hver {n}. måned
+Every {n} years	Hvert {n}. år
+Every hour	Hver time
+Every {n} hours	Hver {n}. time
+Every minute	Hvert minut
+Every {n} minutes	Hvert {n}. minut
+Every second	Hvert sekund
+Every {n} seconds	Hvert {n}. sekund
+on {days}	på {days}
+weekdays	hverdage
+weekends	weekender
+on the {nth} {day}	på {nth} {day}
+on day {n}	på dag {n}
+the last day	den sidste dag
+on {date}	den {date}
+in {months}	i {months}
+, once	, én gang
+, {n} times	, {n} gange
+until {date}	til {date}
+ (and more rules)	 (og flere regler)
+This repeat was made in another app and has parts CalendarCraft can’t edit, so it is kept as it is. Pick another repeat to replace it.	Denne gentagelse blev oprettet i en anden app og har dele, som CalendarCraft ikke kan redigere, så den bevares, som den er. Vælg en anden gentagelse for at erstatte den.
+The repeat count should be a number from 1 to 999	Antallet af gentagelser skal være et tal fra 1 til 999
+The repeat interval should be a number from 1 to 999	Gentagelsesintervallet skal være et tal fra 1 til 999
+The repeat end date should look like 2026-12-31	Slutdatoen for gentagelsen skal se sådan ud: 2026-12-31
+The repeat ends before the event starts	Gentagelsen slutter, før begivenheden starter
+Sidebar	Sidepanel
+Hide the sidebar	Skjul sidepanelet
+Show the sidebar	Vis sidepanelet
+month.long.1	januar
+month.long.2	februar
+month.long.3	marts
+month.long.4	april
+month.long.5	maj
+month.long.6	juni
+month.long.7	juli
+month.long.8	august
+month.long.9	september
+month.long.10	oktober
+month.long.11	november
+month.long.12	december
+month.short.1	jan.
+month.short.2	feb.
+month.short.3	mar.
+month.short.4	apr.
+month.short.5	maj
+month.short.6	jun.
+month.short.7	jul.
+month.short.8	aug.
+month.short.9	sep.
+month.short.10	okt.
+month.short.11	nov.
+month.short.12	dec.
+day.long.1	mandag
+day.long.2	tirsdag
+day.long.3	onsdag
+day.long.4	torsdag
+day.long.5	fredag
+day.long.6	lørdag
+day.long.7	søndag
+day.short.1	man
+day.short.2	tir
+day.short.3	ons
+day.short.4	tor
+day.short.5	fre
+day.short.6	lør
+day.short.7	søn

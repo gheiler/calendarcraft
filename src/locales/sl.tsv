@@ -1,0 +1,248 @@
+# CalendarCraft, sl: English<TAB>translation. Keep {placeholders}. month.*, day.* rows are the month and weekday names (day 1 = Monday).
+No matches	Ni zadetkov
+Past	Pretekli
+Tomorrow	Jutri
+more – type more to narrow the search	več – vnesite več za zožitev iskanja
+All	Vsi
+Sets	Skupine
+Edit sets	Uredi skupine
+New set	Nova skupina
+No calendars	Ni koledarjev
+This set has no calendars left, so nothing is shown. Edit it in Settings › Sets.	V tej skupini ni več koledarjev, zato se nič ne prikaže. Uredite jo v Nastavitve › Skupine.
+A set shows only the calendars you pick, such as Work or Family. Its pill appears in the sidebar next to All.	Skupina prikaže samo koledarje, ki jih izberete, na primer Delo ali Družina. Njen gumb se pojavi v stranski vrstici ob gumbu Vsi.
+Delete this set? Its calendars and events stay.	Želite izbrisati to skupino? Njeni koledarji in dogodki ostanejo.
+Add a calendar account first.	Najprej dodajte račun koledarja.
+Give the set a name.	Skupini dajte ime.
+Pick at least one calendar.	Izberite vsaj en koledar.
+Day	Dan
+Week	Teden
+Month	Mesec
+Quarter	Četrtletje
+Year	Leto
+Today	Danes
+Next	Naprej
+Previous	Nazaj
+New	Novo
+New event	Nov dogodek
+New event (⌘N)	Nov dogodek (⌘N)
+Search	Išči
+Settings	Nastavitve
+Show or hide the sidebar	Pokaži ali skrij stransko vrstico
+Lunch with Maya tomorrow at 12:30	Kosilo z Majo jutri ob 12:30
+Calendars	Koledarji
+Calendar	Koledar
+Add a calendar account	Dodaj račun koledarja
+Edit	Uredi
+Enter password	Vnesite geslo
+Unchanged	Nespremenjeno
+Enter the password	Vnesite geslo
+Leave the password empty to keep the saved one.	Pustite geslo prazno, če želite obdržati shranjenega.
+No password is saved for this account.	Za ta račun ni shranjenega gesla.
+No saved password for this account. Enter it again in Settings › Accounts.	Za ta račun ni shranjenega gesla. Znova ga vnesite v Nastavitve › Računi.
+Refresh	Osveži
+No events	Ni dogodkov
+all-day	ves dan
+All-day	Ves dan
+continues	se nadaljuje
+more	več
+events	dogodkov
+event	dogodek
+Added	Dodano
+Saved	Shranjeno
+Deleted	Izbrisano
+Title	Naslov
+Close	Zapri
+Choose…	Izberi …
+Date	Datum
+Until	Do
+same day	isti dan
+Time zone	Časovni pas
+Location	Lokacija
+Add location	Dodaj lokacijo
+Link	Povezava
+Alert	Opozorilo
+None	Brez
+At time of event	Ob času dogodka
+5 minutes before	5 minut prej
+10 minutes before	10 minut prej
+15 minutes before	15 minut prej
+30 minutes before	30 minut prej
+1 hour before	1 uro prej
+1 day before	1 dan prej
+Repeat	Ponavljanje
+Never	Nikoli
+Every day	Vsak dan
+Every week	Vsak teden
+Every month	Vsak mesec
+Every year	Vsako leto
+Custom	Po meri
+repeats	se ponavlja
+Notes	Opombe
+Add notes	Dodaj opombe
+Delete	Izbriši
+Delete event	Izbriši dogodek
+Keep	Obdrži
+Delete event?	Izbrišem dogodek?
+This can’t be undone.	Tega ni mogoče razveljaviti.
+Untitled	Brez naslova
+Details	Podrobnosti
+Hide details	Skrij podrobnosti
+Save	Shrani
+Cancel	Prekliči
+Add	Dodaj
+Part of a repeating series with changes; edit it in the app that made it.	Del ponavljajoče se serije s spremembami; uredite jo v aplikaciji, ki jo je ustvarila.
+This calendar is read only.	Ta koledar je samo za branje.
+Type it: Dinner with Ada friday 7pm at Osteria	Vnesite: Večerja z Ado v petek ob 19.00 v Osteriji
+There is no calendar to add to. Add an account or a calendar in Settings.	Ni koledarja, v katerega bi lahko dodali. V nastavitvah dodajte račun ali koledar.
+Choose a calendar first	Najprej izberite koledar
+The date should look like 2026-11-24	Datum naj izgleda takole: 2026-11-24
+The start time should look like 09:30	Začetni čas naj izgleda takole: 09:30
+The end time should look like 10:30	Končni čas naj izgleda takole: 10:30
+The event ends before it starts	Dogodek se konča, preden se začne
+General	Splošno
+Accounts	Računi
+Appearance	Videz
+System	Sistem
+Light	Svetla
+Dark	Temna
+Language	Jezik
+Automatic	Samodejno
+Animations	Animacije
+On	Vklopljeno
+Off	Izklopljeno
+Default view	Privzeti pogled
+Day starts at	Dan se začne ob
+New events go to	Novi dogodki gredo v
+CalDAV · provided by artcraftCloud	CalDAV · zagotavlja artcraftCloud
+Subscription (read only)	Naročnina (samo za branje)
+Opened file	Odprta datoteka
+File	Datoteka
+On this device	Na tej napravi
+Remove	Odstrani
+Add an account	Dodaj račun
+CalDAV account	Račun CalDAV
+Subscription (.ics)	Naročnina (.ics)
+Name	Ime
+Work	Delo
+Address	Naslov
+User name	Uporabniško ime
+Password	Geslo
+App password	Geslo aplikacije
+Connect	Poveži
+Enter the server address, starting with https://	Vnesite naslov strežnika, ki se začne s https://
+iCloud: https://caldav.icloud.com with an app-specific password. Fastmail: https://caldav.fastmail.com. Nextcloud: https://<server>/remote.php/dav. Google needs a sign-in CalendarCraft cannot do yet: add its secret iCal address as a subscription instead.	iCloud: https://caldav.icloud.com z geslom za aplikacijo. Fastmail: https://caldav.fastmail.com. Nextcloud: https://<strežnik>/remote.php/dav. Google zahteva prijavo, ki je CalendarCraft še ne zna opraviti: namesto tega dodajte njegov skrivni naslov iCal kot naročnino.
+In a plain browser page most servers refuse to answer (CORS). Inside artcraftCloud the requests go through its proxy.	V navadni spletni strani večina strežnikov noče odgovoriti (CORS). Znotraj artcraftCloud gredo zahteve prek njegovega posredniškega strežnika.
+Calendar on this device	Koledar na tej napravi
+Personal	Osebni
+Create	Ustvari
+Calendar in my files	Koledar v mojih datotekah
+In my files	V mojih datotekah
+This file changed on another device or tab.	Ta datoteka se je spremenila na drugi napravi ali zavihku.
+Reload theirs	Naloži njihovo
+Keep mine	Obdrži mojo
+Save a copy	Shrani kopijo
+Someone else changed this calendar. Choose how to continue.	Nekdo drug je spremenil ta koledar. Izberite, kako nadaljevati.
+Your calendars were saved as files in Calendars.	Vaši koledarji so bili shranjeni kot datoteke v Calendars.
+Saving your calendars as files…	Shranjevanje koledarjev kot datotek …
+Could not save the calendar as a file.	Koledarja ni bilo mogoče shraniti kot datoteko.
+Reloaded from your files	Znova naloženo iz vaših datotek
+A copy was saved	Kopija je bila shranjena
+Check files every	Preveri datoteke vsakih
+minutes	minut
+This event changed on the server and was reloaded.	Ta dogodek se je spremenil na strežniku in je bil znova naložen.
+OK	V redu
+Connect an MCP client over stdio:	Povežite odjemalca MCP prek stdio:
+Try a request against this calendar:	Preizkusite zahtevo na tem koledarju:
+Run	Zaženi
+Custom…	Po meri …
+Every	Vsakih
+Days	Dni
+Ends	Konča se
+After	Po
+On date	Na datum
+times	ponovitvah
+day	dan
+days	dni
+week	teden
+weeks	tednov
+month	mesec
+months	mesecev
+year	leto
+years	let
+Day {n}	Dan {n}
+first	prvi
+second	drugi
+third	tretji
+fourth	četrti
+fifth	peti
+last	zadnji
+second to last	predzadnji
+Pick at least one day.	Izberite vsaj en dan.
+Every {n} days	Vsakih {n} dni
+Every {n} weeks	Vsakih {n} tednov
+Every {n} months	Vsakih {n} mesecev
+Every {n} years	Vsakih {n} let
+Every hour	Vsako uro
+Every {n} hours	Vsakih {n} ur
+Every minute	Vsako minuto
+Every {n} minutes	Vsakih {n} minut
+Every second	Vsako sekundo
+Every {n} seconds	Vsakih {n} sekund
+on {days}	v {days}
+weekdays	ob delavnikih
+weekends	ob koncih tedna
+on the {nth} {day}	v {nth} {day}
+on day {n}	na dan {n}
+the last day	zadnji dan
+on {date}	dne {date}
+in {months}	v {months}
+, once	, enkrat
+, {n} times	, {n}-krat
+until {date}	do {date}
+ (and more rules)	 (in druga pravila)
+This repeat was made in another app and has parts CalendarCraft can’t edit, so it is kept as it is. Pick another repeat to replace it.	To ponavljanje je bilo ustvarjeno v drugi aplikaciji in ima dele, ki jih CalendarCraft ne more urejati, zato ostane, kot je. Izberite drugo ponavljanje, da ga zamenjate.
+The repeat count should be a number from 1 to 999	Število ponovitev naj bo število od 1 do 999
+The repeat interval should be a number from 1 to 999	Interval ponavljanja naj bo število od 1 do 999
+The repeat end date should look like 2026-12-31	Končni datum ponavljanja naj izgleda takole: 2026-12-31
+The repeat ends before the event starts	Ponavljanje se konča, preden se dogodek začne
+Sidebar	Stranska vrstica
+Hide the sidebar	Skrij stransko vrstico
+Show the sidebar	Pokaži stransko vrstico
+month.long.1	januar
+month.long.2	februar
+month.long.3	marec
+month.long.4	april
+month.long.5	maj
+month.long.6	junij
+month.long.7	julij
+month.long.8	avgust
+month.long.9	september
+month.long.10	oktober
+month.long.11	november
+month.long.12	december
+month.short.1	jan.
+month.short.2	feb.
+month.short.3	mar.
+month.short.4	apr.
+month.short.5	maj
+month.short.6	jun.
+month.short.7	jul.
+month.short.8	avg.
+month.short.9	sep.
+month.short.10	okt.
+month.short.11	nov.
+month.short.12	dec.
+day.long.1	ponedeljek
+day.long.2	torek
+day.long.3	sreda
+day.long.4	četrtek
+day.long.5	petek
+day.long.6	sobota
+day.long.7	nedelja
+day.short.1	pon
+day.short.2	tor
+day.short.3	sre
+day.short.4	čet
+day.short.5	pet
+day.short.6	sob
+day.short.7	ned

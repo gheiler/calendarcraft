@@ -1,5 +1,19 @@
 # Changelog
 
+## Unreleased
+
+- **All 24 official EU languages.** CalendarCraft's interface, month and weekday names are now also
+  in Bulgarian, Croatian, Czech, Danish, Dutch, Estonian, Finnish, Greek, Hungarian, Irish, Latvian,
+  Lithuanian, Maltese, Polish, Portuguese (Portugal), Romanian, Slovak, Slovenian and Swedish,
+  next to English, German, Spanish, French, Italian and Brazilian Portuguese. The translations are
+  machine-made and want a native reader's review, Irish and Maltese most of all.
+- The texts moved from a table in `src/i18n.rs` to one `src/locales/<code>.tsv` file per language
+  (`English<TAB>translation`, as artcraftCloud's interface does); a test requires every language
+  to have every text with its `{placeholders}` and the month and weekday names.
+- The bundled Inter font gained Cyrillic, Greek and the Romanian comma-below letters (ș, ț).
+- The sidebar toggle texts (*Sidebar*, *Show the sidebar*, *Hide the sidebar*) were never
+  translated; they are now.
+
 ## 0.3.5
 
 - **Custom repeats.** The event form's Repeat menu has *Custom…* after the presets, as in Apple

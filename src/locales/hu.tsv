@@ -1,0 +1,248 @@
+# CalendarCraft, hu: English<TAB>translation. Keep {placeholders}. month.*, day.* rows are the month and weekday names (day 1 = Monday).
+No matches	Nincs találat
+Past	Korábbiak
+Tomorrow	Holnap
+more – type more to narrow the search	további – írj többet a keresés szűkítéséhez
+All	Mind
+Sets	Csoportok
+Edit sets	Csoportok szerkesztése
+New set	Új csoport
+No calendars	Nincs naptár
+This set has no calendars left, so nothing is shown. Edit it in Settings › Sets.	Ebben a csoportban már nincs naptár, ezért semmi sem jelenik meg. Szerkeszd a Beállítások › Csoportok alatt.
+A set shows only the calendars you pick, such as Work or Family. Its pill appears in the sidebar next to All.	A csoport csak az általad kiválasztott naptárakat mutatja, például a Munka vagy a Család naptárt. A gombja az oldalsávban jelenik meg a Mind mellett.
+Delete this set? Its calendars and events stay.	Törlöd ezt a csoportot? A naptárak és az események megmaradnak.
+Add a calendar account first.	Először adj hozzá egy naptárfiókot.
+Give the set a name.	Adj nevet a csoportnak.
+Pick at least one calendar.	Válassz ki legalább egy naptárat.
+Day	Nap
+Week	Hét
+Month	Hónap
+Quarter	Negyedév
+Year	Év
+Today	Ma
+Next	Következő
+Previous	Előző
+New	Új
+New event	Új esemény
+New event (⌘N)	Új esemény (⌘N)
+Search	Keresés
+Settings	Beállítások
+Show or hide the sidebar	Oldalsáv megjelenítése vagy elrejtése
+Lunch with Maya tomorrow at 12:30	Ebéd Mayával holnap 12:30-kor
+Calendars	Naptárak
+Calendar	Naptár
+Add a calendar account	Naptárfiók hozzáadása
+Edit	Szerkesztés
+Enter password	Jelszó megadása
+Unchanged	Változatlan
+Enter the password	Add meg a jelszót
+Leave the password empty to keep the saved one.	Hagyd üresen a jelszót, ha meg szeretnéd tartani a mentettet.
+No password is saved for this account.	Ehhez a fiókhoz nincs mentett jelszó.
+No saved password for this account. Enter it again in Settings › Accounts.	Ehhez a fiókhoz nincs mentett jelszó. Add meg újra a Beállítások › Fiókok alatt.
+Refresh	Frissítés
+No events	Nincs esemény
+all-day	egész nap
+All-day	Egész nap
+continues	folytatódik
+more	további
+events	esemény
+event	esemény
+Added	Hozzáadva
+Saved	Mentve
+Deleted	Törölve
+Title	Cím
+Close	Bezárás
+Choose…	Válassz…
+Date	Dátum
+Until	Eddig
+same day	ugyanaz a nap
+Time zone	Időzóna
+Location	Helyszín
+Add location	Helyszín hozzáadása
+Link	Hivatkozás
+Alert	Emlékeztető
+None	Nincs
+At time of event	Az esemény idején
+5 minutes before	5 perccel előtte
+10 minutes before	10 perccel előtte
+15 minutes before	15 perccel előtte
+30 minutes before	30 perccel előtte
+1 hour before	1 órával előtte
+1 day before	1 nappal előtte
+Repeat	Ismétlés
+Never	Soha
+Every day	Minden nap
+Every week	Minden héten
+Every month	Minden hónapban
+Every year	Minden évben
+Custom	Egyéni
+repeats	ismétlődik
+Notes	Jegyzetek
+Add notes	Jegyzetek hozzáadása
+Delete	Törlés
+Delete event	Esemény törlése
+Keep	Megtartás
+Delete event?	Törlöd az eseményt?
+This can’t be undone.	Ez nem vonható vissza.
+Untitled	Cím nélkül
+Details	Részletek
+Hide details	Részletek elrejtése
+Save	Mentés
+Cancel	Mégse
+Add	Hozzáadás
+Part of a repeating series with changes; edit it in the app that made it.	Módosításokat tartalmazó ismétlődő sorozat része; szerkeszd abban az alkalmazásban, amely létrehozta.
+This calendar is read only.	Ez a naptár csak olvasható.
+Type it: Dinner with Ada friday 7pm at Osteria	Írd be: Vacsora Adával pénteken 19 órakor az Osteriában
+There is no calendar to add to. Add an account or a calendar in Settings.	Nincs naptár, amelyhez hozzá lehetne adni. Adj hozzá fiókot vagy naptárat a Beállításokban.
+Choose a calendar first	Először válassz naptárat
+The date should look like 2026-11-24	A dátum így nézzen ki: 2026-11-24
+The start time should look like 09:30	A kezdési idő így nézzen ki: 09:30
+The end time should look like 10:30	A befejezési idő így nézzen ki: 10:30
+The event ends before it starts	Az esemény előbb ér véget, mint ahogy kezdődik
+General	Általános
+Accounts	Fiókok
+Appearance	Megjelenés
+System	Rendszer
+Light	Világos
+Dark	Sötét
+Language	Nyelv
+Automatic	Automatikus
+Animations	Animációk
+On	Be
+Off	Ki
+Default view	Alapértelmezett nézet
+Day starts at	A nap kezdete
+New events go to	Az új események ide kerülnek
+CalDAV · provided by artcraftCloud	CalDAV · az artcraftCloud biztosítja
+Subscription (read only)	Feliratkozás (csak olvasható)
+Opened file	Megnyitott fájl
+File	Fájl
+On this device	Ezen az eszközön
+Remove	Eltávolítás
+Add an account	Fiók hozzáadása
+CalDAV account	CalDAV-fiók
+Subscription (.ics)	Feliratkozás (.ics)
+Name	Név
+Work	Munka
+Address	Cím
+User name	Felhasználónév
+Password	Jelszó
+App password	Alkalmazásjelszó
+Connect	Csatlakozás
+Enter the server address, starting with https://	Add meg a szerver címét, amely https://-sel kezdődik
+iCloud: https://caldav.icloud.com with an app-specific password. Fastmail: https://caldav.fastmail.com. Nextcloud: https://<server>/remote.php/dav. Google needs a sign-in CalendarCraft cannot do yet: add its secret iCal address as a subscription instead.	iCloud: https://caldav.icloud.com alkalmazásspecifikus jelszóval. Fastmail: https://caldav.fastmail.com. Nextcloud: https://<szerver>/remote.php/dav. A Google olyan bejelentkezést kér, amelyet a CalendarCraft még nem tud elvégezni: add hozzá inkább a titkos iCal-címét feliratkozásként.
+In a plain browser page most servers refuse to answer (CORS). Inside artcraftCloud the requests go through its proxy.	Egy sima weboldalon a legtöbb szerver nem hajlandó válaszolni (CORS). Az artcraftCloudon belül a kérések a proxyján mennek át.
+Calendar on this device	Naptár ezen az eszközön
+Personal	Személyes
+Create	Létrehozás
+Calendar in my files	Naptár a fájljaimban
+In my files	A fájljaimban
+This file changed on another device or tab.	Ez a fájl megváltozott egy másik eszközön vagy lapon.
+Reload theirs	Az övék betöltése
+Keep mine	Az enyém megtartása
+Save a copy	Másolat mentése
+Someone else changed this calendar. Choose how to continue.	Valaki más megváltoztatta ezt a naptárat. Válaszd ki, hogyan folytatod.
+Your calendars were saved as files in Calendars.	A naptáraidat fájlként mentettük a Calendars mappába.
+Saving your calendars as files…	A naptárak mentése fájlként…
+Could not save the calendar as a file.	A naptárt nem sikerült fájlként menteni.
+Reloaded from your files	Újratöltve a fájljaidból
+A copy was saved	Másolat mentve
+Check files every	Fájlok ellenőrzése
+minutes	percenként
+This event changed on the server and was reloaded.	Ez az esemény megváltozott a szerveren, és újra lett töltve.
+OK	OK
+Connect an MCP client over stdio:	Csatlakoztass egy MCP-klienst stdio-n keresztül:
+Try a request against this calendar:	Próbálj ki egy kérést ezen a naptáron:
+Run	Futtatás
+Custom…	Egyéni…
+Every	Minden
+Days	Nap
+Ends	Vége
+After	Ennyi után:
+On date	Dátumon
+times	alkalom
+day	nap
+days	nap
+week	hét
+weeks	hét
+month	hónap
+months	hónap
+year	év
+years	év
+Day {n}	{n}. nap
+first	első
+second	második
+third	harmadik
+fourth	negyedik
+fifth	ötödik
+last	utolsó
+second to last	utolsó előtti
+Pick at least one day.	Válassz ki legalább egy napot.
+Every {n} days	Minden {n}. nap
+Every {n} weeks	Minden {n}. héten
+Every {n} months	Minden {n}. hónapban
+Every {n} years	Minden {n}. évben
+Every hour	Minden órában
+Every {n} hours	Minden {n}. órában
+Every minute	Minden percben
+Every {n} minutes	Minden {n}. percben
+Every second	Minden másodpercben
+Every {n} seconds	Minden {n}. másodpercben
+on {days}	{days}
+weekdays	hétköznap
+weekends	hétvégén
+on the {nth} {day}	{nth} {day}
+on day {n}	a hónap {n}. napján
+the last day	az utolsó napon
+on {date}	{date}
+in {months}	{months}
+, once	, egyszer
+, {n} times	, {n} alkalommal
+until {date}	eddig: {date}
+ (and more rules)	 (és további szabályok)
+This repeat was made in another app and has parts CalendarCraft can’t edit, so it is kept as it is. Pick another repeat to replace it.	Ez az ismétlés egy másik alkalmazásban készült, és olyan részei vannak, amelyeket a CalendarCraft nem tud szerkeszteni, ezért változatlanul marad. Válassz másik ismétlést a lecseréléséhez.
+The repeat count should be a number from 1 to 999	Az ismétlések számának 1 és 999 közötti számnak kell lennie
+The repeat interval should be a number from 1 to 999	Az ismétlési időköznek 1 és 999 közötti számnak kell lennie
+The repeat end date should look like 2026-12-31	Az ismétlés záródátuma így nézzen ki: 2026-12-31
+The repeat ends before the event starts	Az ismétlés az esemény kezdete előtt ér véget
+Sidebar	Oldalsáv
+Hide the sidebar	Oldalsáv elrejtése
+Show the sidebar	Oldalsáv megjelenítése
+month.long.1	január
+month.long.2	február
+month.long.3	március
+month.long.4	április
+month.long.5	május
+month.long.6	június
+month.long.7	július
+month.long.8	augusztus
+month.long.9	szeptember
+month.long.10	október
+month.long.11	november
+month.long.12	december
+month.short.1	jan.
+month.short.2	febr.
+month.short.3	márc.
+month.short.4	ápr.
+month.short.5	máj.
+month.short.6	jún.
+month.short.7	júl.
+month.short.8	aug.
+month.short.9	szept.
+month.short.10	okt.
+month.short.11	nov.
+month.short.12	dec.
+day.long.1	hétfő
+day.long.2	kedd
+day.long.3	szerda
+day.long.4	csütörtök
+day.long.5	péntek
+day.long.6	szombat
+day.long.7	vasárnap
+day.short.1	H
+day.short.2	K
+day.short.3	Sze
+day.short.4	Cs
+day.short.5	P
+day.short.6	Szo
+day.short.7	V

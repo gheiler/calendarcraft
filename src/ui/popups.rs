@@ -622,7 +622,7 @@ impl CalendarCraftApp {
                     self.prefs.language = "auto".into();
                     self.mark_changed();
                 }
-                for (code, name) in i18n::LANGUAGES {
+                for (code, name, _) in i18n::LANGUAGES {
                     if ui.selectable_label(self.prefs.language == *code, *name).clicked() {
                         self.prefs.language = (*code).into();
                         self.mark_changed();

@@ -1,0 +1,248 @@
+# CalendarCraft, nl: English<TAB>translation. Keep {placeholders}. month.*, day.* rows are the month and weekday names (day 1 = Monday).
+No matches	Geen resultaten
+Past	Verleden
+Tomorrow	Morgen
+more – type more to narrow the search	meer – typ meer om de zoekopdracht te verfijnen
+All	Alle
+Sets	Sets
+Edit sets	Sets bewerken
+New set	Nieuwe set
+No calendars	Geen agenda’s
+This set has no calendars left, so nothing is shown. Edit it in Settings › Sets.	Deze set heeft geen agenda’s meer, dus er wordt niets getoond. Bewerk de set in Instellingen › Sets.
+A set shows only the calendars you pick, such as Work or Family. Its pill appears in the sidebar next to All.	Een set toont alleen de agenda’s die je kiest, zoals Werk of Gezin. De knop verschijnt in de zijbalk naast Alle.
+Delete this set? Its calendars and events stay.	Deze set verwijderen? De agenda’s en afspraken blijven bewaard.
+Add a calendar account first.	Voeg eerst een agenda-account toe.
+Give the set a name.	Geef de set een naam.
+Pick at least one calendar.	Kies minstens één agenda.
+Day	Dag
+Week	Week
+Month	Maand
+Quarter	Kwartaal
+Year	Jaar
+Today	Vandaag
+Next	Volgende
+Previous	Vorige
+New	Nieuw
+New event	Nieuwe afspraak
+New event (⌘N)	Nieuwe afspraak (⌘N)
+Search	Zoeken
+Settings	Instellingen
+Show or hide the sidebar	Zijbalk tonen of verbergen
+Lunch with Maya tomorrow at 12:30	Lunch met Maya morgen om 12:30
+Calendars	Agenda’s
+Calendar	Agenda
+Add a calendar account	Een agenda-account toevoegen
+Edit	Bewerken
+Enter password	Voer wachtwoord in
+Unchanged	Ongewijzigd
+Enter the password	Voer het wachtwoord in
+Leave the password empty to keep the saved one.	Laat het wachtwoord leeg om het opgeslagen wachtwoord te behouden.
+No password is saved for this account.	Voor dit account is geen wachtwoord opgeslagen.
+No saved password for this account. Enter it again in Settings › Accounts.	Voor dit account is geen wachtwoord opgeslagen. Voer het opnieuw in via Instellingen › Accounts.
+Refresh	Vernieuwen
+No events	Geen afspraken
+all-day	hele dag
+All-day	Hele dag
+continues	loopt door
+more	meer
+events	afspraken
+event	afspraak
+Added	Toegevoegd
+Saved	Opgeslagen
+Deleted	Verwijderd
+Title	Titel
+Close	Sluiten
+Choose…	Kies…
+Date	Datum
+Until	Tot
+same day	dezelfde dag
+Time zone	Tijdzone
+Location	Locatie
+Add location	Locatie toevoegen
+Link	Link
+Alert	Herinnering
+None	Geen
+At time of event	Op het moment van de afspraak
+5 minutes before	5 minuten ervoor
+10 minutes before	10 minuten ervoor
+15 minutes before	15 minuten ervoor
+30 minutes before	30 minuten ervoor
+1 hour before	1 uur ervoor
+1 day before	1 dag ervoor
+Repeat	Herhalen
+Never	Nooit
+Every day	Elke dag
+Every week	Elke week
+Every month	Elke maand
+Every year	Elk jaar
+Custom	Aangepast
+repeats	herhaalt
+Notes	Notities
+Add notes	Notities toevoegen
+Delete	Verwijderen
+Delete event	Afspraak verwijderen
+Keep	Behouden
+Delete event?	Afspraak verwijderen?
+This can’t be undone.	Dit kan niet ongedaan worden gemaakt.
+Untitled	Zonder titel
+Details	Details
+Hide details	Details verbergen
+Save	Bewaren
+Cancel	Annuleren
+Add	Toevoegen
+Part of a repeating series with changes; edit it in the app that made it.	Onderdeel van een herhalende reeks met wijzigingen; bewerk de reeks in de app die haar heeft gemaakt.
+This calendar is read only.	Deze agenda is alleen-lezen.
+Type it: Dinner with Ada friday 7pm at Osteria	Typ: Diner met Ada vrijdag 19:00 bij Osteria
+There is no calendar to add to. Add an account or a calendar in Settings.	Er is geen agenda om aan toe te voegen. Voeg een account of agenda toe in Instellingen.
+Choose a calendar first	Kies eerst een agenda
+The date should look like 2026-11-24	De datum moet er zo uitzien: 2026-11-24
+The start time should look like 09:30	De begintijd moet er zo uitzien: 09:30
+The end time should look like 10:30	De eindtijd moet er zo uitzien: 10:30
+The event ends before it starts	De afspraak eindigt voordat hij begint
+General	Algemeen
+Accounts	Accounts
+Appearance	Weergave
+System	Systeem
+Light	Licht
+Dark	Donker
+Language	Taal
+Automatic	Automatisch
+Animations	Animaties
+On	Aan
+Off	Uit
+Default view	Standaardweergave
+Day starts at	Dag begint om
+New events go to	Nieuwe afspraken gaan naar
+CalDAV · provided by artcraftCloud	CalDAV · geleverd door artcraftCloud
+Subscription (read only)	Abonnement (alleen-lezen)
+Opened file	Geopend bestand
+File	Bestand
+On this device	Op dit apparaat
+Remove	Verwijderen
+Add an account	Een account toevoegen
+CalDAV account	CalDAV-account
+Subscription (.ics)	Abonnement (.ics)
+Name	Naam
+Work	Werk
+Address	Adres
+User name	Gebruikersnaam
+Password	Wachtwoord
+App password	App-wachtwoord
+Connect	Verbinden
+Enter the server address, starting with https://	Voer het serveradres in, beginnend met https://
+iCloud: https://caldav.icloud.com with an app-specific password. Fastmail: https://caldav.fastmail.com. Nextcloud: https://<server>/remote.php/dav. Google needs a sign-in CalendarCraft cannot do yet: add its secret iCal address as a subscription instead.	iCloud: https://caldav.icloud.com met een app-specifiek wachtwoord. Fastmail: https://caldav.fastmail.com. Nextcloud: https://<server>/remote.php/dav. Google vereist een aanmelding die CalendarCraft nog niet kan uitvoeren: voeg in plaats daarvan het geheime iCal-adres toe als abonnement.
+In a plain browser page most servers refuse to answer (CORS). Inside artcraftCloud the requests go through its proxy.	In een gewone webpagina weigeren de meeste servers te antwoorden (CORS). In artcraftCloud lopen de verzoeken via de proxy.
+Calendar on this device	Agenda op dit apparaat
+Personal	Persoonlijk
+Create	Aanmaken
+Calendar in my files	Agenda in mijn bestanden
+In my files	In mijn bestanden
+This file changed on another device or tab.	Dit bestand is gewijzigd op een ander apparaat of tabblad.
+Reload theirs	Hun versie laden
+Keep mine	Mijn versie behouden
+Save a copy	Een kopie bewaren
+Someone else changed this calendar. Choose how to continue.	Iemand anders heeft deze agenda gewijzigd. Kies hoe je verdergaat.
+Your calendars were saved as files in Calendars.	Je agenda’s zijn als bestanden opgeslagen in Calendars.
+Saving your calendars as files…	Je agenda’s worden als bestanden opgeslagen…
+Could not save the calendar as a file.	De agenda kon niet als bestand worden opgeslagen.
+Reloaded from your files	Opnieuw geladen vanuit je bestanden
+A copy was saved	Er is een kopie opgeslagen
+Check files every	Bestanden controleren elke
+minutes	minuten
+This event changed on the server and was reloaded.	Deze afspraak is op de server gewijzigd en opnieuw geladen.
+OK	OK
+Connect an MCP client over stdio:	Verbind een MCP-client via stdio:
+Try a request against this calendar:	Probeer een verzoek op deze agenda:
+Run	Uitvoeren
+Custom…	Aangepast…
+Every	Elke
+Days	Dagen
+Ends	Eindigt
+After	Na
+On date	Op datum
+times	keer
+day	dag
+days	dagen
+week	week
+weeks	weken
+month	maand
+months	maanden
+year	jaar
+years	jaar
+Day {n}	Dag {n}
+first	eerste
+second	tweede
+third	derde
+fourth	vierde
+fifth	vijfde
+last	laatste
+second to last	op een na laatste
+Pick at least one day.	Kies minstens één dag.
+Every {n} days	Elke {n} dagen
+Every {n} weeks	Elke {n} weken
+Every {n} months	Elke {n} maanden
+Every {n} years	Elke {n} jaar
+Every hour	Elk uur
+Every {n} hours	Elke {n} uur
+Every minute	Elke minuut
+Every {n} minutes	Elke {n} minuten
+Every second	Elke seconde
+Every {n} seconds	Elke {n} seconden
+on {days}	op {days}
+weekdays	werkdagen
+weekends	weekenden
+on the {nth} {day}	op de {nth} {day}
+on day {n}	op dag {n}
+the last day	de laatste dag
+on {date}	op {date}
+in {months}	in {months}
+, once	, eenmaal
+, {n} times	, {n} keer
+until {date}	tot {date}
+ (and more rules)	 (en meer regels)
+This repeat was made in another app and has parts CalendarCraft can’t edit, so it is kept as it is. Pick another repeat to replace it.	Deze herhaling is in een andere app gemaakt en heeft onderdelen die CalendarCraft niet kan bewerken, dus blijft ze zoals ze is. Kies een andere herhaling om haar te vervangen.
+The repeat count should be a number from 1 to 999	Het aantal herhalingen moet een getal van 1 tot 999 zijn
+The repeat interval should be a number from 1 to 999	Het herhaalinterval moet een getal van 1 tot 999 zijn
+The repeat end date should look like 2026-12-31	De einddatum van de herhaling moet er zo uitzien: 2026-12-31
+The repeat ends before the event starts	De herhaling eindigt voordat de afspraak begint
+Sidebar	Zijbalk
+Hide the sidebar	Zijbalk verbergen
+Show the sidebar	Zijbalk tonen
+month.long.1	januari
+month.long.2	februari
+month.long.3	maart
+month.long.4	april
+month.long.5	mei
+month.long.6	juni
+month.long.7	juli
+month.long.8	augustus
+month.long.9	september
+month.long.10	oktober
+month.long.11	november
+month.long.12	december
+month.short.1	jan
+month.short.2	feb
+month.short.3	mrt
+month.short.4	apr
+month.short.5	mei
+month.short.6	jun
+month.short.7	jul
+month.short.8	aug
+month.short.9	sep
+month.short.10	okt
+month.short.11	nov
+month.short.12	dec
+day.long.1	maandag
+day.long.2	dinsdag
+day.long.3	woensdag
+day.long.4	donderdag
+day.long.5	vrijdag
+day.long.6	zaterdag
+day.long.7	zondag
+day.short.1	ma
+day.short.2	di
+day.short.3	wo
+day.short.4	do
+day.short.5	vr
+day.short.6	za
+day.short.7	zo

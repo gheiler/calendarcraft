@@ -1,0 +1,248 @@
+# CalendarCraft, cs: English<TAB>translation. Keep {placeholders}. month.*, day.* rows are the month and weekday names (day 1 = Monday).
+No matches	Žádné výsledky
+Past	Minulé
+Tomorrow	Zítra
+more – type more to narrow the search	další – pište dál, ať hledání zúžíte
+All	Vše
+Sets	Sady
+Edit sets	Upravit sady
+New set	Nová sada
+No calendars	Žádné kalendáře
+This set has no calendars left, so nothing is shown. Edit it in Settings › Sets.	V této sadě už nejsou žádné kalendáře, takže se nic nezobrazuje. Upravte ji v Nastavení › Sady.
+A set shows only the calendars you pick, such as Work or Family. Its pill appears in the sidebar next to All.	Sada zobrazuje jen kalendáře, které vyberete, například Práce nebo Rodina. Její tlačítko se objeví na bočním panelu vedle Vše.
+Delete this set? Its calendars and events stay.	Smazat tuto sadu? Její kalendáře a události zůstanou.
+Add a calendar account first.	Nejprve přidejte účet kalendáře.
+Give the set a name.	Pojmenujte sadu.
+Pick at least one calendar.	Vyberte alespoň jeden kalendář.
+Day	Den
+Week	Týden
+Month	Měsíc
+Quarter	Čtvrtletí
+Year	Rok
+Today	Dnes
+Next	Další
+Previous	Předchozí
+New	Nový
+New event	Nová událost
+New event (⌘N)	Nová událost (⌘N)
+Search	Hledat
+Settings	Nastavení
+Show or hide the sidebar	Zobrazit nebo skrýt boční panel
+Lunch with Maya tomorrow at 12:30	Oběd s Majou zítra ve 12:30
+Calendars	Kalendáře
+Calendar	Kalendář
+Add a calendar account	Přidat účet kalendáře
+Edit	Upravit
+Enter password	Zadejte heslo
+Unchanged	Beze změny
+Enter the password	Zadejte heslo
+Leave the password empty to keep the saved one.	Nechte heslo prázdné, ponechá se uložené.
+No password is saved for this account.	Pro tento účet není uloženo žádné heslo.
+No saved password for this account. Enter it again in Settings › Accounts.	Pro tento účet není uloženo žádné heslo. Zadejte ho znovu v Nastavení › Účty.
+Refresh	Obnovit
+No events	Žádné události
+all-day	celodenní
+All-day	Celodenní
+continues	pokračuje
+more	další
+events	události
+event	událost
+Added	Přidáno
+Saved	Uloženo
+Deleted	Smazáno
+Title	Název
+Close	Zavřít
+Choose…	Vybrat…
+Date	Datum
+Until	Do
+same day	stejný den
+Time zone	Časové pásmo
+Location	Místo
+Add location	Přidat místo
+Link	Odkaz
+Alert	Upozornění
+None	Žádné
+At time of event	V čase události
+5 minutes before	5 minut předem
+10 minutes before	10 minut předem
+15 minutes before	15 minut předem
+30 minutes before	30 minut předem
+1 hour before	1 hodinu předem
+1 day before	1 den předem
+Repeat	Opakování
+Never	Nikdy
+Every day	Každý den
+Every week	Každý týden
+Every month	Každý měsíc
+Every year	Každý rok
+Custom	Vlastní
+repeats	opakuje se
+Notes	Poznámky
+Add notes	Přidat poznámky
+Delete	Smazat
+Delete event	Smazat událost
+Keep	Ponechat
+Delete event?	Smazat událost?
+This can’t be undone.	Toto nelze vrátit zpět.
+Untitled	Bez názvu
+Details	Podrobnosti
+Hide details	Skrýt podrobnosti
+Save	Uložit
+Cancel	Zrušit
+Add	Přidat
+Part of a repeating series with changes; edit it in the app that made it.	Součást opakované série se změnami; upravte ji v aplikaci, která ji vytvořila.
+This calendar is read only.	Tento kalendář je jen pro čtení.
+Type it: Dinner with Ada friday 7pm at Osteria	Napište: Večeře s Adou v pátek v 19:00 v Osterii
+There is no calendar to add to. Add an account or a calendar in Settings.	Není žádný kalendář, do kterého by se dalo přidávat. Přidejte účet nebo kalendář v Nastavení.
+Choose a calendar first	Nejprve vyberte kalendář
+The date should look like 2026-11-24	Datum by mělo vypadat takto: 2026-11-24
+The start time should look like 09:30	Čas začátku by měl vypadat takto: 09:30
+The end time should look like 10:30	Čas konce by měl vypadat takto: 10:30
+The event ends before it starts	Událost končí dřív, než začíná
+General	Obecné
+Accounts	Účty
+Appearance	Vzhled
+System	Systém
+Light	Světlý
+Dark	Tmavý
+Language	Jazyk
+Automatic	Automaticky
+Animations	Animace
+On	Zap.
+Off	Vyp.
+Default view	Výchozí zobrazení
+Day starts at	Den začíná v
+New events go to	Nové události jdou do
+CalDAV · provided by artcraftCloud	CalDAV · poskytuje artcraftCloud
+Subscription (read only)	Odběr (jen pro čtení)
+Opened file	Otevřený soubor
+File	Soubor
+On this device	V tomto zařízení
+Remove	Odebrat
+Add an account	Přidat účet
+CalDAV account	Účet CalDAV
+Subscription (.ics)	Odběr (.ics)
+Name	Název
+Work	Práce
+Address	Adresa
+User name	Uživatelské jméno
+Password	Heslo
+App password	Heslo aplikace
+Connect	Připojit
+Enter the server address, starting with https://	Zadejte adresu serveru začínající https://
+iCloud: https://caldav.icloud.com with an app-specific password. Fastmail: https://caldav.fastmail.com. Nextcloud: https://<server>/remote.php/dav. Google needs a sign-in CalendarCraft cannot do yet: add its secret iCal address as a subscription instead.	iCloud: https://caldav.icloud.com s heslem pro aplikaci. Fastmail: https://caldav.fastmail.com. Nextcloud: https://<server>/remote.php/dav. Google vyžaduje přihlášení, které CalendarCraft zatím neumí: přidejte jeho tajnou adresu iCal jako odběr.
+In a plain browser page most servers refuse to answer (CORS). Inside artcraftCloud the requests go through its proxy.	V běžné webové stránce většina serverů odmítne odpovědět (CORS). Uvnitř artcraftCloudu jdou požadavky přes jeho proxy.
+Calendar on this device	Kalendář v tomto zařízení
+Personal	Osobní
+Create	Vytvořit
+Calendar in my files	Kalendář v mých souborech
+In my files	V mých souborech
+This file changed on another device or tab.	Tento soubor byl změněn na jiném zařízení nebo na jiné kartě.
+Reload theirs	Načíst jejich
+Keep mine	Ponechat můj
+Save a copy	Uložit kopii
+Someone else changed this calendar. Choose how to continue.	Tento kalendář změnil někdo jiný. Vyberte, jak pokračovat.
+Your calendars were saved as files in Calendars.	Vaše kalendáře byly uloženy jako soubory ve složce Calendars.
+Saving your calendars as files…	Ukládání kalendářů jako souborů…
+Could not save the calendar as a file.	Kalendář se nepodařilo uložit jako soubor.
+Reloaded from your files	Znovu načteno z vašich souborů
+A copy was saved	Byla uložena kopie
+Check files every	Kontrolovat soubory každých
+minutes	minut
+This event changed on the server and was reloaded.	Tato událost se na serveru změnila a byla znovu načtena.
+OK	OK
+Connect an MCP client over stdio:	Připojte klienta MCP přes stdio:
+Try a request against this calendar:	Vyzkoušejte požadavek na tento kalendář:
+Run	Spustit
+Custom…	Vlastní…
+Every	Každých
+Days	Dní
+Ends	Končí
+After	Po
+On date	Dne
+times	opakováních
+day	den
+days	dny
+week	týden
+weeks	týdny
+month	měsíc
+months	měsíce
+year	rok
+years	roky
+Day {n}	Den {n}
+first	první
+second	druhý
+third	třetí
+fourth	čtvrtý
+fifth	pátý
+last	poslední
+second to last	předposlední
+Pick at least one day.	Vyberte alespoň jeden den.
+Every {n} days	Každých {n} dní
+Every {n} weeks	Každých {n} týdnů
+Every {n} months	Každých {n} měsíců
+Every {n} years	Každých {n} let
+Every hour	Každou hodinu
+Every {n} hours	Každých {n} hodin
+Every minute	Každou minutu
+Every {n} minutes	Každých {n} minut
+Every second	Každou sekundu
+Every {n} seconds	Každých {n} sekund
+on {days}	v {days}
+weekdays	ve všední dny
+weekends	o víkendech
+on the {nth} {day}	v {nth} {day}
+on day {n}	v den {n}
+the last day	poslední den
+on {date}	dne {date}
+in {months}	v {months}
+, once	, jednou
+, {n} times	, {n}×
+until {date}	do {date}
+ (and more rules)	 (a další pravidla)
+This repeat was made in another app and has parts CalendarCraft can’t edit, so it is kept as it is. Pick another repeat to replace it.	Toto opakování vzniklo v jiné aplikaci a má části, které CalendarCraft neumí upravit, proto zůstává beze změny. Vyberte jiné opakování, abyste ho nahradili.
+The repeat count should be a number from 1 to 999	Počet opakování by měl být číslo od 1 do 999
+The repeat interval should be a number from 1 to 999	Interval opakování by měl být číslo od 1 do 999
+The repeat end date should look like 2026-12-31	Datum konce opakování by mělo vypadat takto: 2026-12-31
+The repeat ends before the event starts	Opakování končí před začátkem události
+Sidebar	Boční panel
+Hide the sidebar	Skrýt boční panel
+Show the sidebar	Zobrazit boční panel
+month.long.1	leden
+month.long.2	únor
+month.long.3	březen
+month.long.4	duben
+month.long.5	květen
+month.long.6	červen
+month.long.7	červenec
+month.long.8	srpen
+month.long.9	září
+month.long.10	říjen
+month.long.11	listopad
+month.long.12	prosinec
+month.short.1	led
+month.short.2	úno
+month.short.3	bře
+month.short.4	dub
+month.short.5	kvě
+month.short.6	čvn
+month.short.7	čvc
+month.short.8	srp
+month.short.9	zář
+month.short.10	říj
+month.short.11	lis
+month.short.12	pro
+day.long.1	pondělí
+day.long.2	úterý
+day.long.3	středa
+day.long.4	čtvrtek
+day.long.5	pátek
+day.long.6	sobota
+day.long.7	neděle
+day.short.1	po
+day.short.2	út
+day.short.3	st
+day.short.4	čt
+day.short.5	pá
+day.short.6	so
+day.short.7	ne
