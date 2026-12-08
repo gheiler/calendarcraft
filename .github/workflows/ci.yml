@@ -60,8 +60,11 @@ jobs:
             echo "No code paths changed; version $new is unchanged, which is fine."
           fi
 
-  macos:
-    runs-on: macos-latest
+  desktop:
+    strategy:
+      matrix:
+        os: [macos-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
     steps:
       - uses: actions/checkout@v4
       - uses: dtolnay/rust-toolchain@1.100.0
