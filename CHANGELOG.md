@@ -1,6 +1,21 @@
 # Changelog
 
-## Unreleased
+## 0.3.7
+
+- **Releases for the Craft Unofficial Launcher.** Every release now carries `craft-app.json` (the
+  launcher descriptor, also at the repo root) and its icon `calendarcraft-512.png`, and the desktop
+  packages are named after the launcher's contract: `calendarcraft-<version>-macos-universal.dmg`,
+  `calendarcraft-<version>-windows-x64-portable.zip`, `calendarcraft-<version>-linux-x86_64.deb`
+  and `.tar.gz`. The Windows executable embeds its version (ProductVersion) for the launcher.
+- The release workflow runs the launcher's `craft-release-check` in its own read-only job before
+  anything is published; only the publish job can write to the repository.
+- The Windows zip is no longer named `calendarcraft-windows-v<version>.Remove(0,1)-x64.zip`.
+
+## 0.3.6
+
+Tagged, but its release was not published (the macOS build stopped on a missing Intel target);
+these changes ship with 0.3.7.
+
 
 - **All 24 official EU languages.** CalendarCraft's interface, month and weekday names are now also
   in Bulgarian, Croatian, Czech, Danish, Dutch, Estonian, Finnish, Greek, Hungarian, Irish, Latvian,

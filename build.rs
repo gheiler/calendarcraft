@@ -1,4 +1,6 @@
 fn main() {
+    // Without this cargo reruns the script whenever any file in the package changes.
+    println!("cargo:rerun-if-changed=build.rs");
     // Only the Windows build embeds a version resource. The craft-app.json
     // release contract (craft-unofficial-launcher) reads ProductVersion from
     // the portable exe to confirm it installed the release it chose;
