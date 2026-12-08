@@ -46,8 +46,13 @@ pollster = "0.4"
 # Linux uses the kernel keyring (no system libraries; kept until logout or reboot).
 keyring = { version = "3", features = ["apple-native", "windows-native", "linux-native"] }
 
-[target.'cfg(target_os = "macos")'.dependencies]
-# Same versions eframe 0.31 / winit 0.30 already pull in; used only to set the Dock icon
+# build.rs embeds a version resource into the Windows exe (see build.rs); the
+# dependency can't be target-gated because build scripts always compile for the
+# host, so build.rs checks CARGO_CFG_TARGET_OS instead.
+[build-dependencies]
+winresource = "0.1"
+
+[target.'cfg(target_os = "macos")'.dependencies]# Same versions eframe 0.31 / winit 0.30 already pull in; used only to set the Dock icon
 # for a plain `cargo run` binary (not an .app bundle).
 objc2 = "0.5.3"
 objc2-foundation = { version = "0.2.2", default-features = false, features = ["std", "NSData"] }

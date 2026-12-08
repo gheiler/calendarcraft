@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "calendarcraft",
+  "name": "CalendarCraft",
+  "tagline": "A clean-room calendar for the desktop, the browser and MCP",
+  "repo": "gheiler/calendarcraft",
+  "publisher": "gheiler",
+  "upstream": null,
+  "bundle_id": "com.gheiler.calendarcraft",
+  "apple_team": null,
+  "website": "https://github.com/gheiler/calendarcraft",
+  "web_demo": null,
+  "color": "#9070d0",
+  "icon": "calendarcraft-512.png"
+}

@@ -9,10 +9,14 @@ name: Release
 #
 # One GitHub release per tag carries everything:
 #   - calendarcraft-web-<version>.zip, which is what artcraftCloud downloads.
-#   - Desktop builds of the eframe app: a macOS .dmg with a universal binary
-#     (Apple Silicon and Intel, cargo-bundle, see [package.metadata.bundle] in
-#     Cargo.toml), a Windows .zip with the app and MCP server executables, and
-#     a Linux .deb plus .tar.gz with the same two executables.
+#   - Desktop builds of the eframe app, named after the craft-app.json release
+#     contract (docs of craft-unofficial-launcher): a macOS .dmg with a
+#     universal binary (Apple Silicon and Intel, cargo-bundle, see
+#     [package.metadata.bundle] in Cargo.toml), a Windows portable .zip with
+#     the app and MCP server executables, and a Linux .deb plus .tar.gz with
+#     the same two executables.
+#   - craft-app.json (the launcher descriptor, also at the repo root) and its
+#     icon calendarcraft-512.png.
 #   - SHA256SUMS.txt over all of it, and SHA256SUMS.txt.sig: an ed25519
 #     signature over the exact bytes of SHA256SUMS.txt (standard base64, same
 #     format as MailCraft); the signing key is the repository secret
@@ -99,11 +103,11 @@ jobs:
           VERSION=$(sed -n 's/^version = "\(.*\)"/\1/p' Cargo.toml | head -1)
           test "v$VERSION" = "$RELEASE_TAG"
           cargo bundle --release --format dmg --target aarch64-apple-darwin --target x86_64-apple-darwin
-          mv target/universal/release/bundle/dmg/CalendarCraft.dmg "calendarcraft-macos-$VERSION.dmg"
+          mv target/universal/release/bundle/dmg/CalendarCraft.dmg "calendarcraft-$VERSION-macos-universal.dmg"
       - uses: actions/upload-artifact@v4
         with:
           name: release-desktop-macos
-          path: calendarcraft-macos-*.dmg
+          path: calendarcraft-*-macos-universal.dmg
 
   desktop-windows:
     needs: already
@@ -121,16 +125,19 @@ jobs:
         run: |
           VERSION=$(sed -n 's/^version = "\(.*\)"/\1/p' Cargo.toml | head -1)
           test "v$VERSION" = "$RELEASE_TAG"
+          echo "VERSION=$VERSION" >> "$GITHUB_ENV"
           cargo build --release --locked
           mkdir dist
           cp target/release/calendarcraft.exe target/release/calendarcraft-mcp.exe dist/
         shell: bash
       - name: zip
-        run: Compress-Archive -Path dist/* -DestinationPath "calendarcraft-windows-$env:RELEASE_TAG.Remove(0,1)-x64.zip"
+        # The craft-app.json contract: a Windows portable zip is named
+        # <id>-<version>-windows-x64-portable.zip and has <id>.exe at its root.
+        run: Compress-Archive -Path dist/* -DestinationPath "calendarcraft-$env:VERSION-windows-x64-portable.zip"
       - uses: actions/upload-artifact@v4
         with:
           name: release-desktop-windows
-          path: calendarcraft-windows-*.zip
+          path: calendarcraft-*-windows-x64-portable.zip
 
   desktop-linux:
     needs: already
@@ -150,14 +157,14 @@ jobs:
           VERSION=$(sed -n 's/^version = "\(.*\)"/\1/p' Cargo.toml | head -1)
           test "v$VERSION" = "$RELEASE_TAG"
           cargo bundle --release --format deb
-          tar czf "calendarcraft-linux-$VERSION-x86_64.tar.gz" -C target/release calendarcraft calendarcraft-mcp
-          cp "target/release/bundle/deb/calendarcraft_${VERSION}_amd64.deb" "calendarcraft-linux-$VERSION-amd64.deb"
+          tar czf "calendarcraft-$VERSION-linux-x86_64.tar.gz" -C target/release calendarcraft calendarcraft-mcp
+          cp "target/release/bundle/deb/calendarcraft_${VERSION}_amd64.deb" "calendarcraft-$VERSION-linux-x86_64.deb"
       - uses: actions/upload-artifact@v4
         with:
           name: release-desktop-linux
           path: |
-            calendarcraft-linux-*.tar.gz
-            calendarcraft-linux-*.deb
+            calendarcraft-*-linux-x86_64.tar.gz
+            calendarcraft-*-linux-x86_64.deb
 
   publish:
     needs: [web, desktop-macos, desktop-windows, desktop-linux]
@@ -173,6 +180,14 @@ jobs:
           pattern: release-*
           path: dist-release
           merge-multiple: true
+      - name: gather descriptor and icon
+        # The craft-app.json contract: the descriptor (unchanged from the repo
+        # root) and the icon it names are attached to the release and listed in
+        # SHA256SUMS.txt.
+        run: |
+          cp craft-app.json dist-release/
+          cp assets/icon.png dist-release/calendarcraft-512.png
+          test "$(python3 -c 'import json;print(json.load(open("craft-app.json"))["icon"])')" = calendarcraft-512.png
       - name: sign checksums
         env:
           CALENDARCRAFT_RELEASE_SIGNING_KEY: ${{ secrets.CALENDARCRAFT_RELEASE_SIGNING_KEY }}
@@ -180,6 +195,13 @@ jobs:
           (cd dist-release && find . -type f ! -name 'SHA256SUMS.txt*' -print0 | sort -z | xargs -0 sha256sum | sed 's|^\./||' > SHA256SUMS.txt)
           cat dist-release/SHA256SUMS.txt
           bash scripts/sign-sums.sh dist-release
+      - name: check the release contract
+        # Refuses to publish anything the craft-unofficial-launcher would reject:
+        # the descriptor, every package name, the icon and every listed checksum.
+        uses: YalKouassi/craft-unofficial-launcher/.github/actions/craft-release-check@5ec6f1bdc4e791cb5ad1b9d9f3739b11c1b04b96
+        with:
+          dist: dist-release
+          checker-ref: 5ec6f1bdc4e791cb5ad1b9d9f3739b11c1b04b96
       - name: publish
         env:
           GH_TOKEN: ${{ github.token }}
@@ -189,4 +211,4 @@ jobs:
             echo "Release $RELEASE_TAG was created while these jobs ran; leaving it as it is."
             exit 0
           fi
-          gh release create "$RELEASE_TAG" dist-release/* --title "CalendarCraft $RELEASE_TAG" --notes "Web build for artcraftCloud and the browser, desktop builds (macOS .dmg with a universal binary, Windows .zip, Linux .deb and .tar.gz), SHA256SUMS.txt, and an ed25519 signature over it."
+          gh release create "$RELEASE_TAG" dist-release/* --title "CalendarCraft $RELEASE_TAG" --notes "Web build for artcraftCloud and the browser, desktop builds for the Craft Unofficial Launcher (macOS .dmg with a universal binary, Windows portable .zip, Linux .deb and .tar.gz), the craft-app.json launcher descriptor with its icon, SHA256SUMS.txt, and an ed25519 signature over it."
