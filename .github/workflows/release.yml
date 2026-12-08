@@ -112,7 +112,7 @@ jobs:
           VERSION=$(sed -n 's/^version = "\(.*\)"/\1/p' Cargo.toml | head -1)
           test "v$VERSION" = "$RELEASE_TAG"
           cargo bundle --release --format dmg --target aarch64-apple-darwin --target x86_64-apple-darwin
-          mv target/universal/release/bundle/dmg/CalendarCraft.dmg "calendarcraft-macos-$VERSION.dmg"
+          mv target/universal/release/bundle/dmg/CalendarCraft.dmg "calendarcraft-$VERSION-macos-universal.dmg"
       - uses: actions/upload-artifact@v7
         with:
           name: release-desktop-macos
@@ -140,7 +140,7 @@ jobs:
           cp target/release/calendarcraft.exe target/release/calendarcraft-mcp.exe dist/
         shell: bash
       - name: zip
-        run: Compress-Archive -Path dist/* -DestinationPath "calendarcraft-windows-$env:VERSION-x64.zip"
+        run: Compress-Archive -Path dist/* -DestinationPath "calendarcraft-${env:VERSION}-windows-x64-portable.zip"
       - uses: actions/upload-artifact@v7
         with:
           name: release-desktop-windows
@@ -166,8 +166,8 @@ jobs:
           # Both binaries, from Cargo.lock; cargo bundle then reuses this build.
           cargo build --release --locked
           cargo bundle --release --format deb
-          tar czf "calendarcraft-linux-$VERSION-x86_64.tar.gz" -C target/release calendarcraft calendarcraft-mcp
-          cp "target/release/bundle/deb/calendarcraft_${VERSION}_amd64.deb" "calendarcraft-linux-$VERSION-amd64.deb"
+          tar czf "calendarcraft-$VERSION-linux-x86_64.tar.gz" -C target/release calendarcraft calendarcraft-mcp
+          cp "target/release/bundle/deb/calendarcraft_${VERSION}_amd64.deb" "calendarcraft-$VERSION-linux-x86_64.deb"
       - uses: actions/upload-artifact@v7
         with:
           name: release-desktop-linux
@@ -204,7 +204,7 @@ jobs:
           test "$(python3 -c 'import json;print(json.load(open("craft-app.json"))["icon"])')" = calendarcraft-512.png
       - name: checksums
         run: |
-          (cd dist-release && find . -type f ! -name 'SHA256SUMS.txt*' -print0 | sort -z | xargs -0 sha256sum | sed 's|^\./||' > SHA256SUMS.txt)
+          (cd dist-release && find . -type f ! -name 'SHA256SUMS.txt*' -print0 | sort -z | xargs -0 sha256sum | sed 's|  \./|  |' > SHA256SUMS.txt)
           cat dist-release/SHA256SUMS.txt
       - name: check the release contract
         # Refuses to publish anything the craft-unofficial-launcher would reject:
