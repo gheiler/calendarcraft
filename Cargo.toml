@@ -1,6 +1,6 @@
 [package]
 name = "calendarcraft"
-version = "0.3.6"
+version = "0.3.7"
 edition = "2021"
 default-run = "calendarcraft"
 description = "Clean-room calendar app in Rust for macOS, WebAssembly, and MCP"
@@ -52,7 +52,8 @@ keyring = { version = "3", features = ["apple-native", "windows-native", "linux-
 [build-dependencies]
 winresource = "0.1"
 
-[target.'cfg(target_os = "macos")'.dependencies]# Same versions eframe 0.31 / winit 0.30 already pull in; used only to set the Dock icon
+[target.'cfg(target_os = "macos")'.dependencies]
+# Same versions eframe 0.31 / winit 0.30 already pull in; used only to set the Dock icon
 # for a plain `cargo run` binary (not an .app bundle).
 objc2 = "0.5.3"
 objc2-foundation = { version = "0.2.2", default-features = false, features = ["std", "NSData"] }

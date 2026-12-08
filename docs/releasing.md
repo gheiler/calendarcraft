@@ -33,16 +33,18 @@ needs to list, install and update CalendarCraft:
   `icon` field gives.
 
 The release workflow checks all of this with the launcher's `craft-release-check` before
-uploading; a release that breaks the contract is not published. Two warnings are known and
-expected: the descriptor names no `apple_team` (there is no Apple Developer certificate, so
-the launcher will not install the `.dmg`, only open a copy that is already there), and the
-web zip is not a launcher package (it is for artcraftCloud).
+uploading, in its own `contract` job that can only read the repository (the third-party
+checker never runs next to the token that can create releases or the signing key); a
+release that breaks the contract is not published. Two warnings are known and expected:
+the descriptor names no `apple_team` (there is no Apple Developer certificate, so the
+launcher will not install the `.dmg`, only open a copy that is already there), and the web
+zip is not a launcher package (it is for artcraftCloud).
 
 To add the app to the launcher's index, it is added as `{"repo": "gheiler/calendarcraft",
 "app": "calendarcraft"}` in the launcher's `index/apps.json` (optionally with a
 `"category"`, for example `productivity`). That step is done in the launcher repository.
 
-## Public keys
+## Signature format
 
 The signature is a raw ed25519 signature over the exact bytes of `SHA256SUMS.txt`, written as
 standard base64 plus a trailing newline — the same format artcraftCloud verifies for MailCraft
