@@ -7,11 +7,19 @@ name: Release
 #     GITHUB_TOKEN does not start other workflows, so the jobs have to run here
 #     rather than wait for a second trigger.
 #
-# The web build becomes calendarcraft-web-<version>.zip with SHA256SUMS.txt and
-# SHA256SUMS.txt.sig on a GitHub release, which is what artcraftCloud downloads.
-# The .sig is an ed25519 signature over the exact bytes of SHA256SUMS.txt
-# (standard base64, same format as MailCraft); the signing key is the repository
-# secret CALENDARCRAFT_RELEASE_SIGNING_KEY (base64 PKCS#8).
+# One GitHub release per tag carries everything:
+#   - calendarcraft-web-<version>.zip, which is what artcraftCloud downloads.
+#   - Desktop builds of the eframe app: a macOS .dmg with a universal binary
+#     (Apple Silicon and Intel, cargo-bundle, see [package.metadata.bundle] in
+#     Cargo.toml), a Windows .zip with the app and MCP server executables, and
+#     a Linux .deb plus .tar.gz with the same two executables.
+#   - SHA256SUMS.txt over all of it, and SHA256SUMS.txt.sig: an ed25519
+#     signature over the exact bytes of SHA256SUMS.txt (standard base64, same
+#     format as MailCraft); the signing key is the repository secret
+#     CALENDARCRAFT_RELEASE_SIGNING_KEY (base64 PKCS#8).
+#
+# Each build job uploads its artifacts and the publish job assembles, signs and
+# releases them, so one broken platform cannot keep the others off the release.
 #
 # Idempotent: if the GitHub release for this tag already exists, nothing is published again.
 on:
@@ -65,17 +73,120 @@ jobs:
           curl -fsSL https://github.com/trunk-rs/trunk/releases/download/v0.22.2/trunk-x86_64-unknown-linux-musl.tar.gz | tar -xz -C /usr/local/bin trunk
           sh scripts/package-web.sh
           test "v$(sed -n 's/^version = "\(.*\)"/\1/p' Cargo.toml | head -1)" = "$RELEASE_TAG"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: release-web
+          path: dist-release/
+
+  desktop-macos:
+    needs: already
+    if: needs.already.outputs.exists != 'true'
+    runs-on: macos-latest
+    env:
+      RELEASE_TAG: ${{ inputs.tag || github.ref_name }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ inputs.tag || github.sha }}
+      - uses: dtolnay/rust-toolchain@1.100.0
+        with:
+          # cargo-bundle combines both into one universal binary with lipo.
+          targets: aarch64-apple-darwin,x86_64-apple-darwin
+      - uses: Swatinem/rust-cache@v2
+      - name: build and pack
+        run: |
+          cargo install cargo-bundle --locked
+          VERSION=$(sed -n 's/^version = "\(.*\)"/\1/p' Cargo.toml | head -1)
+          test "v$VERSION" = "$RELEASE_TAG"
+          cargo bundle --release --format dmg --target aarch64-apple-darwin --target x86_64-apple-darwin
+          mv target/universal/release/bundle/dmg/CalendarCraft.dmg "calendarcraft-macos-$VERSION.dmg"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: release-desktop-macos
+          path: calendarcraft-macos-*.dmg
+
+  desktop-windows:
+    needs: already
+    if: needs.already.outputs.exists != 'true'
+    runs-on: windows-latest
+    env:
+      RELEASE_TAG: ${{ inputs.tag || github.ref_name }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ inputs.tag || github.sha }}
+      - uses: dtolnay/rust-toolchain@1.100.0
+      - uses: Swatinem/rust-cache@v2
+      - name: build and pack
+        run: |
+          VERSION=$(sed -n 's/^version = "\(.*\)"/\1/p' Cargo.toml | head -1)
+          test "v$VERSION" = "$RELEASE_TAG"
+          cargo build --release --locked
+          mkdir dist
+          cp target/release/calendarcraft.exe target/release/calendarcraft-mcp.exe dist/
+        shell: bash
+      - name: zip
+        run: Compress-Archive -Path dist/* -DestinationPath "calendarcraft-windows-$env:RELEASE_TAG.Remove(0,1)-x64.zip"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: release-desktop-windows
+          path: calendarcraft-windows-*.zip
+
+  desktop-linux:
+    needs: already
+    if: needs.already.outputs.exists != 'true'
+    runs-on: ubuntu-latest
+    env:
+      RELEASE_TAG: ${{ inputs.tag || github.ref_name }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ inputs.tag || github.sha }}
+      - uses: dtolnay/rust-toolchain@1.100.0
+      - uses: Swatinem/rust-cache@v2
+      - name: build and pack
+        run: |
+          cargo install cargo-bundle --locked
+          VERSION=$(sed -n 's/^version = "\(.*\)"/\1/p' Cargo.toml | head -1)
+          test "v$VERSION" = "$RELEASE_TAG"
+          cargo bundle --release --format deb
+          tar czf "calendarcraft-linux-$VERSION-x86_64.tar.gz" -C target/release calendarcraft calendarcraft-mcp
+          cp "target/release/bundle/deb/calendarcraft_${VERSION}_amd64.deb" "calendarcraft-linux-$VERSION-amd64.deb"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: release-desktop-linux
+          path: |
+            calendarcraft-linux-*.tar.gz
+            calendarcraft-linux-*.deb
+
+  publish:
+    needs: [web, desktop-macos, desktop-windows, desktop-linux]
+    runs-on: ubuntu-latest
+    env:
+      RELEASE_TAG: ${{ inputs.tag || github.ref_name }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ inputs.tag || github.sha }}
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: release-*
+          path: dist-release
+          merge-multiple: true
       - name: sign checksums
         env:
           CALENDARCRAFT_RELEASE_SIGNING_KEY: ${{ secrets.CALENDARCRAFT_RELEASE_SIGNING_KEY }}
-        run: bash scripts/sign-sums.sh dist-release
+        run: |
+          (cd dist-release && find . -type f ! -name 'SHA256SUMS.txt*' -print0 | sort -z | xargs -0 sha256sum | sed 's|^\./||' > SHA256SUMS.txt)
+          cat dist-release/SHA256SUMS.txt
+          bash scripts/sign-sums.sh dist-release
       - name: publish
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           test -f dist-release/SHA256SUMS.txt.sig
           if gh release view "$RELEASE_TAG" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
-            echo "Release $RELEASE_TAG was created while this job ran; leaving it as it is."
+            echo "Release $RELEASE_TAG was created while these jobs ran; leaving it as it is."
             exit 0
           fi
-          gh release create "$RELEASE_TAG" dist-release/* --title "CalendarCraft $RELEASE_TAG" --notes "Web build for artcraftCloud and the browser, with SHA256SUMS.txt and an ed25519 signature over it."
+          gh release create "$RELEASE_TAG" dist-release/* --title "CalendarCraft $RELEASE_TAG" --notes "Web build for artcraftCloud and the browser, desktop builds (macOS .dmg with a universal binary, Windows .zip, Linux .deb and .tar.gz), SHA256SUMS.txt, and an ed25519 signature over it."

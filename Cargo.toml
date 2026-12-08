@@ -71,13 +71,16 @@ lto = true
 codegen-units = 1
 panic = "abort"
 
-# `cargo install cargo-bundle && cargo bundle --release` builds
-# target/release/bundle/osx/CalendarCraft.app with this icon.
+# `cargo install cargo-bundle && cargo bundle --release --format dmg` builds
+# target/release/bundle/dmg/CalendarCraft.dmg with this icon. cargo-bundle 0.12:
+# the macOS-only settings live in the osx table.
 [package.metadata.bundle]
 name = "CalendarCraft"
 identifier = "com.gheiler.calendarcraft"
 icon = ["assets/icon.icns"]
 category = "public.app-category.productivity"
 short_description = "A calendar for the desktop and the browser"
-osx_minimum_system_version = "11.0"
+
+[package.metadata.bundle.osx]
+minimum_system_version = "11.0"
 
