@@ -24,7 +24,7 @@ jobs:
       tag: ${{ steps.plan.outputs.tag }}
       should_release: ${{ steps.plan.outputs.should_release }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - id: plan
         env:
           GH_TOKEN: ${{ github.token }}
