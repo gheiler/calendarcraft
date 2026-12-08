@@ -9,10 +9,14 @@ name: Release
 #
 # One GitHub release per tag carries everything:
 #   - calendarcraft-web-<version>.zip, which is what artcraftCloud downloads.
-#   - Desktop builds of the eframe app: a macOS .dmg with a universal binary
-#     (Apple Silicon and Intel, cargo-bundle, see [package.metadata.bundle] in
-#     Cargo.toml), a Windows .zip with the app and MCP server executables, and
-#     a Linux .deb plus .tar.gz with the same two executables.
+#   - Desktop builds of the eframe app, named after the craft-app.json release
+#     contract (docs of craft-unofficial-launcher): a macOS .dmg with a
+#     universal binary (Apple Silicon and Intel, cargo-bundle, see
+#     [package.metadata.bundle] in Cargo.toml), a Windows portable .zip with
+#     the app and MCP server executables, and a Linux .deb plus .tar.gz with
+#     the same two executables.
+#   - craft-app.json (the launcher descriptor, also at the repo root) and its
+#     icon calendarcraft-512.png.
 #   - SHA256SUMS.txt over all of it, and SHA256SUMS.txt.sig: an ed25519
 #     signature over the exact bytes of SHA256SUMS.txt (standard base64, same
 #     format as MailCraft); the signing key is the repository secret
@@ -40,8 +44,9 @@ on:
         required: true
         type: string
 
+# Read-only by default; only the publish job gets contents: write.
 permissions:
-  contents: write
+  contents: read
 
 jobs:
   already:
@@ -111,7 +116,7 @@ jobs:
       - uses: actions/upload-artifact@v7
         with:
           name: release-desktop-macos
-          path: calendarcraft-macos-*.dmg
+          path: calendarcraft-*-macos-universal.dmg
 
   desktop-windows:
     needs: already
@@ -139,7 +144,7 @@ jobs:
       - uses: actions/upload-artifact@v7
         with:
           name: release-desktop-windows
-          path: calendarcraft-windows-*.zip
+          path: calendarcraft-*-windows-x64-portable.zip
 
   desktop-linux:
     needs: already
@@ -167,12 +172,17 @@ jobs:
         with:
           name: release-desktop-linux
           path: |
-            calendarcraft-linux-*.tar.gz
-            calendarcraft-linux-*.deb
+            calendarcraft-*-linux-x86_64.tar.gz
+            calendarcraft-*-linux-x86_64.deb
 
-  publish:
+  # Puts the release folder together and checks it against the craft-app.json
+  # contract. The checker is a third-party action, so this job can only read:
+  # it never sees the token that creates releases or the signing key.
+  contract:
     needs: [web, desktop-macos, desktop-windows, desktop-linux]
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
     env:
       RELEASE_TAG: ${{ inputs.tag || github.ref_name }}
     steps:
@@ -184,13 +194,53 @@ jobs:
           pattern: release-*
           path: dist-release
           merge-multiple: true
-      - name: sign checksums
-        env:
-          CALENDARCRAFT_RELEASE_SIGNING_KEY: ${{ secrets.CALENDARCRAFT_RELEASE_SIGNING_KEY }}
+      - name: gather descriptor and icon
+        # The craft-app.json contract: the descriptor (unchanged from the repo
+        # root) and the icon it names are attached to the release and listed in
+        # SHA256SUMS.txt.
+        run: |
+          cp craft-app.json dist-release/
+          cp assets/icon.png dist-release/calendarcraft-512.png
+          test "$(python3 -c 'import json;print(json.load(open("craft-app.json"))["icon"])')" = calendarcraft-512.png
+      - name: checksums
         run: |
           (cd dist-release && find . -type f ! -name 'SHA256SUMS.txt*' -print0 | sort -z | xargs -0 sha256sum | sed 's|^\./||' > SHA256SUMS.txt)
           cat dist-release/SHA256SUMS.txt
-          bash scripts/sign-sums.sh dist-release
+      - name: check the release contract
+        # Refuses to publish anything the craft-unofficial-launcher would reject:
+        # the descriptor, every package name, the icon and every listed checksum.
+        uses: YalKouassi/craft-unofficial-launcher/.github/actions/craft-release-check@5ec6f1bdc4e791cb5ad1b9d9f3739b11c1b04b96
+        with:
+          dist: dist-release
+          # The action defaults to github.ref_name, which is "main" when Tag
+          # and release calls this workflow.
+          tag: ${{ env.RELEASE_TAG }}
+          checker-ref: 5ec6f1bdc4e791cb5ad1b9d9f3739b11c1b04b96
+      - uses: actions/upload-artifact@v4
+        with:
+          name: checked-release
+          path: dist-release/
+
+  publish:
+    needs: contract
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    env:
+      RELEASE_TAG: ${{ inputs.tag || github.ref_name }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ inputs.tag || github.sha }}
+      - uses: actions/download-artifact@v8
+        with:
+          name: checked-release
+          path: dist-release
+      - name: sign checksums
+        # Signs the SHA256SUMS.txt the contract job checked, byte for byte.
+        env:
+          CALENDARCRAFT_RELEASE_SIGNING_KEY: ${{ secrets.CALENDARCRAFT_RELEASE_SIGNING_KEY }}
+        run: bash scripts/sign-sums.sh dist-release
       - name: publish
         env:
           GH_TOKEN: ${{ github.token }}
@@ -200,4 +250,4 @@ jobs:
             echo "Release $RELEASE_TAG was created while these jobs ran; leaving it as it is."
             exit 0
           fi
-          gh release create "$RELEASE_TAG" dist-release/* --title "CalendarCraft $RELEASE_TAG" --notes "Web build for artcraftCloud and the browser, desktop builds (macOS .dmg with a universal binary, Windows .zip, Linux .deb and .tar.gz), SHA256SUMS.txt, and an ed25519 signature over it."
+          gh release create "$RELEASE_TAG" dist-release/* --title "CalendarCraft $RELEASE_TAG" --notes "Web build for artcraftCloud and the browser, desktop builds for the Craft Unofficial Launcher (macOS .dmg with a universal binary, Windows portable .zip, Linux .deb and .tar.gz), the craft-app.json launcher descriptor with its icon, SHA256SUMS.txt, and an ed25519 signature over it."

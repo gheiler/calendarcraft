@@ -12,9 +12,39 @@ version matches. That starts the same release jobs. Tags created by `GITHUB_TOKE
 do not start other workflows, which is why *Tag and release* calls the release
 workflow directly rather than waiting for the tag push.
 
-The release build is `calendarcraft-web-<version>.zip`, plus `SHA256SUMS.txt` (one
-`sha256sum` line for the zip), signed with CalendarCraft's ed25519 release key. The
-GitHub release then holds the zip, the checksums, and `SHA256SUMS.txt.sig`.
+The release build is `calendarcraft-web-<version>.zip` plus the desktop packages named
+below, together with `SHA256SUMS.txt` over all of them, signed with CalendarCraft's ed25519
+release key. The GitHub release then holds the packages, `craft-app.json`, the icon, the
+checksums, and `SHA256SUMS.txt.sig`.
+
+## The Craft Unofficial Launcher
+
+Every release also carries what [craft-unofficial-launcher](https://github.com/YalKouassi/craft-unofficial-launcher)
+needs to list, install and update CalendarCraft:
+
+- `craft-app.json`, the launcher descriptor (schema 1), committed at the repo root and
+  attached to the release unchanged. It names the packages, the bundle id and the icon.
+- `calendarcraft-<version>-macos-universal.dmg` (Apple Silicon and Intel in one binary),
+  `calendarcraft-<version>-windows-x64-portable.zip` (with `calendarcraft.exe` at the zip
+  root; a build.rs step embeds the version resource the launcher reads to confirm what it
+  installed), `calendarcraft-<version>-linux-x86_64.deb` and
+  `calendarcraft-<version>-linux-x86_64.tar.gz`.
+- `calendarcraft-512.png`, a copy of `assets/icon.png` under the name the descriptor's
+  `icon` field gives.
+
+The release workflow checks all of this with the launcher's `craft-release-check` before
+uploading, in its own `contract` job that can only read the repository (the third-party
+checker never runs next to the token that can create releases or the signing key); a
+release that breaks the contract is not published. Two warnings are known and expected:
+the descriptor names no `apple_team` (there is no Apple Developer certificate, so the
+launcher will not install the `.dmg`, only open a copy that is already there), and the web
+zip is not a launcher package (it is for artcraftCloud).
+
+To add the app to the launcher's index, it is added as `{"repo": "gheiler/calendarcraft",
+"app": "calendarcraft"}` in the launcher's `index/apps.json` (optionally with a
+`"category"`, for example `productivity`). That step is done in the launcher repository.
+
+## Signature format
 
 The signature is a raw ed25519 signature over the exact bytes of `SHA256SUMS.txt`, written as
 standard base64 plus a trailing newline — the same format artcraftCloud verifies for MailCraft

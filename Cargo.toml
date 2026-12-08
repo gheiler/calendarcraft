@@ -1,6 +1,6 @@
 [package]
 name = "calendarcraft"
-version = "0.3.6"
+version = "0.3.7"
 edition = "2021"
 default-run = "calendarcraft"
 description = "Clean-room calendar app in Rust for macOS, WebAssembly, and MCP"
@@ -45,6 +45,12 @@ pollster = "0.4"
 # password "saved" there is gone on the next start. Each feature only applies on its OS.
 # Linux uses the kernel keyring (no system libraries; kept until logout or reboot).
 keyring = { version = "3", features = ["apple-native", "windows-native", "linux-native"] }
+
+# build.rs embeds a version resource into the Windows exe (see build.rs); the
+# dependency can't be target-gated because build scripts always compile for the
+# host, so build.rs checks CARGO_CFG_TARGET_OS instead.
+[build-dependencies]
+winresource = "0.1"
 
 [target.'cfg(target_os = "macos")'.dependencies]
 # Same versions eframe 0.31 / winit 0.30 already pull in; used only to set the Dock icon
