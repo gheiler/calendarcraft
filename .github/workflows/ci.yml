@@ -13,10 +13,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
-      - uses: dtolnay/rust-toolchain@stable
-        with:
-          targets: wasm32-unknown-unknown
-          components: clippy
+      - run: rustup toolchain install
       - uses: Swatinem/rust-cache@v2
       - run: cargo test --locked
       - run: cargo clippy --locked --all-targets -- -D warnings
@@ -27,7 +24,7 @@ jobs:
         run: |
           curl -fsSL https://github.com/trunk-rs/trunk/releases/download/v0.22.2/trunk-x86_64-unknown-linux-musl.tar.gz | tar -xz -C /usr/local/bin trunk
           sh scripts/package-web.sh
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: calendarcraft-web
           path: dist-release/
@@ -63,10 +60,14 @@ jobs:
   desktop:
     strategy:
       matrix:
-        os: [macos-latest, windows-latest]
+        os: [macos-latest, windows-latest, ubuntu-latest]
     runs-on: ${{ matrix.os }}
     steps:
       - uses: actions/checkout@v7
-      - uses: dtolnay/rust-toolchain@stable
+      - run: rustup toolchain install
       - uses: Swatinem/rust-cache@v2
       - run: cargo build --release --locked
+      # The release .dmg is universal: make sure the pinned toolchain has the
+      # Intel target too (v0.3.6's release failed on exactly that).
+      - if: runner.os == 'macOS'
+        run: cargo check --locked --release --target x86_64-apple-darwin
