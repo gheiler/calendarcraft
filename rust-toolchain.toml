@@ -1,4 +1,6 @@
 [toolchain]
 channel = "1.100.0"
 components = ["clippy", "rustfmt"]
-targets = ["wasm32-unknown-unknown"]
+# The Apple targets build the universal macOS release (.dmg, both architectures).
+# rustup fetches their prebuilt std on every host; only the macOS jobs use them.
+targets = ["wasm32-unknown-unknown", "aarch64-apple-darwin", "x86_64-apple-darwin"]

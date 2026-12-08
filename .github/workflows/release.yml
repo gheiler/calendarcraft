@@ -23,7 +23,15 @@ name: Release
 #     CALENDARCRAFT_RELEASE_SIGNING_KEY (base64 PKCS#8).
 #
 # Each build job uploads its artifacts and the publish job assembles, signs and
-# releases them, so one broken platform cannot keep the others off the release.
+# releases them. The release is all or nothing: publish needs every build job,
+# so one broken platform holds the whole release back (the web zip too) rather
+# than publishing a release with a platform missing. A partial release could not
+# be completed later, because a release that exists is never touched again.
+# To recover, fix the build and push to main again (Tag and release rebuilds a
+# tag that has no release yet), or re-run the failed jobs of the same run.
+#
+# Toolchain: rust-toolchain.toml is the one source (channel, components and the
+# wasm and Apple targets); each job installs it with `rustup toolchain install`.
 #
 # Idempotent: if the GitHub release for this tag already exists, nothing is published again.
 on:
@@ -68,9 +76,7 @@ jobs:
       - uses: actions/checkout@v7
         with:
           ref: ${{ inputs.tag || github.sha }}
-      - uses: dtolnay/rust-toolchain@stable
-        with:
-          targets: wasm32-unknown-unknown
+      - run: rustup toolchain install
       - uses: Swatinem/rust-cache@v2
       - run: cargo test --locked
       - name: build and pack
@@ -78,7 +84,7 @@ jobs:
           curl -fsSL https://github.com/trunk-rs/trunk/releases/download/v0.22.2/trunk-x86_64-unknown-linux-musl.tar.gz | tar -xz -C /usr/local/bin trunk
           sh scripts/package-web.sh
           test "v$(sed -n 's/^version = "\(.*\)"/\1/p' Cargo.toml | head -1)" = "$RELEASE_TAG"
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: release-web
           path: dist-release/
@@ -93,19 +99,21 @@ jobs:
       - uses: actions/checkout@v7
         with:
           ref: ${{ inputs.tag || github.sha }}
-      - uses: dtolnay/rust-toolchain@stable
-        with:
-          # cargo-bundle combines both into one universal binary with lipo.
-          targets: aarch64-apple-darwin,x86_64-apple-darwin
+      # cargo-bundle combines both targets into one universal binary with lipo.
+      # rust-toolchain.toml lists them; the explicit add also covers tags cut
+      # before it did (such as v0.3.6), since the job builds the tag's checkout.
+      - run: |
+          rustup toolchain install
+          rustup target add aarch64-apple-darwin x86_64-apple-darwin
       - uses: Swatinem/rust-cache@v2
       - name: build and pack
         run: |
-          cargo install cargo-bundle --locked
+          cargo install cargo-bundle --version 0.12.0 --locked
           VERSION=$(sed -n 's/^version = "\(.*\)"/\1/p' Cargo.toml | head -1)
           test "v$VERSION" = "$RELEASE_TAG"
           cargo bundle --release --format dmg --target aarch64-apple-darwin --target x86_64-apple-darwin
-          mv target/universal/release/bundle/dmg/CalendarCraft.dmg "calendarcraft-$VERSION-macos-universal.dmg"
-      - uses: actions/upload-artifact@v4
+          mv target/universal/release/bundle/dmg/CalendarCraft.dmg "calendarcraft-macos-$VERSION.dmg"
+      - uses: actions/upload-artifact@v7
         with:
           name: release-desktop-macos
           path: calendarcraft-*-macos-universal.dmg
@@ -120,7 +128,7 @@ jobs:
       - uses: actions/checkout@v7
         with:
           ref: ${{ inputs.tag || github.sha }}
-      - uses: dtolnay/rust-toolchain@stable
+      - run: rustup toolchain install
       - uses: Swatinem/rust-cache@v2
       - name: build and pack
         run: |
@@ -132,10 +140,8 @@ jobs:
           cp target/release/calendarcraft.exe target/release/calendarcraft-mcp.exe dist/
         shell: bash
       - name: zip
-        # The craft-app.json contract: a Windows portable zip is named
-        # <id>-<version>-windows-x64-portable.zip and has <id>.exe at its root.
-        run: Compress-Archive -Path dist/* -DestinationPath "calendarcraft-$env:VERSION-windows-x64-portable.zip"
-      - uses: actions/upload-artifact@v4
+        run: Compress-Archive -Path dist/* -DestinationPath "calendarcraft-windows-$env:VERSION-x64.zip"
+      - uses: actions/upload-artifact@v7
         with:
           name: release-desktop-windows
           path: calendarcraft-*-windows-x64-portable.zip
@@ -150,17 +156,19 @@ jobs:
       - uses: actions/checkout@v7
         with:
           ref: ${{ inputs.tag || github.sha }}
-      - uses: dtolnay/rust-toolchain@stable
+      - run: rustup toolchain install
       - uses: Swatinem/rust-cache@v2
       - name: build and pack
         run: |
-          cargo install cargo-bundle --locked
+          cargo install cargo-bundle --version 0.12.0 --locked
           VERSION=$(sed -n 's/^version = "\(.*\)"/\1/p' Cargo.toml | head -1)
           test "v$VERSION" = "$RELEASE_TAG"
+          # Both binaries, from Cargo.lock; cargo bundle then reuses this build.
+          cargo build --release --locked
           cargo bundle --release --format deb
-          tar czf "calendarcraft-$VERSION-linux-x86_64.tar.gz" -C target/release calendarcraft calendarcraft-mcp
-          cp "target/release/bundle/deb/calendarcraft_${VERSION}_amd64.deb" "calendarcraft-$VERSION-linux-x86_64.deb"
-      - uses: actions/upload-artifact@v4
+          tar czf "calendarcraft-linux-$VERSION-x86_64.tar.gz" -C target/release calendarcraft calendarcraft-mcp
+          cp "target/release/bundle/deb/calendarcraft_${VERSION}_amd64.deb" "calendarcraft-linux-$VERSION-amd64.deb"
+      - uses: actions/upload-artifact@v7
         with:
           name: release-desktop-linux
           path: |
